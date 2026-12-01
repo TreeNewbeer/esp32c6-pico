@@ -1,0 +1,667 @@
+{
+  "date": "2026-11-23",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "81991ac299b12b65c4aeabe2562a7f4ef19206c00f059057ccf1746917593aa4",
+    "esp32-c6-pico.kicad_pro": "1ec45e357b8e5c1bdf6024219ae61c1bfb86cf1965dc08e2150a3c2432eff296",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce"
+  },
+  "zip_sha256": "a36c27923d9bdd6a5ce18343bdf5ad0c28c82b5c7d6187c0f7d50f7e285d3072",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "1698fe3aa303b8cfbb84c21ac2788df13432bca74aefa8c259831410531b4436",
+    "VIPPO_MAP.png": "cf7670a3816c93763902e9f4a955b0d3640ccf29d6b3660536c65ffc1e97ec8e",
+    "output/esp32-c6-pico-B_Cu.gbl": "541d582f37f7520a8f36ef69c595402e4ac76b7a4f4c22f1da59ac785347987e",
+    "output/esp32-c6-pico-B_Mask.gbs": "d4b8206b6450ed7e97ca50018dfaee2be8570110e75bb9485ec7a66c57f351c9",
+    "output/esp32-c6-pico-B_Paste.gbp": "ccd7a845d1c89cddf6eacee7aa8b15d1018a0f2fbfe86d08bacefa5488653248",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "43822909f1b7626b3b6b74c45c07c71ab5a05321f0cfb652898b229b6cc4c1bb",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "4c8f0f11333a71445f9dd55ab9251d6c905cd0a9900f49e1f556d80728bd2eb1",
+    "output/esp32-c6-pico-F_Cu.gtl": "2c45990e8bdcf9605cd74a84c9878321e78cd6d8d12ca7c58914684214cfe59d",
+    "output/esp32-c6-pico-F_Mask.gts": "746ec972dc95d410f91747ce170b9ef485d14ce98e20232318b1f5fa6703887c",
+    "output/esp32-c6-pico-F_Paste.gtp": "418fda266254af5195618e3e749d9bfad284ca883a6767427ea71677e7ec9bc2",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "dde5dc4a6e6dc53e66c48767518779f9a88f5096ef7308448781ba37903df889",
+    "output/esp32-c6-pico-In1_Cu.g1": "a9c56586bb7c56f07a07340f48a3c8b48eff7a9b8a4672b0a1f2ab3d83eec202",
+    "output/esp32-c6-pico-In2_Cu.g2": "3bda4120ebe0e7da06cd3033b2888317d7d4d8bc122073fee025f8dd3ecc0f99",
+    "output/esp32-c6-pico-NPTH.drl": "fd75a1d7ecdf9308eb796280dd70fcc2469e3cbf45b46ef98552e5b010db13c3",
+    "output/esp32-c6-pico-PTH.drl": "847261c7a91f510f5c4a47a3b2bc38ccd90c663f549913933c708131ff4aec40",
+    "output/esp32-c6-pico-job.gbrjob": "b119dafd009bcfb363f9f84fa76c9fc2aea828f682dfd64a408ef0a4d146f351"
+  },
+  "layout": {
+    "board_before_sha256": "35f2ff0925ce3dc048839038292b6594e517c69243e9c6d0ade85dfb7f8a8240",
+    "board_after_sha256": "81991ac299b12b65c4aeabe2562a7f4ef19206c00f059057ccf1746917593aa4",
+    "kicad_version": "10.0.4",
+    "routing_method": "Manually specified component positions, vias and track waypoints. No autorouter.",
+    "footprint_count": 44,
+    "moved_footprints": {
+      "L1": {
+        "before": {
+          "xy_mm": [
+            110.8,
+            114.58
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            109.105025,
+            113.75
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "L2": {
+        "before": {
+          "xy_mm": [
+            106.95,
+            114.08
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            105.15,
+            114.05
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C11": {
+        "before": {
+          "xy_mm": [
+            109.95,
+            114.08
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            108.15,
+            114.05
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C14": {
+        "before": {
+          "xy_mm": [
+            114.05,
+            118.73
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            112.65,
+            115.53
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "R7": {
+        "before": {
+          "xy_mm": [
+            103.9,
+            115.09
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            104.35,
+            115.53
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "C20": {
+        "before": {
+          "xy_mm": [
+            108.95,
+            114.08
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            107.15,
+            114.05
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "AE1": {
+        "before": {
+          "xy_mm": [
+            112.2,
+            111.45
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            111.805025,
+            111.45
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C19": {
+        "before": {
+          "xy_mm": [
+            107.95,
+            114.08
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            106.15,
+            114.05
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C2": {
+        "before": {
+          "xy_mm": [
+            111.9,
+            114.2
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            110.27,
+            113.17
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "C3": {
+        "before": {
+          "xy_mm": [
+            111.9,
+            114.95
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            110.27,
+            114.02
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "C8": {
+        "before": {
+          "xy_mm": [
+            105.9,
+            114.08
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            104.1,
+            114.05
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        }
+      },
+      "R14": {
+        "before": {
+          "xy_mm": [
+            109.1,
+            122.3
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            111.65,
+            122.23
+          ],
+          "degrees": 180.0,
+          "side": "F.Cu"
+        }
+      },
+      "C13": {
+        "before": {
+          "xy_mm": [
+            111.0,
+            122.3
+          ],
+          "degrees": 180.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            114.13,
+            119.2
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C21": {
+        "before": {
+          "xy_mm": [
+            104.9,
+            115.09
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            106.3,
+            115.53
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "R19": {
+        "before": {
+          "xy_mm": [
+            114.06,
+            119.7
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            116.27,
+            123.25
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        }
+      },
+      "C15": {
+        "before": {
+          "xy_mm": [
+            112.65,
+            116.23
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            111.57,
+            113.74
+          ],
+          "degrees": 90.0,
+          "side": "F.Cu"
+        }
+      },
+      "D2": {
+        "before": {
+          "xy_mm": [
+            113.75,
+            121.45
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            114.25,
+            121.45
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "R18": {
+        "before": {
+          "xy_mm": [
+            113.9,
+            114.75
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            113.25,
+            114.37
+          ],
+          "degrees": 0.0,
+          "side": "F.Cu"
+        }
+      },
+      "C25": {
+        "before": {
+          "xy_mm": [
+            115.95,
+            121.3
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            116.43,
+            121.3
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        }
+      },
+      "U1": {
+        "before": {
+          "xy_mm": [
+            109.0,
+            118.5
+          ],
+          "degrees": -90.0,
+          "side": "F.Cu"
+        },
+        "after": {
+          "xy_mm": [
+            109.6,
+            118.35
+          ],
+          "degrees": -45.0,
+          "side": "F.Cu"
+        }
+      }
+    },
+    "unchanged_pad_nets_sizes_drills_and_component_types": true,
+    "traces_before": 403,
+    "traces_after": 379,
+    "vias_before": 63,
+    "vias_after": 67,
+    "via_drill_mm": 0.15,
+    "via_land_mm": 0.3,
+    "filled_capped_mcu_vias": 9,
+    "tented_ordinary_vias": 58,
+    "new_vias": 5,
+    "removed_vias": 1,
+    "relocated_keepouts": [
+      "ANT_LEFT",
+      "ANT_TIP",
+      "ANT_RIGHT",
+      "ANT_REFERENCE",
+      "RF_GND_STUB_L2_CLEAR"
+    ],
+    "rf_feed_before": {
+      "main_copper_mm": 6.9033,
+      "mcu_to_inductor_mm": 1.1707,
+      "inductor_to_antenna_mm": 5.7326,
+      "inductor_to_C3_mm": 0.8007,
+      "inductor_to_C2_mm": 0.8049
+    },
+    "rf_feed_after": {
+      "main_copper_mm": 3.2902,
+      "mcu_to_inductor_mm": 1.3102,
+      "inductor_to_antenna_mm": 1.98,
+      "inductor_to_C3_mm": 0.8657,
+      "inductor_to_C2_mm": 0.9527
+    },
+    "rf_reduction_percent": 52.34,
+    "rf_length_method": "F.Cu centerlines from U1.1 to L1.1 and from L1.2 to AE1.1. The inductor body and two shunt branches are excluded.",
+    "crystal_before": {
+      "antenna_body_bounds_mm": [
+        109.60000000000001,
+        110.45,
+        114.8,
+        112.45
+      ],
+      "crystal_body_bounds_mm": [
+        114.16,
+        116.10000000000001,
+        116.16,
+        117.7
+      ],
+      "body_clearance_mm": 3.65,
+      "clock_pin_land_to_body_mm": 2.31,
+      "reference_area_bounds_mm": [
+        113.967172,
+        115.85,
+        116.367172,
+        117.95
+      ],
+      "nearest_ground_via_distances_mm": {
+        "Y1.2": 1.852188,
+        "Y1.4": 1.509503,
+        "C4.2": 0.825,
+        "C5.2": 1.905203
+      },
+      "l2_uncovered_reference_mm2": 0.0,
+      "l2_uncovered_crystal_mm2": 0.0,
+      "clock_copper_total_mm": 11.955414,
+      "body_clearance_target_mm": 8.5,
+      "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
+    },
+    "crystal_after": {
+      "antenna_body_bounds_mm": [
+        109.205025,
+        110.45,
+        114.405025,
+        112.45
+      ],
+      "crystal_body_bounds_mm": [
+        114.16,
+        116.10000000000001,
+        116.16,
+        117.7
+      ],
+      "body_clearance_mm": 3.65,
+      "clock_pin_land_to_body_mm": 3.012575,
+      "reference_area_bounds_mm": [
+        113.967172,
+        115.85,
+        116.367172,
+        117.95
+      ],
+      "nearest_ground_via_distances_mm": {
+        "Y1.2": 0.65,
+        "Y1.4": 0.66,
+        "C4.2": 0.825,
+        "C5.2": 0.738241
+      },
+      "l2_uncovered_reference_mm2": 0.0,
+      "l2_uncovered_crystal_mm2": 0.0,
+      "clock_copper_total_mm": 14.264823,
+      "body_clearance_target_mm": 8.5,
+      "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
+    },
+    "usb_before": {
+      "A": {
+        "D+_mm": 15.2979,
+        "D-_mm": 19.6652,
+        "skew_mm": 4.3673
+      },
+      "B": {
+        "D+_mm": 16.2979,
+        "D-_mm": 17.136,
+        "skew_mm": 0.8381
+      }
+    },
+    "usb_after": {
+      "A": {
+        "D+_mm": 17.6111,
+        "D-_mm": 20.5821,
+        "skew_mm": 2.971
+      },
+      "B": {
+        "D+_mm": 18.6111,
+        "D-_mm": 18.0529,
+        "skew_mm": 0.5582
+      }
+    },
+    "independent_qa": {
+      "before": 36,
+      "after": 39,
+      "total": 54,
+      "new_failures": [],
+      "improved": [
+        "Crystal and load-capacitor ground pads have a ground via within 1 mm",
+        "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
+        "U1 at -45° and AE1 at +90° have a straight feed through L1 and connected RF shunts"
+      ],
+      "remaining": [
+        "Antenna-to-crystal body gap meets the 8.5 mm project target",
+        "Both logos keep at least 0.25 mm from the board edge",
+        "Codex and personal logos are native graphics on front and back silkscreen respectively",
+        "Crystal and load capacitors are on the front beside the MCU",
+        "Crystal underside excludes routing and pads on the back and both inner layers",
+        "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+        "Each USB data net has two matched front/back transitions",
+        "Every PCB copper pad matches the schematic netlist",
+        "Header column center spacing is 15.5 mm",
+        "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+        "L2 is on the back with continuous filtered supply paths and C11 on the front",
+        "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+        "QFN32 header alternatives use GPIO8 and GPIO14; GPIO10/11 are absent",
+        "USB TVS is on the back; both buttons are on the front",
+        "WS2812B data is level shifted by the diode and 5 V pull-up without the removed buffer"
+      ]
+    }
+  },
+  "manufacturing": {
+    "board_mm": [
+      18,
+      28,
+      1.6
+    ],
+    "layers": 4,
+    "finish": "Leaded HASL",
+    "controlled_impedance": false,
+    "drills": {
+      "0.15": 67,
+      "0.8": 24,
+      "0.6": 4,
+      "0.65": 2
+    },
+    "all_97_drill_slot_features_match_source_within_mm": 0.00051,
+    "via_land_flashes_per_layer": [
+      67,
+      67,
+      67,
+      67
+    ],
+    "vippo_positions": [
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.953553",
+        "y_mm": "117.28934",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "107.832233",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.246447",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "110.094975",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.226346",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.53934",
+        "y_mm": "118.703553",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.014214",
+        "y_mm": "119.057107",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.892893",
+        "y_mm": "119.622792",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.6",
+        "y_mm": "120.329899",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      }
+    ],
+    "native_erc_violations": 0,
+    "native_drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "supplemental_hole_clearance_mm": 0.2,
+    "supplemental_unique_interfaces": 2,
+    "usb_npth_to_pad_mm": 0.1944,
+    "cam_confirmation": [
+      "Nine U1.33 epoxy-filled and copper-capped holes",
+      "Two USB NPTH-to-GND-pad clearances"
+    ]
+  }
+}

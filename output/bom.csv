@@ -1,60 +1,46 @@
 Reference,Value,MPN,Footprint,Populate,Note
-U1,ESP32-C6,ESP32-C6,Pico:QFN40_ESP32_C6_Compact,YES,"QFN40, NOT the pin-incompatible C6FH4 QFN32"
-C3,1.5pF,1.5pF,Capacitor_SMD:C_0201_0603Metric,YES,"C0G; RF initial value, VNA tuning required"
-L1,2.4nH,2.4nH,Inductor_SMD:L_0201_0603Metric,YES,High-Q RF; initial value
-C2,1.5pF,1.5pF,Capacitor_SMD:C_0201_0603Metric,YES,C0G; RF initial value
-C16,10pF,10pF,Capacitor_SMD:C_0201_0603Metric,YES,C0G DC-block / tuning initial value
-L3,DNP,DNP,Inductor_SMD:L_0201_0603Metric,NO,Shunt RF tuning option
-C17,DNP,DNP,Capacitor_SMD:C_0201_0603Metric,NO,Antenna pi input shunt
-R6,0R,0R,Resistor_SMD:R_0201_0603Metric,YES,Antenna pi series tuning option
-C18,DNP,DNP,Capacitor_SMD:C_0201_0603Metric,NO,Antenna pi output shunt
-AE1,RFANT5220110A0T,RFANT5220110A0T,Walsin_Antenna:RFANT5220110A0T,YES,"Pad 2 stays open with axial end copper; right-aligned horizontal prototype, 20x3.8 mm all-layer clearance; RF validation required"
-D1,PESD5V0F1BL-Q,PESD5V0F1BL-Q,Diode_SMD:D_SOD-882,NO,0.4 pF antenna ESD option; original 15 pF ESD9B is unsuitable
+AE1,RFANT5220110A0T,RFANT5220110A0T,Walsin_Antenna:RFANT5220110A0T,YES,"Left-side horizontal prototype, feed on the right. Retain the axial floating end electrode and the four-layer head clearance. Tune 2.4 GHz matching on the assembled board."
+C2,2.4pF,0201 2.4pF 50V C0G/NP0,Capacitor_SMD:C_0201_0603Metric,YES,"Seeed XIAO ESP32-C6 v1.0 onboard ceramic-antenna branch; reference starting value, tune on this board"
+C3,2.2pF,0201 2.2pF 50V C0G/NP0,Capacitor_SMD:C_0201_0603Metric,YES,"Seeed XIAO ESP32-C6 v1.0 onboard ceramic-antenna branch; reference starting value, tune on this board"
+C4,12pF,12pF,Capacitor_SMD:C_0402_1005Metric,YES,C0G; assumes about 2 pF stray; trim frequency on hardware
+C5,12pF,12pF,Capacitor_SMD:C_0402_1005Metric,YES,C0G; crystal load tuning
 C8,10uF,10uF,Capacitor_SMD:C_0402_1005Metric,YES,"Main bulk; 0402, 10 V minimum; X5R reference; verify effective capacitance under DC bias"
 C9,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,Main bulk; X7R 10 V minimum
 C10,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,Main HF; X7R 10 V minimum
+C11,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,YES,V3A local 100 nF after L2 for FH4 pins 2 and 3; 0402 X7R 16 V.
 C12,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,U1 pin 5; X7R 10 V minimum
 C13,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,U1 pin 28; X7R 10 V minimum
-C14,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,U1 pin 37; X7R 10 V minimum
-C15,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,U1 pin 40; X7R 10 V minimum
-L2,2.0nH,2.0nH,Inductor_SMD:L_0402_1005Metric,YES,"RF supply filter; Irated >= 500 mA, low DCR"
-C11,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,U1 pins 2/3 local bypass
+C14,1uF,GRM155Z71A105KE01D,Capacitor_SMD:C_0402_1005Metric,YES,"FH4 VDDA1/VDDA2 local 1 uF on +3V3, nearest pin 29; 0402 10 V."
+C15,10nF,GRM155R71E103KA01D,Capacitor_SMD:C_0402_1005Metric,YES,"FH4 VDDA1/VDDA2 local 10 nF on +3V3, nearest pin 32; 0402 X7R 25 V."
 C19,10uF,10uF,Capacitor_SMD:C_0402_1005Metric,YES,"U1 pin 2 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"
 C20,10uF,10uF,Capacitor_SMD:C_0402_1005Metric,YES,"U1 pin 3 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"
-U3,W25Q32JVSNIQ,W25Q32JVSNIQ,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,YES,"SOIC-8 150 mil; 3.9 x 4.9 mm body; no exposed pad; 4 MB, 2.7-3.6 V"
-R17,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-R1,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-R2,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-R3,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-R4,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-R5,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Place at U1; SPI clock defaults to 40 MHz for bring-up
-C6,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,At flash VCC
-C7,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,At U1 VDD_SPI pin
-R18,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Crystal series link; 0R per ESP32-C6-WROOM-1/1U v1.4 figs 8-1/8-2 (R4); former L4
-Y1,40MHz / CL=8pF,E9X400081G08,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,YES,"Eaton E9X; 40 MHz, CL 8 pF, initial tolerance 10 ppm, ESR <=50 ohm; verify assembled frequency"
-C4,12pF,12pF,Capacitor_SMD:C_0402_1005Metric,YES,C0G; assumes about 2 pF stray; trim frequency on hardware
-C5,12pF,12pF,Capacitor_SMD:C_0402_1005Metric,YES,C0G; crystal load tuning
-J1,USB4105-GF-A,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,YES,
-R10,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,1%; one Rd per CC pin
-R11,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,"1%; USB-C sink, no PD"
-D4,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,YES,
-D3,ESD9B5.0ST5G,ESD9B5.0ST5G,Diode_SMD:D_SOD-923,YES,Move original 15 pF TVS to USB power rail
-D5,BAT760-7,BAT760-7,Diode_SMD:D_SOD-323,YES,"Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed"
-U2,AP2112K-3.3,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,YES,600 mA peak rating; continuous load limited by SOT25 dissipation
-C22,10uF,10uF,Capacitor_SMD:C_0402_1005Metric,YES,"Regulator input; 0402, 10 V minimum; X5R reference; verify effective capacitance under DC bias"
-C23,22uF,22uF,Capacitor_SMD:C_0402_1005Metric,YES,"Regulator output; 0402, 22 uF nominal, 10 V minimum; X5R reference; verify effective capacitance under DC bias"
-C24,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,
-R7,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,
 C21,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,
-SW1,RESET,KMR221GLFS,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,YES,
-R8,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,
-SW2,BOOT,KMR221GLFS,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,YES,
-R9,3.3k,3.3k,Resistor_SMD:R_0402_1005Metric,YES,GPIO8 strapping pull-up; 3.3k to 3V3 per DevKitC-1 v1.4 R6
-R14,499R,499R,Resistor_SMD:R_0402_1005Metric,YES,UART0 harmonic damping at U1
+C22,10uF,GRM155R61A106ME11D,Capacitor_SMD:C_0402_1005Metric,YES,"AP2112 VIN, 10 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at the input rail."
+C23,22uF,GRM158R61A226ME15D,Capacitor_SMD:C_0402_1005Metric,YES,"AP2112 VOUT, 22 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at 3.3 V; consumer/mobile grade."
+C24,100nF,100nF,Capacitor_SMD:C_0402_1005Metric,YES,
+C25,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,Local RGB bypass on protected +5V.
+C26,100nF,GRM155R71C104KA88D,Capacitor_SMD:C_0402_1005Metric,YES,"U5 local 100 nF bypass on protected +5V, 0402 X7R 16 V."
+D2,WS2812B-2020,WS2812B-2020,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm,YES,
+D3,ESD9B5.0ST5G,ESD9B5.0ST5G,Diode_SMD:D_SOD-923,YES,Move original 15 pF TVS to USB power rail
+D4,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,YES,
+D5,BAT760-7,BAT760-7,Diode_SMD:D_SOD-323,YES,"Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed"
+J1,USB4105-GF-A,USB4105-GF-A,Pico:USB_C_GCT_USB4105_GroundCorner,YES,"Four GND contact numbers share two lands. Local relief on the two peg-facing corners; peg centres, hole diameters, shell anchors and contact pitch follow GCT USB4105."
 J2,J2 GPIO / 2.00mm,1x12 P2.00 vertical header,Pico:PinHeader_1x12_P2.00mm_Compact,YES,
 J3,J3 GPIO / 2.00mm,1x12 P2.00 vertical header,Pico:PinHeader_1x12_P2.00mm_Compact,YES,
-D6,1N4148WS,1N4148WS-7-F,Diode_SMD:D_SOD-323,YES,"Silicon switching diode level shift: cathode to GPIO8, anode to the pulled-up WS2812B data node"
-R19,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,WS2812B data pull-up to the USB 5 V rail
+L1,3.0nH,0201 3.0nH RF high-Q inductor,Inductor_SMD:L_0201_0603Metric,YES,"Seeed XIAO ESP32-C6 v1.0 onboard ceramic-antenna branch; reference starting value, tune on this board"
+L2,2.0nH,2.0nH,Inductor_SMD:L_0402_1005Metric,YES,"RF supply filter; Irated >= 500 mA, low DCR"
+R7,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,
+R8,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,
+R9,3.3k,3.3k,Resistor_SMD:R_0402_1005Metric,YES,GPIO8 strapping pull-up; 3.3k to 3V3 per DevKitC-1 v1.4 R6
+R10,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,1%; one Rd per CC pin
+R11,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,"1%; USB-C sink, no PD"
+R14,499R,499R,Resistor_SMD:R_0402_1005Metric,YES,UART0 harmonic damping at U1
 R15,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,RGB data series link; 0R per DevKitC-1 v1.4 R17
-D2,WS2812B-2020,WS2812B-2020,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm,YES,
-C25,1uF,1uF,Capacitor_SMD:C_0402_1005Metric,YES,At RGB VDD
+R18,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Crystal series link; 0R per ESP32-C6-WROOM-1/1U v1.4 figs 8-1/8-2 (R4); former L4
+R19,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,10 kOhm RGB data pull-up on protected +5V.
+SW1,RESET,KMR221GLFS,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,YES,
+SW2,BOOT,KMR221GLFS,Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2,YES,
+U1,ESP32-C6FH4,ESP32-C6FH4,Pico:QFN32_ESP32_C6FH4,YES,"QFN32 5x5 mm, 0.5 mm pitch, 3.6x3.6 mm EPAD; integrated 4 MB flash; GPIO10/11 not bonded out"
+U2,AP2112K-3.3,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,YES,600 mA peak rating; continuous load limited by SOT25 dissipation
+U5,SN74LV1T34,SN74LV1T34DCKR,Package_TO_SOT_SMD:SOT-353_SC-70-5,YES,"GPIO8 to protected 5 V RGB data; pin 1 NC, pin 2 A, pin 3 GND, pin 4 Y, pin 5 VCC."
+Y1,40MHz / CL=8pF,E9X400081G08,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,YES,"Eaton E9X; 40 MHz, CL 8 pF, initial tolerance 10 ppm, ESR <=50 ohm; verify assembled frequency"

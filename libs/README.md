@@ -1,6 +1,15 @@
 # Local KiCad libraries
 
-`Pico_Design.kicad_sym` contains the project's embedded symbols. MCU, flash, USB TVS and logic-buffer graphics group pins to make the peripheral wiring readable; pin numbers and electrical types are retained.
+`Pico:PinHeader_1x12_P2.00mm_Compact` uses round 1.35 mm lands for pins 1–11 and a 1.35 mm square land for the ground end at pin 12. All twelve drills are 0.80 mm. Both headers use this footprint, with pin 1 at the antenna end. [Pad and clearance detail](../output/header-pad-clearance.png)
+
+The 2026-11-24 board uses the project USB4105 footprint with a 0.24 mm bevel on each peg-facing ground corner. Pin numbers, land envelopes, hole centres and shell slots follow GCT's drawing. The project library includes the SN74LV1T34 symbol with the TI SC70-5 pin assignment. The Walsin land pattern retains its floating end copper and has a small silk stroke offset near the board edge. [Project USB footprint](Pico.pretty/USB_C_GCT_USB4105_GroundCorner.kicad_mod) · [GCT drawing](https://gct.co/files/drawings/usb4105.pdf) · [TI data sheet](https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf)
+
+Rev B (updated 2026-09-12) uses the unmodified official `espressif-kicad-addon:ESP32-C6FH4` symbol. Its graphics, pin locations, electrical types and library properties match the installed Espressif add-on and the archived `Espressif-ESP32-C6FH4-reference.kicad_sym`. Peripheral wires follow the original symbol geometry. The custom FH4 symbol has been removed from `Pico_Design.kicad_sym`.
+
+The project `sym-lib-table` resolves `espressif-kicad-addon` through `${KICAD10_3RD_PARTY}/symbols/com_github_espressif_kicad-libraries/Espressif.kicad_sym`; install the Espressif library add-on through KiCad's Plugin and Content Manager on another machine. The schematic also embeds the exact official symbol. The existing U1 footprint is retained as a schematic instance override; the PCB did not change during this symbol replacement. See [verification](../output/official-fh4-symbol.json).
+
+`Pico:QFN32_ESP32_C6FH4` uses the copper land pattern of KiCad's `Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm`. Its 3.6 mm thermal land has a central solder-mask island for nine tented ground vias and six peripheral paste windows. See the [manufacturing review](../docs/JLC_FREE_4L_20261124.md). The pin-1 silk marker is moved to F.Fab to meet the existing silk clearance. The MCU pad numbering, 0.5 mm pitch and 3.6 mm exposed pad are unchanged. U1 and D2 use [local nominal package preview models](preview_models/README.md) because their original STEP references do not resolve; these are not exact manufacturing models. See [Rev B migration](../docs/ESP32_C6FH4_MIGRATION.md). The following external-flash symbols are retained as historical library content and are not instantiated in Rev B.
+`Pico_Design.kicad_sym` contains the project's embedded symbols. Legacy QFN40 MCU, flash, USB TVS and logic-buffer graphics group pins to make the peripheral wiring readable; pin numbers and electrical types are retained. U1 in Rev B uses the separate official add-on symbol described above.
 
 `Memory_Flash__W25Q32JVSN` uses the eight-pin W25Q32JVSNIQ SOIC-8 (150 mil) pinout. The former WSON exposed-pad pin 9 is removed; the other pin locations retain the existing visible peripheral wiring.
 

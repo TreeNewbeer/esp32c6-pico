@@ -1,0 +1,15 @@
+#VRML V2.0 utf8
+# WS2812B-2020 nominal 2.2 x 2.0 x 0.84 mm terminal envelope. Preview only.
+# Source: https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf page 2.
+# Die positions and colors are schematic, not manufacturing or photometric data.
+Transform { translation 0.0000000 0.0000000 0.0551181 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.88 0.84 } } geometry Box { size 0.8661417 0.7874016 0.1102362 } } ] }
+Transform { translation 0.0000000 0.0000000 0.2204724 children [ Shape { appearance Appearance { material Material { diffuseColor 0.96 0.94 0.82 } } geometry Box { size 0.5708661 0.7480315 0.2204724 } } ] }
+Transform { translation -0.2952756 -0.1968504 0.0098425 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.69 0.72 } } geometry Box { size 0.2755906 0.2755906 0.0196850 } } ] }
+Transform { translation -0.2952756 0.1968504 0.0098425 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.69 0.72 } } geometry Box { size 0.2755906 0.2755906 0.0196850 } } ] }
+Transform { translation 0.2952756 -0.1968504 0.0098425 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.69 0.72 } } geometry Box { size 0.2755906 0.2755906 0.0196850 } } ] }
+Transform { translation 0.2952756 0.1968504 0.0098425 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.69 0.72 } } geometry Box { size 0.2755906 0.2755906 0.0196850 } } ] }
+Transform { translation 0.0000000 0.1377953 0.3309055 children [ Shape { appearance Appearance { material Material { diffuseColor 0.16 0.17 0.16 } } geometry Box { size 0.1732283 0.1968504 0.0003937 } } ] }
+Transform { translation -0.1102362 -0.1456693 0.3309055 children [ Shape { appearance Appearance { material Material { diffuseColor 0.65 0.18 0.15 } } geometry Box { size 0.0629921 0.0629921 0.0003937 } } ] }
+Transform { translation 0.0000000 -0.1456693 0.3309055 children [ Shape { appearance Appearance { material Material { diffuseColor 0.2 0.55 0.22 } } geometry Box { size 0.0629921 0.0629921 0.0003937 } } ] }
+Transform { translation 0.1102362 -0.1456693 0.3309055 children [ Shape { appearance Appearance { material Material { diffuseColor 0.15 0.26 0.66 } } geometry Box { size 0.0629921 0.0629921 0.0003937 } } ] }
+Transform { translation -0.3818898 0.3070866 0.1106299 children [ Shape { appearance Appearance { material Material { diffuseColor 0.25 0.25 0.24 } } geometry Box { size 0.0629921 0.0787402 0.0007874 } } ] }

@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-20",
+  "board_sha256_before": "49e80da9bb63761bb72459a16cdcd4d7e22c338e6e865a073966d4cdeb440b91",
+  "board_sha256_after": "57b9e4af1a0bc16ef15461600ab0bbed13079ff4dcc3899046e04a296230ddb8",
+  "source_files_sha256": {
+    "esp32-c6-pico.kicad_pcb": "57b9e4af1a0bc16ef15461600ab0bbed13079ff4dcc3899046e04a296230ddb8",
+    "esp32-c6-pico.kicad_pro": "5c880dab4da0ece03765467ea11c528f81dcb35b92c0dde2cd7a65c53cc66ee7",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606",
+    "design-spec.json": "3d3d516731ce106367a00f7744a75c056ea51413ba0582566d74c82f99ef0b65",
+    "fp-lib-table": "c453e6c87d74f2953b150cc6320d18c8f84fd7f7880b1450b3026583c3dddaa7",
+    "sym-lib-table": "27d5e70264295df35814fdb3ffd4b7c31b118eabf2e07b7121386c737c7d9864"
+  },
+  "board_thickness_mm": 1.6,
+  "surface_finish": "Leaded HASL / 有铅喷锡",
+  "dielectric_stackup": "Nominal CAD placeholder only: 0.1 / 1.295 / 0.1 mm dielectrics; thickness constraints disabled. Factory standard 1.6 mm stack-up, no custom impedance order.",
+  "all_footprints_tracks_vias_zones_outline_unchanged": true,
+  "native_drc_violations": 0,
+  "unconnected": 0,
+  "parity": 0,
+  "legacy_qa_passed": 37,
+  "legacy_qa_total": 54,
+  "updated_user_drawing_uuid": "ae61dbc5-e9eb-4a76-86c4-3cfd0be52312",
+  "via_sizes_unchanged": true,
+  "backup": "D:\\Colin\\projects\\pcbs\\esp32-c6-pico\\esp32-c6-pico\\tmp\\default-16-20260920-003348\\original",
+  "notes": "Thickness tolerance and RF performance not bench-validated. Via tier assessment is separate; no failed enlarged-via candidate has been promoted."
+}

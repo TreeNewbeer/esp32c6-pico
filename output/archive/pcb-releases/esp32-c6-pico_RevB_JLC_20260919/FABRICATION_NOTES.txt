@@ -1,0 +1,54 @@
+ESP32-C6-PICO REV B — BARE PCB / 裸板生产说明
+Review date: 2026-09-19. Prototype release, subject to CAM confirmation.
+
+板参数 / Board parameters
+4 layers, FR-4, nominal 0.80 mm, finished outline 18.00 x 28.00 mm.
+ENIG / 沉金；green solder mask / 绿油；white silkscreen / 白字。
+Nominal copper: outer 1 oz, inner 0.5 oz. Confirm available 0.8 mm stack-up.
+Layer order: F_Cu.gtl = L1 top; In1_Cu.g1 = L2; In2_Cu.g2 = L3; B_Cu.gbl = L4 bottom.
+Gerber RS-274X with X2 attributes, metric absolute coordinates, 4.6 precision.
+Excellon metric absolute decimal; PTH and NPTH separate; G85 slots are intentional.
+No PCB assembly, BOM, CPL or stencil order is requested by this package.
+The paste files are included to match the reference project format. Bottom paste is empty.
+The single closed Edge_Cuts contour is the ONLY cutting outline; use its CENTERLINE.
+Absolute Gerber outline: X 101.000 to 119.000, Y -138.000 to -110.000 mm.
+Do not interpret drawings in this note/image as extra board edges or a panel.
+
+必须确认 / REQUIRED CAM CONFIRMATIONS
+1. U1.33 contains NINE via-in-pad holes: EPOXY FILLED AND COPPER PLATED OVER (VIPPO).
+   下面九孔必须树脂塞孔、磨平并电镀盖铜；普通盖油或阻焊塞孔不能替代。
+   Required on both ends; keep the top QFN exposed-pad solderable surface flat.
+   Match VIPPO_MAP.png and the absolute drill coordinates below. Five holes are
+   0.15 mm; four are 0.20 mm. These are through holes from L1 to L4.
+   All other vias: tent both sides, as supplied mask data. Do not fill component
+   PTHs, connector slots or NPTHs. Do not add mask over U1's top exposed pad.
+2. J1 has two 0.65 mm NPTH locating holes at (107.110,-132.120) and
+   (112.890,-132.120), each about 0.1944 mm from an adjacent TOP GND pad.
+   This is the preserved USB4105-GF-A footprint. Please confirm capability and
+   tolerances before fabrication; do NOT silently move holes or change pad shapes.
+   两处 USB 定位孔至邻近焊盘约 0.1944 mm，低于本次补充审查的 0.20 mm 值；
+   请工程确认可生产后再投产，不接受擅自改孔位、焊盘或板框。
+3. RF/USB impedance has NOT been validated against a factory stack-up. The job
+   file does not claim controlled impedance. Confirm the available 0.8 mm stack-up;
+   do not widen or move RF/USB tracks without designer review. This is a prototype.
+4. Preserve the antenna copper and all-layer clearance at the top. Do not add
+   copper thieving, order number or markings in the antenna area or on solder pads.
+   Use the existing Gerber silkscreen. Some small logo/footprint strokes are below
+   0.15 mm and may lose fine detail; contact designer if electrical geometry needs change.
+
+VIPPO coordinate list — mm, ABSOLUTE EXCELLON / GERBER axes
+ID     X          Y        DRILL  PAD
+01   108.000   -117.000  0.200  0.450
+02   108.000   -118.000  0.200  0.450
+03   109.000   -118.000  0.200  0.450
+04   110.000   -118.000  0.200  0.450
+05   109.500   -118.700  0.150  0.300
+06   107.600   -118.900  0.150  0.300
+07   110.300   -119.500  0.150  0.300
+08   107.600   -119.900  0.150  0.300
+09   109.500   -120.000  0.150  0.300
+
+Drill totals: 89 round PTH (65 vias + 24 header holes), 4 plated USB slots,
+2 round NPTH. Total 95 hole/slot features. No blind/buried vias.
+Choose “Confirm production files” / “生产稿确认” and resolve items 1–3 before release.
+This ZIP can be uploaded for CAM review; it is not unconditional mass-production approval.

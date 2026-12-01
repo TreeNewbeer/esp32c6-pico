@@ -1,0 +1,1319 @@
+{
+  "date": "2026-09-19T16:58:36+08:00",
+  "backup": "tmp/drc-micro-20260919-164138/original/esp32-c6-pico.kicad_pcb",
+  "source_sha256": "52a60f5bb2ffcb31a1f2969212a51a8ad8ef79de76d632fc6daf26f73b2b4e40",
+  "board_sha256": "3c7097683ae7b2b7c185d3e53d24d0eb3c3e4b25a3c4a688b23a3325ca2abdb0",
+  "baseline": {
+    "drc_errors": 9,
+    "drc_warnings": 27,
+    "unconnected": 5,
+    "qa_passed": 31,
+    "qa_total": 54
+  },
+  "final": {
+    "erc_violations": 0,
+    "drc_errors": 0,
+    "drc_warnings": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "qa_passed": 37,
+    "qa_total": 54
+  },
+  "footprint_moves": [
+    {
+      "ref": "C25",
+      "before_mm": [
+        115.85,
+        121.3
+      ],
+      "after_mm": [
+        115.95,
+        121.3
+      ],
+      "distance_mm": 0.1
+    },
+    {
+      "ref": "D4",
+      "before_mm": [
+        106.1625,
+        128.1
+      ],
+      "after_mm": [
+        105.9125,
+        128.1
+      ],
+      "distance_mm": 0.25
+    },
+    {
+      "ref": "C23",
+      "before_mm": [
+        115.95,
+        127.45
+      ],
+      "after_mm": [
+        116.0,
+        127.45
+      ],
+      "distance_mm": 0.05
+    }
+  ],
+  "other_footprints_unchanged": 41,
+  "all_component_sides_rotations_values_footprints_unchanged": true,
+  "tracks_and_vias_modified": [
+    {
+      "uuid": "53a7a6ed-da42-4b73-9f5a-7147652b8596",
+      "before": {
+        "net": "+3V3",
+        "start_mm": [
+          115.0,
+          127.96
+        ],
+        "end_mm": [
+          115.92,
+          127.96
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "+3V3",
+        "start_mm": [
+          115.0,
+          127.96
+        ],
+        "end_mm": [
+          115.97,
+          127.96
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "0490ce01-9144-4f65-8f6b-57fe45248ab3",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.410001,
+          129.960001
+        ],
+        "end_mm": [
+          112.720001,
+          129.65
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.410001,
+          129.960001
+        ],
+        "end_mm": [
+          112.720001,
+          129.65
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "1d30e0b0-417e-4815-9c54-2b2bdc10d219",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          113.55,
+          119.785
+        ],
+        "end_mm": [
+          114.665,
+          120.9
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          113.55,
+          119.785
+        ],
+        "end_mm": [
+          114.665,
+          120.9
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "40db1cdd-df51-433f-a5fc-6fa4c517cf87",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          115.42,
+          129.65
+        ],
+        "end_mm": [
+          115.8,
+          130.03
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          115.42,
+          129.65
+        ],
+        "end_mm": [
+          115.8,
+          130.03
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "a1936a41-e26c-46c6-a359-0d9829b8207c",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          115.77,
+          120.9
+        ],
+        "end_mm": [
+          115.85,
+          120.82
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          115.87,
+          120.9
+        ],
+        "end_mm": [
+          115.95,
+          120.82
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "c9dd0ce0-6422-40e1-9087-2878f89643f4",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          106.1625,
+          128.2125
+        ],
+        "end_mm": [
+          107.1875,
+          128.2125
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          106.1625,
+          128.2125
+        ],
+        "end_mm": [
+          106.9375,
+          128.2125
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "ce0a05f7-e42a-4f5f-b964-235b34886a93",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          107.675,
+          128.2125
+        ],
+        "end_mm": [
+          107.7875,
+          128.1
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          107.425,
+          128.2125
+        ],
+        "end_mm": [
+          107.5375,
+          128.1
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "ce17b1da-6f5f-431b-b1dd-0b1e79fda1f2",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          113.55,
+          119.7
+        ],
+        "end_mm": [
+          113.55,
+          119.785
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          113.55,
+          119.7
+        ],
+        "end_mm": [
+          113.55,
+          119.785
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "dad8de83-9e7b-4947-aadb-6cb4f62b3694",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.4,
+          129.970001
+        ],
+        "end_mm": [
+          112.410001,
+          129.960001
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.4,
+          129.970001
+        ],
+        "end_mm": [
+          112.410001,
+          129.960001
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "f69f22ee-2f47-4f48-bab9-635fd93b6755",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.720001,
+          129.65
+        ],
+        "end_mm": [
+          115.42,
+          129.65
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          112.720001,
+          129.65
+        ],
+        "end_mm": [
+          115.42,
+          129.65
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "f9814c8b-385f-4a16-9fed-025911f810d2",
+      "before": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          114.665,
+          120.9
+        ],
+        "end_mm": [
+          115.77,
+          120.9
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      },
+      "after": {
+        "net": "VBUS_USB",
+        "start_mm": [
+          114.665,
+          120.9
+        ],
+        "end_mm": [
+          115.87,
+          120.9
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.2,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "379676c2-6bf4-489e-ae46-3cb05d38e0e1",
+      "before": {
+        "net": "USB_D+",
+        "start_mm": [
+          105.025,
+          126.825
+        ],
+        "end_mm": [
+          105.025,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D+",
+        "start_mm": [
+          105.025,
+          126.825
+        ],
+        "end_mm": [
+          104.775,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "3bd04758-b3f6-464c-9923-8def0b8a85ed",
+      "before": {
+        "net": "USB_D+",
+        "start_mm": [
+          105.025,
+          127.15
+        ],
+        "end_mm": [
+          107.3,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D+",
+        "start_mm": [
+          104.775,
+          127.15
+        ],
+        "end_mm": [
+          107.05,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "5e226be6-6d84-4687-9aaa-930795df5786",
+      "before": {
+        "net": "USB_D+",
+        "start_mm": [
+          107.962499,
+          127.15
+        ],
+        "end_mm": [
+          107.3,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D+",
+        "start_mm": [
+          107.712499,
+          127.15
+        ],
+        "end_mm": [
+          107.05,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "ccd0d86b-5907-44ca-8784-7de398e08f96",
+      "before": {
+        "net": "USB_D+",
+        "start_mm": [
+          108.4,
+          127.587501
+        ],
+        "end_mm": [
+          107.962499,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D+",
+        "start_mm": [
+          108.4,
+          127.587501
+        ],
+        "end_mm": [
+          107.712499,
+          127.15
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "67191819-5be2-43b0-8e3b-8709c847f35d",
+      "before": {
+        "net": "USB_D-",
+        "start_mm": [
+          104.2,
+          129.05
+        ],
+        "end_mm": [
+          105.025,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D-",
+        "start_mm": [
+          104.2,
+          129.05
+        ],
+        "end_mm": [
+          104.775,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "ce43b097-99b8-4a2f-a58f-266c234de8dd",
+      "before": {
+        "net": "USB_D-",
+        "start_mm": [
+          108.2,
+          129.05
+        ],
+        "end_mm": [
+          107.3,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D-",
+        "start_mm": [
+          108.2,
+          129.05
+        ],
+        "end_mm": [
+          107.05,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "edf5946d-70e6-4845-b62e-7d1f4ffa489b",
+      "before": {
+        "net": "USB_D-",
+        "start_mm": [
+          105.025,
+          129.05
+        ],
+        "end_mm": [
+          107.3,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "USB_D-",
+        "start_mm": [
+          104.775,
+          129.05
+        ],
+        "end_mm": [
+          107.05,
+          129.05
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "099ddf00-d0b1-404b-ae14-44cc7677486e",
+      "before": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.598989,
+          119.365
+        ],
+        "end_mm": [
+          114.598989,
+          119.671011
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.898989,
+          119.24
+        ],
+        "end_mm": [
+          114.598989,
+          119.671011
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98",
+      "before": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.598989,
+          119.365
+        ],
+        "end_mm": [
+          114.598989,
+          119.365
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.3,
+        "type": "via"
+      },
+      "after": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.898989,
+          119.24
+        ],
+        "end_mm": [
+          114.898989,
+          119.24
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.3,
+        "type": "via"
+      }
+    },
+    {
+      "uuid": "48b4a876-e47b-4283-9bcc-9c739f2e0ab6",
+      "before": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          112.336011,
+          119.363989
+        ],
+        "end_mm": [
+          114.6,
+          119.363989
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          112.336011,
+          119.363989
+        ],
+        "end_mm": [
+          114.775,
+          119.363989
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "4c21a796-3596-41cf-815b-26e08c2a1f0f",
+      "before": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.6,
+          119.363989
+        ],
+        "end_mm": [
+          114.598989,
+          119.365
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DATA_5V",
+        "start_mm": [
+          114.775,
+          119.363989
+        ],
+        "end_mm": [
+          114.898989,
+          119.24
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "122e0fce-36bc-4d48-8878-7e3861724a16",
+      "before": {
+        "net": "LED_DIN",
+        "start_mm": [
+          116.154358,
+          121.275
+        ],
+        "end_mm": [
+          116.47,
+          120.959358
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DIN",
+        "start_mm": [
+          116.304358,
+          121.275
+        ],
+        "end_mm": [
+          116.62,
+          120.959358
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "61bc4d68-7633-4347-a1e0-a36839c225e7",
+      "before": {
+        "net": "LED_DIN",
+        "start_mm": [
+          116.47,
+          120.959358
+        ],
+        "end_mm": [
+          116.47,
+          119.7
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DIN",
+        "start_mm": [
+          116.62,
+          120.959358
+        ],
+        "end_mm": [
+          116.47,
+          119.7
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "c0fbd87c-fe7e-4f30-8212-cdfcc05e5073",
+      "before": {
+        "net": "LED_DIN",
+        "start_mm": [
+          115.39,
+          121.275
+        ],
+        "end_mm": [
+          116.154358,
+          121.275
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "LED_DIN",
+        "start_mm": [
+          115.39,
+          121.275
+        ],
+        "end_mm": [
+          116.304358,
+          121.275
+        ],
+        "layer": "F.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "783ba823-1347-4322-916e-c7ac7c5c836d",
+      "before": {
+        "net": "GPIO23",
+        "start_mm": [
+          114.161106,
+          115.55
+        ],
+        "end_mm": [
+          117.4,
+          115.55
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "GPIO23",
+        "start_mm": [
+          114.111106,
+          115.55
+        ],
+        "end_mm": [
+          117.4,
+          115.55
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "a5fcd6b0-a6c8-45f3-81ee-c1244c089231",
+      "before": {
+        "net": "GPIO23",
+        "start_mm": [
+          113.8,
+          117.1
+        ],
+        "end_mm": [
+          113.8,
+          115.911106
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "GPIO23",
+        "start_mm": [
+          113.8,
+          117.1
+        ],
+        "end_mm": [
+          113.8,
+          115.861106
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    },
+    {
+      "uuid": "cd5a4c8d-96ec-433b-afa7-8467c6173d01",
+      "before": {
+        "net": "GPIO23",
+        "start_mm": [
+          113.8,
+          115.911106
+        ],
+        "end_mm": [
+          114.161106,
+          115.55
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      },
+      "after": {
+        "net": "GPIO23",
+        "start_mm": [
+          113.8,
+          115.861106
+        ],
+        "end_mm": [
+          114.111106,
+          115.55
+        ],
+        "layer": "In2.Cu",
+        "width_mm": 0.15,
+        "type": "track"
+      }
+    }
+  ],
+  "tracks_and_vias_added": [
+    {
+      "uuid": "7aae3c21-50e6-4a0b-a924-663a2f40ed0d",
+      "net": "+3V3",
+      "start_mm": [
+        106.375,
+        113.875
+      ],
+      "end_mm": [
+        106.9,
+        113.865
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.2,
+      "type": "track"
+    },
+    {
+      "uuid": "8563b70e-6042-40fc-b1d6-9c681c3cd343",
+      "net": "+3V3",
+      "start_mm": [
+        106.375,
+        113.875
+      ],
+      "end_mm": [
+        106.375,
+        113.875
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3,
+      "type": "via"
+    },
+    {
+      "uuid": "80bb863d-439a-4dc1-962c-4b490d232334",
+      "net": "GND",
+      "start_mm": [
+        105.55,
+        127.7
+      ],
+      "end_mm": [
+        105.55,
+        127.7
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3,
+      "type": "via"
+    },
+    {
+      "uuid": "e1cb6b3a-56e2-4012-81f8-774192eccd68",
+      "net": "GND",
+      "start_mm": [
+        114.55,
+        118.2
+      ],
+      "end_mm": [
+        114.55,
+        118.2
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3,
+      "type": "via"
+    },
+    {
+      "uuid": "e852304b-890a-4e02-a548-67579a0a7cb7",
+      "net": "GND",
+      "start_mm": [
+        105.35,
+        117.6
+      ],
+      "end_mm": [
+        105.35,
+        117.6
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3,
+      "type": "via"
+    },
+    {
+      "uuid": "c6270f93-5878-48cd-bf3f-b5287b460ffb",
+      "net": "CHIP_EN",
+      "start_mm": [
+        103.9,
+        114.58
+      ],
+      "end_mm": [
+        104.87,
+        114.58
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.15,
+      "type": "track"
+    }
+  ],
+  "tracks_and_vias_removed": [
+    {
+      "uuid": "292ee400-0536-4788-ad83-eea9a734a610",
+      "net": "VBUS_USB",
+      "start_mm": [
+        111.65,
+        125.85
+      ],
+      "end_mm": [
+        111.65,
+        125.85
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3,
+      "type": "via"
+    }
+  ],
+  "ordinary_vias_explicitly_tented": [
+    "67e06ed9-8f9f-4a96-bbda-75b393be7047",
+    "987ceac6-fdd7-48a3-adac-65863fa58c3b",
+    "db626788-ae2e-4ff8-b3d2-4d2ca8da029d",
+    "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b",
+    "2ce5d8c0-f624-4614-ad0f-381dcc5531c6",
+    "8b6ba85e-7333-4948-a081-caa27b2f3e58",
+    "dc6c03bd-df76-4f56-8098-032c2636ce90",
+    "013ecb42-33f5-4c40-ab6b-c8c37f849892",
+    "cc799b9e-a40e-4b66-bd83-9516fece0939",
+    "1bf16cf5-3a5a-4d4f-a095-2ef181639147",
+    "aadea9d0-dfe0-4cbc-aec8-5678518813e7",
+    "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98",
+    "9a9735c5-79a4-468f-bce1-ae6c059cad2f"
+  ],
+  "local_connections": [
+    {
+      "kind": "ground_island",
+      "pads": [
+        "D4.2"
+      ],
+      "via_mm": [
+        105.55,
+        127.7
+      ],
+      "distance_mm": 0.8721381771256089
+    },
+    {
+      "kind": "ground_island",
+      "pads": [
+        "C14.2"
+      ],
+      "via_mm": [
+        114.55,
+        118.2
+      ],
+      "distance_mm": 0.5303772242470457
+    },
+    {
+      "kind": "ground_island",
+      "pads": [
+        "C10.2",
+        "C9.2",
+        "C8.2",
+        "C21.2",
+        "C12.2"
+      ],
+      "via_mm": [
+        105.35,
+        117.6
+      ],
+      "distance_mm": 0.4726520919238575
+    },
+    {
+      "kind": "local_supply_bridge",
+      "via_mm": [
+        106.375,
+        113.875
+      ],
+      "source_pad": "L2.1",
+      "distance_mm": 0.5250952294584346
+    }
+  ],
+  "silkscreen_changes": {
+    "LOGO_KZL_uniform_scale": 0.9,
+    "original_logo_layer_and_pattern_preserved": true,
+    "RST": {
+      "position_mm": [
+        103.8,
+        124.6
+      ],
+      "angle_deg": 90
+    },
+    "BOOT": {
+      "position_mm": [
+        116.4,
+        124.6
+      ],
+      "angle_deg": 90
+    },
+    "footprint_library_graphics_unchanged": true
+  },
+  "unchanged": [
+    "schematics",
+    "project rules and severities",
+    "custom design rules",
+    "board outline",
+    "rule areas",
+    "copper-zone boundaries",
+    "component net assignments",
+    "component sides and rotations"
+  ],
+  "copper_refilled": true,
+  "qa_failed": [
+    {
+      "check": "Every PCB copper pad matches the schematic netlist",
+      "passed": false,
+      "detail": [
+        [
+          "AE1",
+          "2",
+          "unconnected-(AE1-SOLDER-Pad2)",
+          "unconnected-(AE1-SOLDER-Pad2)_1"
+        ],
+        [
+          "AE1",
+          "2",
+          "unconnected-(AE1-SOLDER-Pad2)",
+          "unconnected-(AE1-SOLDER-Pad2)_2"
+        ]
+      ]
+    },
+    {
+      "check": "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "passed": false,
+      "detail": {
+        "symbol": "espressif-kicad-addon:ESP32-C6FH4",
+        "unmodified_official_symbol": false
+      }
+    },
+    {
+      "check": "QFN32 header alternatives use GPIO8 and GPIO14; GPIO10/11 are absent",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "WS2812B data is level shifted by the diode and 5 V pull-up without the removed buffer",
+      "passed": false,
+      "detail": {
+        "D6": "GPIO8",
+        "pull_up": "VBUS_USB",
+        "data_node": [
+          [
+            "D6",
+            "2"
+          ],
+          [
+            "R15",
+            "1"
+          ],
+          [
+            "R19",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "check": "USB TVS is on the back; both buttons are on the front",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Header column center spacing is 15.5 mm",
+      "passed": false,
+      "detail": 15.699999999999989
+    },
+    {
+      "check": "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "passed": false,
+      "detail": {
+        "J2": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        },
+        "J3": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        }
+      }
+    },
+    {
+      "check": "Antenna remains on the right and its shunt joins the short front-layer RF feed",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Each USB data net has two matched front/back transitions",
+      "passed": false,
+      "detail": {
+        "USB_D+": 0,
+        "USB_D-": 0
+      }
+    },
+    {
+      "check": "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "passed": false,
+      "detail": [
+        18.0,
+        3.3
+      ]
+    },
+    {
+      "check": "Codex and personal logos are native graphics on front and back silkscreen respectively",
+      "passed": false,
+      "detail": {
+        "LOGO_CODEX": {
+          "layer": "F.Silkscreen",
+          "shapes": 1,
+          "bounds_mm": [
+            116.873743,
+            110.404623,
+            118.743188,
+            112.275353
+          ]
+        },
+        "LOGO_KZL": {
+          "layer": "B.Silkscreen",
+          "shapes": 358,
+          "bounds_mm": [
+            101.139866,
+            110.120007,
+            103.489055,
+            113.065497
+          ]
+        }
+      }
+    },
+    {
+      "check": "Both logos keep at least 0.25 mm from the board edge",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "passed": false,
+      "detail": 3.65
+    },
+    {
+      "check": "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
+      "passed": false,
+      "detail": 2.31
+    },
+    {
+      "check": "Crystal and load capacitors are on the front beside the MCU",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Crystal underside excludes routing and pads on the back and both inner layers",
+      "passed": false,
+      "detail": [
+        113.967172,
+        115.85,
+        116.367172,
+        117.95
+      ]
+    },
+    {
+      "check": "L2 is on the back with continuous filtered supply paths and C11 on the front",
+      "passed": false,
+      "detail": {
+        "side": "F.Cu",
+        "position_mm": [
+          106.9,
+          114.35
+        ],
+        "output_paths_mm": {
+          "U1.2": 4.367,
+          "U1.3": 4.2842,
+          "C11.1": 3.0021,
+          "C19.1": 1.0021,
+          "C20.1": 2.0021
+        },
+        "output_vias": 0,
+        "length_method": "Copper centerline plus nominal via barrel; excludes component internals"
+      }
+    }
+  ],
+  "qa_new_failures": [],
+  "limitations": [
+    "Independent QA retains 17 input-existing failures; see named checks, do not infer all design checks pass",
+    "No physical, RF, power, USB or manufacturing tests performed",
+    "Existing 3D previews are historical and were not regenerated"
+  ],
+  "remaining_drc_blockers": []
+}

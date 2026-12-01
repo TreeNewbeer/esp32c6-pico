@@ -1,5 +1,9 @@
 # PCB 丝印图形
 
+2026-11-24 左置天线版把两组丝印移到板头右侧。从正面看，Codex 在左、奥特曼在右，两图外框水平净距 0.547 mm。359 个组成员均为原图形的平移。同日后续简化丝印时隐藏了奥特曼旁边的 C4 位号。[当前正反面截图](../../output/silkscreen-front-back.png) · [天线调整前后的板头对比](../../output/antenna-left-comparison.png)
+
+2026-11-23 的 45° 主控版将两枚标志并排印在正面。按 PCB 正面观看，左边是奥特曼，右边是 Codex，两组图形外框相距 1.385 mm。下表和 `layout.json` 保留早期版本的源图及摆位参数。[当时的正面截图](../../output/logo-spacing-comparison.png)
+
 2026-09-08：正面以 Codex 图标替换天线旁的 `2.4 GHz` 和 `NO COPPER`；背面加入用户提供的个人 logo。图形以可编辑的 KiCad 图形组保存在 PCB 中，不作为电气器件加入 BOM。
 
 | 图形 | 来源 / 文件 | PCB 图形组 | 丝印层 | SVG 画布尺寸 |

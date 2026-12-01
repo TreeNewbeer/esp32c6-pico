@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="18.599999999999994mm" height="28.60000000000001mm" viewBox="100.7 -138.3 18.599999999999994 28.60000000000001" style="background-color:white" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g stroke-linejoin="round" stroke-linecap="round" id="l-mechanical-outline" transform="translate(0 -248.0) scale(1 -1)">
+    <path d="M 101.0 -110.0 L 119.0 -110.0" fill="none" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.05"/>
+    <path d="M 101.0 -138.0 L 101.0 -110.0" fill="none" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.05"/>
+    <path d="M 119.0 -110.0 L 119.0 -138.0 L 101.0 -138.0" fill="none" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.05"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round" id="l-drill-pth" transform="translate(0 -248.0) scale(1 -1)">
+    <circle cx="104.655" cy="-122.8" r="0.075" fill="#111111"/>
+    <circle cx="105.35" cy="-117.6" r="0.075" fill="#111111"/>
+    <circle cx="105.55" cy="-127.7" r="0.075" fill="#111111"/>
+    <circle cx="105.575" cy="-120.075" r="0.075" fill="#111111"/>
+    <circle cx="105.8" cy="-116.7" r="0.075" fill="#111111"/>
+    <circle cx="105.8" cy="-117.25" r="0.075" fill="#111111"/>
+    <circle cx="105.85" cy="-117.75" r="0.075" fill="#111111"/>
+    <circle cx="105.9" cy="-118.25" r="0.075" fill="#111111"/>
+    <circle cx="105.95" cy="-115.6" r="0.075" fill="#111111"/>
+    <circle cx="105.95" cy="-118.75" r="0.075" fill="#111111"/>
+    <circle cx="105.95" cy="-119.3" r="0.075" fill="#111111"/>
+    <circle cx="106.05" cy="-121.0" r="0.075" fill="#111111"/>
+    <circle cx="106.375" cy="-113.875" r="0.075" fill="#111111"/>
+    <circle cx="106.5" cy="-116.05" r="0.075" fill="#111111"/>
+    <circle cx="106.77" cy="-126.22" r="0.075" fill="#111111"/>
+    <circle cx="106.9" cy="-122.9" r="0.075" fill="#111111"/>
+    <circle cx="107.6" cy="-118.9" r="0.075" fill="#111111"/>
+    <circle cx="107.6" cy="-119.9" r="0.075" fill="#111111"/>
+    <circle cx="107.75" cy="-115.4" r="0.075" fill="#111111"/>
+    <circle cx="107.75" cy="-121.8" r="0.075" fill="#111111"/>
+    <circle cx="108.23" cy="-115.42" r="0.075" fill="#111111"/>
+    <circle cx="108.25" cy="-121.575" r="0.075" fill="#111111"/>
+    <circle cx="108.45" cy="-124.15" r="0.075" fill="#111111"/>
+    <circle cx="108.75" cy="-115.4" r="0.075" fill="#111111"/>
+    <circle cx="108.75" cy="-121.575" r="0.075" fill="#111111"/>
+    <circle cx="109.27" cy="-115.38" r="0.075" fill="#111111"/>
+    <circle cx="109.5" cy="-118.7" r="0.075" fill="#111111"/>
+    <circle cx="109.5" cy="-120.0" r="0.075" fill="#111111"/>
+    <circle cx="109.75" cy="-121.575" r="0.075" fill="#111111"/>
+    <circle cx="109.75" cy="-132.65" r="0.075" fill="#111111"/>
+    <circle cx="109.95" cy="-126.175" r="0.075" fill="#111111"/>
+    <circle cx="110.05" cy="-122.75" r="0.075" fill="#111111"/>
+    <circle cx="110.25" cy="-121.575" r="0.075" fill="#111111"/>
+    <circle cx="110.3" cy="-119.5" r="0.075" fill="#111111"/>
+    <circle cx="111.12" cy="-120.93" r="0.075" fill="#111111"/>
+    <circle cx="111.45" cy="-115.6" r="0.075" fill="#111111"/>
+    <circle cx="111.525" cy="-116.4" r="0.075" fill="#111111"/>
+    <circle cx="111.7" cy="-123.98" r="0.075" fill="#111111"/>
+    <circle cx="112.15" cy="-118.725" r="0.075" fill="#111111"/>
+    <circle cx="112.15" cy="-120.25" r="0.075" fill="#111111"/>
+    <circle cx="112.35" cy="-119.85" r="0.075" fill="#111111"/>
+    <circle cx="112.585" cy="-122.9" r="0.075" fill="#111111"/>
+    <circle cx="112.975" cy="-119.915" r="0.075" fill="#111111"/>
+    <circle cx="113.7" cy="-130.1" r="0.075" fill="#111111"/>
+    <circle cx="114.55" cy="-118.2" r="0.075" fill="#111111"/>
+    <circle cx="114.899" cy="-119.25" r="0.075" fill="#111111"/>
+    <circle cx="115.115" cy="-116.35" r="0.075" fill="#111111"/>
+    <circle cx="115.86" cy="-118.075" r="0.075" fill="#111111"/>
+    <circle cx="116.3" cy="-113.925" r="0.075" fill="#111111"/>
+    <circle cx="105.1" cy="-113.9" r="0.1" fill="#111111"/>
+    <circle cx="106.162" cy="-128.213" r="0.1" fill="#111111"/>
+    <circle cx="107.6" cy="-130.05" r="0.1" fill="#111111"/>
+    <circle cx="108.0" cy="-117.0" r="0.1" fill="#111111"/>
+    <circle cx="108.0" cy="-118.0" r="0.1" fill="#111111"/>
+    <circle cx="109.0" cy="-118.0" r="0.1" fill="#111111"/>
+    <circle cx="110.0" cy="-118.0" r="0.1" fill="#111111"/>
+    <circle cx="110.05" cy="-129.1" r="0.1" fill="#111111"/>
+    <circle cx="110.1" cy="-126.75" r="0.1" fill="#111111"/>
+    <circle cx="110.6" cy="-128.15" r="0.1" fill="#111111"/>
+    <circle cx="111.5" cy="-121.6" r="0.1" fill="#111111"/>
+    <circle cx="112.41" cy="-129.96" r="0.1" fill="#111111"/>
+    <circle cx="112.6" cy="-129.1" r="0.1" fill="#111111"/>
+    <circle cx="113.325" cy="-116.775" r="0.1" fill="#111111"/>
+    <circle cx="113.586" cy="-118.1" r="0.1" fill="#111111"/>
+    <circle cx="115.459" cy="-127.614" r="0.1" fill="#111111"/>
+    <circle cx="102.15" cy="-114.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-116.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-118.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-120.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-122.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-124.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-126.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-128.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-130.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-132.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-134.0" r="0.4" fill="#111111"/>
+    <circle cx="102.15" cy="-136.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-114.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-116.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-118.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-120.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-122.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-124.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-126.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-128.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-130.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-132.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-134.0" r="0.4" fill="#111111"/>
+    <circle cx="117.85" cy="-136.0" r="0.4" fill="#111111"/>
+    <path d="M 105.68 -131.07 L 105.68 -132.17" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6"/>
+    <path d="M 105.68 -135.4 L 105.68 -136.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6"/>
+    <path d="M 114.32 -131.07 L 114.32 -132.17" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6"/>
+    <path d="M 114.32 -135.4 L 114.32 -136.2" fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.6"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round" id="l-drill-npth" transform="translate(0 -248.0) scale(1 -1)">
+    <circle cx="107.11" cy="-132.12" r="0.325" fill="#e06000"/>
+    <circle cx="112.89" cy="-132.12" r="0.325" fill="#e06000"/>
+  </g>
+</svg>

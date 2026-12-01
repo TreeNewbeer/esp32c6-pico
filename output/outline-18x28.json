@@ -1,0 +1,234 @@
+{
+  "date": "2026-09-13T12:33:22",
+  "backup": "tmp/antenna-end-18x28-20260913-123322",
+  "correction": "Restore bottom edge; reduce the original 18 x 29 mm board at the antenna end instead",
+  "dimensions_before_mm": [
+    18,
+    29
+  ],
+  "dimensions_after_mm": [
+    18,
+    28
+  ],
+  "bounds_mm": {
+    "x_min": 101,
+    "x_max": 119,
+    "y_min": 109.5,
+    "y_max": 137.5
+  },
+  "top_edge_shift_from_original_mm": 1,
+  "bottom_edge_shift_from_original_mm": 0,
+  "auxiliary_origin_mm": [
+    101,
+    137.5
+  ],
+  "antenna": {
+    "reference": "AE1",
+    "before": [
+      113.42,
+      110.0
+    ],
+    "after": [
+      113.42,
+      111
+    ],
+    "translation_mm": [
+      0,
+      1
+    ],
+    "footprint_copper_moves_with_antenna": true
+  },
+  "translated_zone_bounds_mm": [
+    {
+      "name": "GND_F.Cu",
+      "before": [
+        101.25,
+        112.3,
+        118.75,
+        136.25
+      ],
+      "after": [
+        101.25,
+        113.3,
+        118.75,
+        137.25
+      ]
+    },
+    {
+      "name": "ANT_LEFT",
+      "before": [
+        101.0,
+        108.5,
+        115.07,
+        112.3
+      ],
+      "after": [
+        101.0,
+        109.5,
+        115.07,
+        113.3
+      ]
+    },
+    {
+      "name": "ANT_TIP",
+      "before": [
+        115.07,
+        108.5,
+        116.87,
+        108.9
+      ],
+      "after": [
+        115.07,
+        109.5,
+        116.87,
+        109.9
+      ]
+    },
+    {
+      "name": "ANT_RIGHT",
+      "before": [
+        116.87,
+        108.5,
+        119.0,
+        112.3
+      ],
+      "after": [
+        116.87,
+        109.5,
+        119.0,
+        113.3
+      ]
+    },
+    {
+      "name": "ANTENNA_NO_COPPER",
+      "before": [
+        101.0,
+        108.5,
+        119.0,
+        112.3
+      ],
+      "after": [
+        101.0,
+        109.5,
+        119.0,
+        113.3
+      ]
+    },
+    {
+      "name": "GND_B.Cu",
+      "before": [
+        101.25,
+        112.3,
+        118.75,
+        136.25
+      ],
+      "after": [
+        101.25,
+        113.3,
+        118.75,
+        137.25
+      ]
+    },
+    {
+      "name": "ANT_REFERENCE",
+      "before": [
+        114.42,
+        112.3,
+        116.82,
+        113.1
+      ],
+      "after": [
+        114.42,
+        113.3,
+        116.82,
+        114.1
+      ]
+    },
+    {
+      "name": "GND_In1.Cu",
+      "before": [
+        101.25,
+        112.3,
+        118.75,
+        136.25
+      ],
+      "after": [
+        101.25,
+        113.3,
+        118.75,
+        137.25
+      ]
+    },
+    {
+      "name": "GND_In2.Cu",
+      "before": [
+        101.25,
+        112.3,
+        118.75,
+        136.25
+      ],
+      "after": [
+        101.25,
+        113.3,
+        118.75,
+        137.25
+      ]
+    }
+  ],
+  "translated_logo_groups": [
+    {
+      "name": "LOGO_CODEX",
+      "items": 1
+    },
+    {
+      "name": "LOGO_KZL",
+      "items": 358
+    }
+  ],
+  "other_footprints_tracks_and_vias_unchanged": true,
+  "header_bottom_copper_clearance_mm": {
+    "J2.12": 0.825,
+    "J3.12": 0.825
+  },
+  "closed_rectangular_outline_verified": true,
+  "copper_refilled": false,
+  "drc_run": false,
+  "qa_run": false,
+  "manual_layout_pending_vias_in_antenna_region": [
+    {
+      "uuid": "5474e0aa-49f0-430f-bfcb-5aecccf615c8",
+      "net": "GND",
+      "position_mm": [
+        102.24,
+        112.82
+      ]
+    },
+    {
+      "uuid": "a55d9a18-0f58-4387-a13b-beb21364f512",
+      "net": "GND",
+      "position_mm": [
+        118.15,
+        112.65
+      ]
+    },
+    {
+      "uuid": "d93468e6-4ecb-470d-af94-50f474d6713d",
+      "net": "GND",
+      "position_mm": [
+        105.65,
+        113.2
+      ]
+    },
+    {
+      "uuid": "11bf850a-c4a4-44bd-8465-84d464a24f9b",
+      "net": "V3A",
+      "position_mm": [
+        110.5,
+        112.8
+      ]
+    }
+  ],
+  "limitations": "Existing tracks and vias remain for the user to relayout; updated antenna rule area is not a validated copper clearance",
+  "input_board_sha256": "e92b7eee9b7bef6287ba8cb6685eb84d17d398c370345721dcf133dd43a35541",
+  "board_sha256": "f275fede10e24efda8a0fcfac67dd6ab5b13f481285cac59f51e311b8a3589e1"
+}

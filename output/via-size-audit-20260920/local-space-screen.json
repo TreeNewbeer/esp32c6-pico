@@ -1,0 +1,440 @@
+{
+  "method": "0.01 mm XY grid within 0.15 mm radius; other enlarged vias, foreign-net tracks and pads fixed. Own-net attached tracks ignored, so candidates are optimistic and NOT DRC-validated routing solutions.",
+  "tested": 40,
+  "found_sampled_candidates": 18,
+  "no_sampled_candidate": 22,
+  "results": [
+    {
+      "uuid": "15793462-5e40-44e3-b84a-9ac5edd67901",
+      "net": "+3V3",
+      "position_mm": [
+        108.75,
+        115.4
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "419c907c-24ca-46d9-9e81-fb26695161b6",
+      "net": "+3V3",
+      "position_mm": [
+        108.75,
+        121.575
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "4265b142-0523-4cd4-a9c6-4b10bf260390",
+      "net": "+3V3",
+      "position_mm": [
+        111.525,
+        116.4
+      ],
+      "sampled_candidate_mm": [
+        111.525,
+        116.37,
+        0.03
+      ]
+    },
+    {
+      "uuid": "67e06ed9-8f9f-4a96-bbda-75b393be7047",
+      "net": "+3V3",
+      "position_mm": [
+        105.1,
+        113.9
+      ],
+      "sampled_candidate_mm": [
+        105.1,
+        113.89,
+        0.01
+      ]
+    },
+    {
+      "uuid": "8563b70e-6042-40fc-b1d6-9c681c3cd343",
+      "net": "+3V3",
+      "position_mm": [
+        106.375,
+        113.875
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "db626788-ae2e-4ff8-b3d2-4d2ca8da029d",
+      "net": "+3V3",
+      "position_mm": [
+        115.458736,
+        127.613894
+      ],
+      "sampled_candidate_mm": [
+        115.488736,
+        127.583894,
+        0.042426
+      ]
+    },
+    {
+      "uuid": "7b82023c-e868-43f3-8851-f0116a2346cb",
+      "net": "GND",
+      "position_mm": [
+        110.3,
+        119.5
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "80bb863d-439a-4dc1-962c-4b490d232334",
+      "net": "GND",
+      "position_mm": [
+        105.55,
+        127.7
+      ],
+      "sampled_candidate_mm": [
+        105.59,
+        127.68,
+        0.044721
+      ]
+    },
+    {
+      "uuid": "91e3192c-39f2-407a-a4ed-f96c629160b9",
+      "net": "GND",
+      "position_mm": [
+        115.115,
+        116.35
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "b34b5a62-b2ed-48c9-87b2-886ac2c7463d",
+      "net": "GND",
+      "position_mm": [
+        109.5,
+        120.0
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "b40a189f-34e7-426b-bf27-97efa4263de7",
+      "net": "GND",
+      "position_mm": [
+        112.585,
+        122.9
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c",
+      "net": "GND",
+      "position_mm": [
+        115.86,
+        118.075
+      ],
+      "sampled_candidate_mm": [
+        115.86,
+        118.105,
+        0.03
+      ]
+    },
+    {
+      "uuid": "e1cb6b3a-56e2-4012-81f8-774192eccd68",
+      "net": "GND",
+      "position_mm": [
+        114.55,
+        118.2
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "e852304b-890a-4e02-a548-67579a0a7cb7",
+      "net": "GND",
+      "position_mm": [
+        105.35,
+        117.6
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "7262827d-fc20-43c2-8521-3b18d7fa0cc0",
+      "net": "VBUS_USB",
+      "position_mm": [
+        111.7,
+        123.98
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "dc6c03bd-df76-4f56-8098-032c2636ce90",
+      "net": "VBUS_USB",
+      "position_mm": [
+        106.1625,
+        128.2125
+      ],
+      "sampled_candidate_mm": [
+        106.1325,
+        128.2125,
+        0.03
+      ]
+    },
+    {
+      "uuid": "1bf16cf5-3a5a-4d4f-a095-2ef181639147",
+      "net": "CHIP_EN",
+      "position_mm": [
+        105.95,
+        115.6
+      ],
+      "sampled_candidate_mm": [
+        105.95,
+        115.59,
+        0.01
+      ]
+    },
+    {
+      "uuid": "9318070b-3699-425d-b783-c2dee25fef49",
+      "net": "CHIP_EN",
+      "position_mm": [
+        109.27,
+        115.38
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "c791e98b-ad38-4cc8-b9f3-da647c581654",
+      "net": "CHIP_EN",
+      "position_mm": [
+        104.655,
+        122.8
+      ],
+      "sampled_candidate_mm": [
+        104.705,
+        122.8,
+        0.05
+      ]
+    },
+    {
+      "uuid": "76898399-dae4-487d-b58a-3db952dd978d",
+      "net": "GPIO9_BOOT",
+      "position_mm": [
+        106.9,
+        122.9
+      ],
+      "sampled_candidate_mm": [
+        106.91,
+        122.9,
+        0.01
+      ]
+    },
+    {
+      "uuid": "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9",
+      "net": "GPIO9_BOOT",
+      "position_mm": [
+        105.575,
+        120.075
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "7d62c542-945f-4685-b67d-f21d0fa2fa05",
+      "net": "GPIO8",
+      "position_mm": [
+        105.95,
+        119.3
+      ],
+      "sampled_candidate_mm": [
+        105.9,
+        119.31,
+        0.05099
+      ]
+    },
+    {
+      "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98",
+      "net": "LED_DATA_5V",
+      "position_mm": [
+        114.898989,
+        119.25
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "1d225da5-edb1-4781-a193-99b4183c565e",
+      "net": "U0TXD",
+      "position_mm": [
+        110.05,
+        122.75
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "58430fc0-d03b-4c0f-adda-d4159663210f",
+      "net": "GPIO0",
+      "position_mm": [
+        108.23,
+        115.42
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "6aab8f91-09f8-44ec-9840-bd55121da270",
+      "net": "GPIO1",
+      "position_mm": [
+        107.75,
+        115.4
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "15d2cb41-4fe1-485b-8908-b9560312b3cc",
+      "net": "GPIO3",
+      "position_mm": [
+        105.8,
+        116.7
+      ],
+      "sampled_candidate_mm": [
+        105.8,
+        116.69,
+        0.01
+      ]
+    },
+    {
+      "uuid": "2b8e7a5b-c782-4530-b674-3edfc24a36bc",
+      "net": "GPIO4",
+      "position_mm": [
+        105.8,
+        117.25
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc",
+      "net": "GPIO5",
+      "position_mm": [
+        105.85,
+        117.75
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "591c01a9-dff7-437e-99ac-6f17fec6ef95",
+      "net": "GPIO6",
+      "position_mm": [
+        105.9,
+        118.25
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "9a9735c5-79a4-468f-bce1-ae6c059cad2f",
+      "net": "GPIO7",
+      "position_mm": [
+        105.95,
+        118.75
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "1583d52b-2819-4e9d-9c34-40448d43e85f",
+      "net": "GPIO14",
+      "position_mm": [
+        107.75,
+        121.8
+      ],
+      "sampled_candidate_mm": [
+        107.74,
+        121.8,
+        0.01
+      ]
+    },
+    {
+      "uuid": "ce620eb5-8e29-4fc7-9e47-87b274f67a01",
+      "net": "GPIO15",
+      "position_mm": [
+        108.25,
+        121.575
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "cfe8e2a0-1e8d-4599-a457-1212a859346b",
+      "net": "U0RXD",
+      "position_mm": [
+        109.75,
+        121.575
+      ],
+      "sampled_candidate_mm": [
+        109.69,
+        121.605,
+        0.067082
+      ]
+    },
+    {
+      "uuid": "96ec48ce-4641-4fe2-88a2-8c131198488d",
+      "net": "GPIO18",
+      "position_mm": [
+        110.25,
+        121.575
+      ],
+      "sampled_candidate_mm": [
+        110.31,
+        121.605,
+        0.067082
+      ]
+    },
+    {
+      "uuid": "71e523a9-e1c0-4a24-bc09-ecc8c3d75736",
+      "net": "GPIO19",
+      "position_mm": [
+        111.12,
+        120.93
+      ],
+      "sampled_candidate_mm": [
+        111.15,
+        120.89,
+        0.05
+      ]
+    },
+    {
+      "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f",
+      "net": "GPIO20",
+      "position_mm": [
+        112.15,
+        120.25
+      ],
+      "sampled_candidate_mm": [
+        112.13,
+        120.36,
+        0.111803
+      ]
+    },
+    {
+      "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684",
+      "net": "GPIO21",
+      "position_mm": [
+        112.35,
+        119.85
+      ],
+      "sampled_candidate_mm": null
+    },
+    {
+      "uuid": "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d",
+      "net": "GPIO22",
+      "position_mm": [
+        112.975,
+        119.915
+      ],
+      "sampled_candidate_mm": [
+        112.945,
+        119.855,
+        0.067082
+      ]
+    },
+    {
+      "uuid": "0cf6d9d7-d329-40a5-a2fa-239a19611447",
+      "net": "GPIO23",
+      "position_mm": [
+        112.15,
+        118.725
+      ],
+      "sampled_candidate_mm": [
+        112.19,
+        118.765,
+        0.056569
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1275 @@
+{
+  "checks": [
+    {
+      "check": "Every PCB copper pad matches the schematic netlist",
+      "passed": false,
+      "detail": [
+        [
+          "AE1",
+          "2",
+          "unconnected-(AE1-SOLDER-Pad2)",
+          "unconnected-(AE1-SOLDER-Pad2)_1"
+        ],
+        [
+          "AE1",
+          "2",
+          "unconnected-(AE1-SOLDER-Pad2)",
+          "unconnected-(AE1-SOLDER-Pad2)_2"
+        ]
+      ]
+    },
+    {
+      "check": "Schematic and PCB component references match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Assigned footprint IDs match",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "passed": false,
+      "detail": {
+        "symbol": "espressif-kicad-addon:ESP32-C6FH4",
+        "unmodified_official_symbol": false
+      }
+    },
+    {
+      "check": "QFN32 header alternatives use GPIO8 and GPIO14; GPIO10/11 are absent",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "WS2812B data is level shifted by the diode and 5 V pull-up without the removed buffer",
+      "passed": false,
+      "detail": {
+        "D6": "GPIO8",
+        "pull_up": "VBUS_USB",
+        "data_node": [
+          [
+            "D6",
+            "2"
+          ],
+          [
+            "R15",
+            "1"
+          ],
+          [
+            "R19",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "check": "USB supply bypasses the removed fuse through the SOD-323 blocking diode",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PCB values and schematic instance fields match the netlist",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Both RF capacitors remain 0201; all 26 non-RF resistors/capacitors are 0402",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "XTAL_P uses a populated 0R resistor matching the WROOM module reference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "MCU peripherals connect by visible wires without relying on labels",
+      "passed": true,
+      "detail": {
+        "all_passed": true,
+        "connections": [
+          {
+            "from_pin": "C19.1",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "C20.1",
+            "to_pin": "U1.3",
+            "connected": true
+          },
+          {
+            "from_pin": "C11.1",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "L2.2",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "C12.1",
+            "to_pin": "U1.5",
+            "connected": true
+          },
+          {
+            "from_pin": "C13.1",
+            "to_pin": "U1.20",
+            "connected": true
+          },
+          {
+            "from_pin": "C14.1",
+            "to_pin": "U1.29",
+            "connected": true
+          },
+          {
+            "from_pin": "C15.1",
+            "to_pin": "U1.32",
+            "connected": true
+          },
+          {
+            "from_pin": "R7.2",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "C21.1",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "SW1.1",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "R8.2",
+            "to_pin": "U1.15",
+            "connected": true
+          },
+          {
+            "from_pin": "SW2.1",
+            "to_pin": "U1.15",
+            "connected": true
+          },
+          {
+            "from_pin": "R9.2",
+            "to_pin": "U1.14",
+            "connected": true
+          },
+          {
+            "from_pin": "Y1.1",
+            "to_pin": "R18.2",
+            "connected": true
+          },
+          {
+            "from_pin": "Y1.3",
+            "to_pin": "U1.30",
+            "connected": true
+          },
+          {
+            "from_pin": "R18.1",
+            "to_pin": "U1.31",
+            "connected": true
+          },
+          {
+            "from_pin": "C5.1",
+            "to_pin": "U1.30",
+            "connected": true
+          },
+          {
+            "from_pin": "R14.1",
+            "to_pin": "U1.21",
+            "connected": true
+          },
+          {
+            "from_pin": "D6.1",
+            "to_pin": "U1.14",
+            "connected": true
+          },
+          {
+            "from_pin": "R19.2",
+            "to_pin": "D6.2",
+            "connected": true
+          },
+          {
+            "from_pin": "R15.1",
+            "to_pin": "D6.2",
+            "connected": true
+          },
+          {
+            "from_pin": "R15.2",
+            "to_pin": "D2.3",
+            "connected": true
+          },
+          {
+            "from_pin": "C3.1",
+            "to_pin": "U1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.1",
+            "to_pin": "U1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.2",
+            "to_pin": "C2.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.2",
+            "to_pin": "AE1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "U1.16",
+            "to_label": "USB_D-",
+            "connected": true
+          },
+          {
+            "from_pin": "U1.17",
+            "to_label": "USB_D+",
+            "connected": true
+          }
+        ],
+        "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+      }
+    },
+    {
+      "check": "PCB symbol paths match the reorganized schematic sheets",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Every signal track and arc is exactly 0.15 mm",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Every non-GND power track and arc is exactly 0.20 mm",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Actual signal and power net-class assignments match the width policy",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Routing defaults use 0.15 mm signals and 0.20 mm power",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No signal routing on L2 GND",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "RF and crystal nets stay on front copper without vias",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "At least nine ground vias under the MCU EPAD",
+      "passed": true,
+      "detail": 9
+    },
+    {
+      "check": "Antenna open termination is not grounded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Open-end rectangular copper pieces overlap into one continuous shape",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "PCB outline is 18 x 28 mm",
+      "passed": true,
+      "detail": [
+        18.0,
+        28.0
+      ]
+    },
+    {
+      "check": "USB TVS is on the back; both buttons are on the front",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Headers are mounted on the back with pin 1 toward the antenna and 2 mm pitch",
+      "passed": true,
+      "detail": {
+        "J2": {
+          "side": "B.Cu",
+          "numbered_pad_positions_mm": [
+            [
+              102.15,
+              114.0
+            ],
+            [
+              102.15,
+              116.0
+            ],
+            [
+              102.15,
+              118.0
+            ],
+            [
+              102.15,
+              120.0
+            ],
+            [
+              102.15,
+              122.0
+            ],
+            [
+              102.15,
+              124.0
+            ],
+            [
+              102.15,
+              126.0
+            ],
+            [
+              102.15,
+              128.0
+            ],
+            [
+              102.15,
+              130.0
+            ],
+            [
+              102.15,
+              132.0
+            ],
+            [
+              102.15,
+              134.0
+            ],
+            [
+              102.15,
+              136.0
+            ]
+          ]
+        },
+        "J3": {
+          "side": "B.Cu",
+          "numbered_pad_positions_mm": [
+            [
+              117.85,
+              114.0
+            ],
+            [
+              117.85,
+              116.0
+            ],
+            [
+              117.85,
+              118.0
+            ],
+            [
+              117.85,
+              120.0
+            ],
+            [
+              117.85,
+              122.0
+            ],
+            [
+              117.85,
+              124.0
+            ],
+            [
+              117.85,
+              126.0
+            ],
+            [
+              117.85,
+              128.0
+            ],
+            [
+              117.85,
+              130.0
+            ],
+            [
+              117.85,
+              132.0
+            ],
+            [
+              117.85,
+              134.0
+            ],
+            [
+              117.85,
+              136.0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "check": "Header column center spacing is 15.5 mm",
+      "passed": false,
+      "detail": 15.699999999999989
+    },
+    {
+      "check": "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "passed": false,
+      "detail": {
+        "J2": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        },
+        "J3": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        }
+      }
+    },
+    {
+      "check": "Only the reference 2.2 pF / 3 nH / 2.4 pF RF matching network remains",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Antenna remains on the right and its shunt joins the short front-layer RF feed",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Each USB data net has two matched front/back transitions",
+      "passed": false,
+      "detail": {
+        "USB_D+": 0,
+        "USB_D-": 0
+      }
+    },
+    {
+      "check": "USB routing uses only the two outer layers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Antenna is mounted horizontally",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "passed": false,
+      "detail": [
+        18.0,
+        3.3
+      ]
+    },
+    {
+      "check": "No vias in the antenna clearance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Codex and personal logos are native graphics on front and back silkscreen respectively",
+      "passed": false,
+      "detail": {
+        "LOGO_CODEX": {
+          "layer": "F.Silkscreen",
+          "shapes": 1,
+          "bounds_mm": [
+            116.873743,
+            110.404623,
+            118.743188,
+            112.275353
+          ]
+        },
+        "LOGO_KZL": {
+          "layer": "B.Silkscreen",
+          "shapes": 358,
+          "bounds_mm": [
+            101.139866,
+            110.120007,
+            103.489055,
+            113.065497
+          ]
+        }
+      }
+    },
+    {
+      "check": "The replaced antenna text labels are absent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Both logos keep at least 0.25 mm from the board edge",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "passed": false,
+      "detail": 3.65
+    },
+    {
+      "check": "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
+      "passed": false,
+      "detail": 2.31
+    },
+    {
+      "check": "Crystal and load capacitors are on the front beside the MCU",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "check": "Crystal underside excludes routing and pads on the back and both inner layers",
+      "passed": false,
+      "detail": [
+        113.967172,
+        115.85,
+        116.367172,
+        117.95
+      ]
+    },
+    {
+      "check": "Crystal and load-capacitor ground pads have a ground via within 1 mm",
+      "passed": true,
+      "detail": {
+        "Y1.2": 0.655,
+        "Y1.4": 0.625,
+        "C4.2": 0.825,
+        "C5.2": 0.836316
+      }
+    },
+    {
+      "check": "No signal vias enter the crystal reference area",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "L2 ground fully covers the crystal reference area interior",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "L2 ground fully covers the crystal body projection",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "Non-thermal via holes clear all SMD mask openings by at least 0.10 mm",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Only the nine MCU filled/capped thermal vias remain in SMD pads",
+      "passed": true,
+      "detail": 9
+    },
+    {
+      "check": "Retained thermal vias explicitly specify filling and copper capping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Ordinary vias explicitly specify tenting on both sides",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Both USB-C orientations connect directly to the MCU without the removed USB R/C parts",
+      "passed": true,
+      "detail": {
+        "A": {
+          "D+_mm": 15.2979,
+          "D-_mm": 19.6652,
+          "skew_mm": 4.3673
+        },
+        "B": {
+          "D+_mm": 16.2979,
+          "D-_mm": 17.136,
+          "skew_mm": 0.8381
+        }
+      }
+    },
+    {
+      "check": "L2 is on the back with continuous filtered supply paths and C11 on the front",
+      "passed": false,
+      "detail": {
+        "side": "F.Cu",
+        "position_mm": [
+          106.9,
+          114.35
+        ],
+        "output_paths_mm": {
+          "U1.2": 4.367,
+          "U1.3": 4.2842,
+          "C11.1": 3.0021,
+          "C19.1": 1.0021,
+          "C20.1": 2.0021
+        },
+        "output_vias": 0,
+        "length_method": "Copper centerline plus nominal via barrel; excludes component internals"
+      }
+    },
+    {
+      "check": "KiCad ERC has no errors or warnings",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "KiCad DRC has no violations",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "KiCad PCB has no unconnected items",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "KiCad schematic parity report has no mismatches",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "all_passed": false,
+  "footprints": 44,
+  "populated": 44,
+  "tracks": 398,
+  "vias": 65,
+  "via_in_pad_entries": 9,
+  "dimensions_mm": [
+    18.0,
+    28.0
+  ],
+  "nominal_thickness_mm": 0.8,
+  "antenna_clearance_mm": [
+    18.0,
+    3.3
+  ],
+  "antenna_orientation_degrees": -90.0,
+  "antenna_end_copper": {
+    "plate_size_board_axes_mm": [
+      3.3,
+      1.5
+    ],
+    "plate_area_mm2": 4.95,
+    "RF_status": "Geometric starting point; not tuned or proven RF-equivalent to the reference"
+  },
+  "crystal_isolation": {
+    "antenna_body_bounds_mm": [
+      109.60000000000001,
+      110.45,
+      114.8,
+      112.45
+    ],
+    "crystal_body_bounds_mm": [
+      114.16,
+      116.10000000000001,
+      116.16,
+      117.7
+    ],
+    "body_clearance_mm": 3.65,
+    "clock_pin_land_to_body_mm": 2.31,
+    "reference_area_bounds_mm": [
+      113.967172,
+      115.85,
+      116.367172,
+      117.95
+    ],
+    "nearest_ground_via_distances_mm": {
+      "Y1.2": 0.655,
+      "Y1.4": 0.625,
+      "C4.2": 0.825,
+      "C5.2": 0.836316
+    },
+    "l2_uncovered_reference_mm2": 0.0,
+    "l2_uncovered_crystal_mm2": 0.0,
+    "clock_copper_total_mm": 11.955414,
+    "body_clearance_target_mm": 8.5,
+    "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
+  },
+  "silkscreen_logos": {
+    "LOGO_CODEX": {
+      "layer": "F.Silkscreen",
+      "shapes": 1,
+      "bounds_mm": [
+        116.873743,
+        110.404623,
+        118.743188,
+        112.275353
+      ]
+    },
+    "LOGO_KZL": {
+      "layer": "B.Silkscreen",
+      "shapes": 358,
+      "bounds_mm": [
+        101.139866,
+        110.120007,
+        103.489055,
+        113.065497
+      ]
+    }
+  },
+  "component_sides": {
+    "U1": "F.Cu",
+    "L2": "F.Cu",
+    "D4": "F.Cu",
+    "SW1": "F.Cu",
+    "SW2": "F.Cu",
+    "J2": "B.Cu",
+    "J3": "B.Cu",
+    "Y1": "F.Cu",
+    "C4": "F.Cu",
+    "C5": "F.Cu",
+    "D6": "F.Cu",
+    "R19": "F.Cu",
+    "R15": "F.Cu"
+  },
+  "rf_supply_filter": {
+    "side": "F.Cu",
+    "position_mm": [
+      106.9,
+      114.35
+    ],
+    "output_paths_mm": {
+      "U1.2": 4.367,
+      "U1.3": 4.2842,
+      "C11.1": 3.0021,
+      "C19.1": 1.0021,
+      "C20.1": 2.0021
+    },
+    "output_vias": 0,
+    "length_method": "Copper centerline plus nominal via barrel; excludes component internals"
+  },
+  "header_geometry": {
+    "J2": {
+      "side": "B.Cu",
+      "numbered_pad_positions_mm": [
+        [
+          102.15,
+          114.0
+        ],
+        [
+          102.15,
+          116.0
+        ],
+        [
+          102.15,
+          118.0
+        ],
+        [
+          102.15,
+          120.0
+        ],
+        [
+          102.15,
+          122.0
+        ],
+        [
+          102.15,
+          124.0
+        ],
+        [
+          102.15,
+          126.0
+        ],
+        [
+          102.15,
+          128.0
+        ],
+        [
+          102.15,
+          130.0
+        ],
+        [
+          102.15,
+          132.0
+        ],
+        [
+          102.15,
+          134.0
+        ],
+        [
+          102.15,
+          136.0
+        ]
+      ]
+    },
+    "J3": {
+      "side": "B.Cu",
+      "numbered_pad_positions_mm": [
+        [
+          117.85,
+          114.0
+        ],
+        [
+          117.85,
+          116.0
+        ],
+        [
+          117.85,
+          118.0
+        ],
+        [
+          117.85,
+          120.0
+        ],
+        [
+          117.85,
+          122.0
+        ],
+        [
+          117.85,
+          124.0
+        ],
+        [
+          117.85,
+          126.0
+        ],
+        [
+          117.85,
+          128.0
+        ],
+        [
+          117.85,
+          130.0
+        ],
+        [
+          117.85,
+          132.0
+        ],
+        [
+          117.85,
+          134.0
+        ],
+        [
+          117.85,
+          136.0
+        ]
+      ]
+    }
+  },
+  "header_column_spacing_mm": 15.7,
+  "header_edge_clearances_mm": {
+    "J2": {
+      "center_to_side_mm": 1.15,
+      "nominal_body_to_side_mm": 0.15,
+      "copper_to_side_mm": 0.475
+    },
+    "J3": {
+      "center_to_side_mm": 1.15,
+      "nominal_body_to_side_mm": 0.15,
+      "copper_to_side_mm": 0.475
+    }
+  },
+  "antenna_center_x_mm": 112.2,
+  "usb_length_method": "Copper centerline plus nominal via barrel; excludes device internals and cable",
+  "copper_layers": 4,
+  "usb_path_lengths": {
+    "A": {
+      "D+_mm": 15.2979,
+      "D-_mm": 19.6652,
+      "skew_mm": 4.3673
+    },
+    "B": {
+      "D+_mm": 16.2979,
+      "D-_mm": 17.136,
+      "skew_mm": 0.8381
+    }
+  },
+  "fabrication_rules": {
+    "max_error": 0.005,
+    "min_clearance": 0.1,
+    "min_connection": 0.0,
+    "min_copper_edge_clearance": 0.25,
+    "min_groove_width": 0.0,
+    "min_hole_clearance": 0.18,
+    "min_hole_to_hole": 0.2,
+    "min_microvia_diameter": 0.2,
+    "min_microvia_drill": 0.1,
+    "min_resolved_spokes": 2,
+    "min_silk_clearance": 0.1,
+    "min_text_height": 0.6,
+    "min_text_thickness": 0.1,
+    "min_through_hole_diameter": 0.15,
+    "min_track_width": 0.1,
+    "min_via_annular_width": 0.075,
+    "min_via_diameter": 0.3,
+    "solder_mask_to_copper_clearance": 0.0,
+    "use_height_for_length_calcs": true
+  },
+  "track_width_policy": {
+    "signal_mm": 0.15,
+    "power_mm": 0.2,
+    "power_nets": [
+      "+3V3",
+      "+5V",
+      "V3A",
+      "VBUS_USB"
+    ],
+    "ground": "Existing widths retained; excluded from the exact-width rules",
+    "widths_by_net": {
+      "+3V3": {
+        "0.2": 67
+      },
+      "+5V": {
+        "0.2": 13
+      },
+      "ANT_FEED": {
+        "0.15": 6
+      },
+      "CC1": {
+        "0.15": 4
+      },
+      "CC2": {
+        "0.15": 3
+      },
+      "CHIP_EN": {
+        "0.15": 20
+      },
+      "GND": {
+        "0.15": 12
+      },
+      "GPIO0": {
+        "0.15": 5
+      },
+      "GPIO1": {
+        "0.15": 5
+      },
+      "GPIO14": {
+        "0.15": 7
+      },
+      "GPIO15": {
+        "0.15": 8
+      },
+      "GPIO18": {
+        "0.15": 5
+      },
+      "GPIO19": {
+        "0.15": 8
+      },
+      "GPIO2": {
+        "0.15": 4
+      },
+      "GPIO20": {
+        "0.15": 5
+      },
+      "GPIO21": {
+        "0.15": 6
+      },
+      "GPIO22": {
+        "0.15": 7
+      },
+      "GPIO23": {
+        "0.15": 8
+      },
+      "GPIO3": {
+        "0.15": 6
+      },
+      "GPIO4": {
+        "0.15": 4
+      },
+      "GPIO5": {
+        "0.15": 6
+      },
+      "GPIO6": {
+        "0.15": 5
+      },
+      "GPIO7": {
+        "0.15": 6
+      },
+      "GPIO8": {
+        "0.15": 11
+      },
+      "GPIO9_BOOT": {
+        "0.15": 26
+      },
+      "LED_DATA_5V": {
+        "0.15": 11
+      },
+      "LED_DIN": {
+        "0.15": 4
+      },
+      "RF_CHIP": {
+        "0.15": 4
+      },
+      "U0RXD": {
+        "0.15": 12
+      },
+      "U0TXD": {
+        "0.15": 6
+      },
+      "U0TXD_MCU": {
+        "0.15": 3
+      },
+      "USB_D+": {
+        "0.15": 20
+      },
+      "USB_D-": {
+        "0.15": 24
+      },
+      "V3A": {
+        "0.2": 8
+      },
+      "VBUS_USB": {
+        "0.2": 35
+      },
+      "XTAL_LOAD_P": {
+        "0.15": 3
+      },
+      "XTAL_N": {
+        "0.15": 6
+      },
+      "XTAL_P": {
+        "0.15": 5
+      }
+    }
+  },
+  "power_passive_references": [
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C8",
+    "C9",
+    "R10",
+    "R11",
+    "R19",
+    "R7",
+    "R8",
+    "R9"
+  ],
+  "power_passive_footprints": {
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "resistor_capacitor_footprints": {
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "R15": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C4": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C5": "Capacitor_SMD:C_0402_1005Metric",
+    "R18": "Resistor_SMD:R_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "R14": "Resistor_SMD:R_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "C3": "Capacitor_SMD:C_0201_0603Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric"
+  },
+  "schematic_wiring": {
+    "all_passed": true,
+    "connections": [
+      {
+        "from_pin": "C19.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C20.1",
+        "to_pin": "U1.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C11.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "L2.2",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C12.1",
+        "to_pin": "U1.5",
+        "connected": true
+      },
+      {
+        "from_pin": "C13.1",
+        "to_pin": "U1.20",
+        "connected": true
+      },
+      {
+        "from_pin": "C14.1",
+        "to_pin": "U1.29",
+        "connected": true
+      },
+      {
+        "from_pin": "C15.1",
+        "to_pin": "U1.32",
+        "connected": true
+      },
+      {
+        "from_pin": "R7.2",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "C21.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "SW1.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "R8.2",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "SW2.1",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "R9.2",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.1",
+        "to_pin": "R18.2",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.3",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R18.1",
+        "to_pin": "U1.31",
+        "connected": true
+      },
+      {
+        "from_pin": "C5.1",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R14.1",
+        "to_pin": "U1.21",
+        "connected": true
+      },
+      {
+        "from_pin": "D6.1",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "R19.2",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.1",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.2",
+        "to_pin": "D2.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C3.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "C2.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "AE1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.16",
+        "to_label": "USB_D-",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.17",
+        "to_label": "USB_D+",
+        "connected": true
+      }
+    ],
+    "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+  },
+  "board_sha256": "49e80da9bb63761bb72459a16cdcd4d7e22c338e6e865a073966d4cdeb440b91",
+  "project_sha256": "5c880dab4da0ece03765467ea11c528f81dcb35b92c0dde2cd7a65c53cc66ee7",
+  "custom_rules_sha256": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+  "nonthermal_hole_to_mask_minimum_mm": 0.1,
+  "retained_filled_capped_vias": 9,
+  "erc_kicad_version": "10.0.4",
+  "drc_kicad_version": "10.0.4",
+  "limitations": [
+    "Axial end copper and 18 x 3.8 mm antenna clearance deviate from the manufacturer reference; RF performance is unmeasured",
+    "RF matching values and antenna efficiency require hardware tuning",
+    "Nominal RF/USB impedance requires manufacturer stackup confirmation",
+    "The nine MCU thermal vias require filling and copper capping; flash is integrated in the MCU; dual-sided SMT assembly required; no physical power or thermal tests performed"
+  ]
+}

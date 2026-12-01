@@ -1,0 +1,671 @@
+{
+  "date": "2026-11-24",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "cc7ffbca3c066c137a77ce326fa9668cb4b1778029a33b615d5c7def42592199",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "2b04b1b46f30ff9a7351a1386f66ca5a2da8d4488609c806b31686cc8f6ebb72",
+    "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "09a6e70a764520cc7ebfc45a3c1793ef153e5211684fa028ab5cc5042fddf654",
+    "tools/verify_design.py": "3442a49391ded694de06ba2ba925557fdd9ab01c602fdb7bad8a05e81c13d89a"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261124_free4l_030.zip",
+    "zip_sha256": "fc359e46f471a0aeb422007c75e4da7d23767359a739922cf34d4385057bb426",
+    "board_sha256": "aef8bcdb60bbf7a2bc3eee71d1f8f062a34367dfa00027959f2e0c700796afe7"
+  },
+  "zip_sha256": "bd15d55803d39fc16e6d645fd82d1840522e83f7b47b92f54694651acbe11794",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "29bce9b180a0dcf9a42a96e279052c52672c6c2794ca6b8a1d2b7d5ab9150c9a",
+    "output/esp32-c6-pico-B_Cu.gbl": "e351c89c12ce4576b16dce288dd0ddf4b2f6e99b5e29498013f7c374bff79cf6",
+    "output/esp32-c6-pico-B_Mask.gbs": "e461d482a02101e87bc3fa759afc27cdc20c622bf611a7fea6d3e1558dde7204",
+    "output/esp32-c6-pico-B_Paste.gbp": "4ec08d98310f0487f3655b2c949edc4f17a4f48c5d62506e17cd4d4d1b7ffcb9",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "b7efdb21175d047b3fa8e378a264c4b210fc108334eed62e8d326a7772ce07bb",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "7a1235b8fa00f83822f0cf3f8208800599627db8760e2075e3e543519fe34aa7",
+    "output/esp32-c6-pico-F_Cu.gtl": "1d8801bb7218a481f714a49d95d04531e90598eb3b5370ce0b4103ac71ce02be",
+    "output/esp32-c6-pico-F_Mask.gts": "d2c7a7a9214485f97fe68c8ae1092bfc0f0b58ecb3fdb75385829594ef51f25b",
+    "output/esp32-c6-pico-F_Paste.gtp": "373c5b0220582d7c2b9e39251b9da82a2a187d0c57e6114328b5b87f5d2b6589",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "d6ea596429650745a5d90dec0d3724f0ea65d6a7095f951bfd7eaa218e5017bd",
+    "output/esp32-c6-pico-In1_Cu.g1": "8b6fe9911c84758acf0b2e1fd0fb70b7bb8048c3a801ef2ee80c7c85a419695a",
+    "output/esp32-c6-pico-In2_Cu.g2": "9b4b3d1c184c3040f9f1f6c0b949180467a517005af6c7ea95195823fdb2e689",
+    "output/esp32-c6-pico-NPTH.drl": "d4f6fdcb0a810c2d325f1607cc3c2d7922130a2a13f70847dcc77d4e3f1641c0",
+    "output/esp32-c6-pico-PTH.drl": "648b9ab1e9ea2c772235f08fab859b1a560146f99d53666cf96ad7ebfcb446f6",
+    "output/esp32-c6-pico-job.gbrjob": "7632d92d92c35b3f39eadc75df599437c7ab600de1b4105891bd64e06b2fc734"
+  },
+  "domestic_order": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "board_mm": [
+      18,
+      28
+    ],
+    "quantity": 5,
+    "single_piece": true,
+    "soldermask": "green",
+    "legend": "white",
+    "finish": "OSP",
+    "outer_copper_oz": 1,
+    "inner_copper_oz": 0.5,
+    "impedance_controlled": false,
+    "stackup": "factory standard",
+    "via_process": "solder-mask ink, both faces tented",
+    "resin_filled_and_copper_capped_vias": 0
+  },
+  "rules_sources": {
+    "coupon": {
+      "url": "https://www.jlc.com/portal/server_guide_65083.html",
+      "resolved_url": "https://www.jlc.com/portal/server_guide_65083.html",
+      "sha256": "cd4602202d315f70093f2daef1cd89cc2997c75d3ccae688d8256825c054c79f",
+      "bytes": 287297,
+      "verified_in_html": true
+    },
+    "coupon_use": {
+      "url": "https://www.jlc.com/portal/server_guide_37595.html",
+      "resolved_url": "https://www.jlc.com/portal/server_guide_37595.html",
+      "sha256": "74975e5d837fe27dc96ff0f0025cb67eaf8e767992b8f4953d042ea8ffa5b8af",
+      "bytes": 178226,
+      "verified_in_html": true
+    },
+    "process_limits": {
+      "url": "https://www.jlc.com/portal/vtechnology.html",
+      "resolved_url": "https://www.jlc.com/portal/vtechnology.html",
+      "sha256": "c16985f66ecd04b40a6d8a381d73e4ec47ae2a8cf14a53ca3a2b05d0c112e262",
+      "bytes": 158729,
+      "verified_in_html": true
+    },
+    "four_layer_ink": {
+      "url": "https://www.jlc.com/portal/t7i42137.html",
+      "resolved_url": "https://www.jlc.com/portal/t7i42137.html",
+      "sha256": "ab8acbb27682b8ceac23c83162668803febf0ad1292634800cecc6cec1abd902",
+      "bytes": 181793,
+      "verified_in_html": true
+    },
+    "free_hole": {
+      "url": "https://m.jlc.com/portal/q1i61984.html",
+      "resolved_url": "https://m.jlc.com/portal/q1i61984.html",
+      "sha256": "b69b13cc01a8e0831213b1bedb112327319f033b1c21f905fd37dab9a43f3060",
+      "bytes": 17900,
+      "verified_in_html": true
+    },
+    "thermal": {
+      "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html",
+      "resolved_url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html",
+      "sha256": "ea43f4491a7e45b8e9fb5d4eedd2a25f9f3304b0c731df2da58e5ea5ec0af235",
+      "bytes": 45013,
+      "verified_in_html": true
+    }
+  },
+  "geometry": {
+    "baseline_sha256": "aef8bcdb60bbf7a2bc3eee71d1f8f062a34367dfa00027959f2e0c700796afe7",
+    "candidate_sha256": "cc7ffbca3c066c137a77ce326fa9668cb4b1778029a33b615d5c7def42592199",
+    "hard_constraints": {
+      "pcb_outline_and_all_zones_identical": true,
+      "component_footprints_angles_sides_and_pad_nets_identical": true,
+      "all_prior_via_nets_and_sizes_identical": true,
+      "rule_files_identical": true
+    },
+    "component_moves": {
+      "C14": {
+        "before": [
+          112.65,
+          115.53
+        ],
+        "after": [
+          112.74,
+          115.41
+        ],
+        "delta": [
+          0.09,
+          -0.12
+        ]
+      },
+      "R14": {
+        "before": [
+          111.65,
+          122.23
+        ],
+        "after": [
+          111.78,
+          122.3
+        ],
+        "delta": [
+          0.13,
+          0.07
+        ]
+      },
+      "C13": {
+        "before": [
+          114.13,
+          119.2
+        ],
+        "after": [
+          114.29,
+          119.22
+        ],
+        "delta": [
+          0.16,
+          0.02
+        ]
+      },
+      "U1": {
+        "before": [
+          109.6,
+          118.35
+        ],
+        "after": [
+          109.9,
+          118.35
+        ],
+        "delta": [
+          0.3,
+          0.0
+        ]
+      }
+    },
+    "unchanged_pad_objects": 179,
+    "original_vias": 74,
+    "final_vias": 75,
+    "moved_vias": 38,
+    "added_vias": [
+      [
+        "GND",
+        [
+          113.24,
+          118.46
+        ],
+        300000,
+        [
+          400000,
+          400000,
+          400000,
+          400000
+        ]
+      ]
+    ],
+    "tracks": [
+      422,
+      426
+    ],
+    "unchanged_tracks": 303,
+    "left_pad_to_nearest_hole_mm": {
+      "before": {
+        "C9": [
+          0.11275,
+          "2",
+          "GND",
+          [
+            105.41,
+            117.81
+          ]
+        ],
+        "C10": [
+          0.23,
+          "2",
+          "LED_DATA_5V",
+          [
+            105.56,
+            118.38
+          ]
+        ],
+        "R9": [
+          0.6481,
+          "2",
+          "+5V",
+          [
+            105.82,
+            118.9
+          ]
+        ],
+        "C21": [
+          0.12873,
+          "1",
+          "CHIP_EN",
+          [
+            105.44,
+            116.04
+          ]
+        ],
+        "C26": [
+          0.32,
+          "1",
+          "GPIO6",
+          [
+            107.08,
+            120.65
+          ]
+        ]
+      },
+      "after": {
+        "C9": [
+          0.40731,
+          "2",
+          "GND",
+          [
+            105.71,
+            117.81
+          ]
+        ],
+        "C10": [
+          0.53,
+          "2",
+          "LED_DATA_5V",
+          [
+            105.86,
+            118.38
+          ]
+        ],
+        "R9": [
+          0.90722,
+          "2",
+          "+5V",
+          [
+            106.12,
+            118.9
+          ]
+        ],
+        "C21": [
+          0.12873,
+          "1",
+          "CHIP_EN",
+          [
+            105.44,
+            116.04
+          ]
+        ],
+        "C26": [
+          0.53289,
+          "1",
+          "GPIO4",
+          [
+            106.76,
+            119.81
+          ]
+        ]
+      }
+    },
+    "rf_main_mm": [
+      4.4528,
+      4.4867
+    ],
+    "usb_path_lengths": {
+      "before": {
+        "A": {
+          "D+_mm": 17.609,
+          "D-_mm": 20.5821,
+          "skew_mm": 2.9731
+        },
+        "B": {
+          "D+_mm": 18.609,
+          "D-_mm": 18.0529,
+          "skew_mm": 0.5561
+        }
+      },
+      "after": {
+        "A": {
+          "D+_mm": 17.909,
+          "D-_mm": 20.8821,
+          "skew_mm": 2.9731
+        },
+        "B": {
+          "D+_mm": 18.909,
+          "D-_mm": 18.3529,
+          "skew_mm": 0.5561
+        }
+      }
+    },
+    "crystal_track_mm": {
+      "before": {
+        "XTAL_P": 2.856405,
+        "XTAL_LOAD_P": 3.552792,
+        "XTAL_N": 7.855626
+      },
+      "after": {
+        "XTAL_P": 2.544948,
+        "XTAL_LOAD_P": 3.552792,
+        "XTAL_N": 7.814392
+      }
+    },
+    "qa": [
+      51,
+      62
+    ],
+    "unchanged_failed_checks": [
+      "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "Crystal and load capacitors are on the front beside the MCU",
+      "Crystal underside excludes routing and pads on the back and both inner layers",
+      "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "Each USB data net has two matched front/back transitions",
+      "Every PCB copper pad matches the schematic netlist",
+      "Header column center spacing is 15.5 mm",
+      "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "L2 is on the back with continuous filtered supply paths and C11 on the front",
+      "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "USB TVS is on the back; both buttons are on the front"
+    ],
+    "drc_erc_parity_unconnected": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "courtyard_clearances_mm": {
+    "before": {
+      "horizontal_courtyard_gaps_mm": {
+        "C9": 0.718009,
+        "C10": 0.592984,
+        "R9": 1.14801,
+        "C21": 0.838009,
+        "C26": 1.31801,
+        "C13": 0.548011
+      },
+      "U1_to_right_courtyards_mm": {
+        "C13": 0.192985,
+        "C14": 0.094052,
+        "Y1": 0.239809,
+        "R14": 0.115266
+      }
+    },
+    "after": {
+      "horizontal_courtyard_gaps_mm": {
+        "C9": 1.018009,
+        "C10": 0.892984,
+        "R9": 1.44801,
+        "C21": 1.138009,
+        "C26": 1.61801,
+        "C13": 0.428011
+      },
+      "U1_to_right_courtyards_mm": {
+        "C13": 0.052985,
+        "C14": 0.030413,
+        "Y1": 0.026859,
+        "R14": 0.044556
+      }
+    }
+  },
+  "fabrication": {
+    "via_drills": 75,
+    "via_pad_flashes_per_layer": [
+      75,
+      75,
+      75,
+      75
+    ],
+    "via_hole_diameter_mm": 0.3,
+    "via_land_diameter_mm": 0.4,
+    "minimum_via_hole_to_hole_mm": 0.25,
+    "hole_to_foreign_copper_mm_and_position": {
+      "F_Cu.gtl": [
+        0.2,
+        113.7,
+        -130.1
+      ],
+      "In1_Cu.g1": [
+        0.200005,
+        111.65,
+        -121.22
+      ],
+      "In2_Cu.g2": [
+        0.200005,
+        111.65,
+        -121.22
+      ],
+      "B_Cu.gbl": [
+        0.200005,
+        111.65,
+        -121.22
+      ]
+    },
+    "minimum_all_via_to_front_mask_mm": 0.104199,
+    "minimum_all_via_to_back_mask_mm": 0.331461,
+    "thermal_count": 9,
+    "thermal_pitch_mm": 0.55,
+    "thermal_hole_to_front_mask_mm": 0.419871,
+    "thermal_land_to_front_mask_mm": 0.369871,
+    "thermal_hole_to_paste_mm": 0.449871,
+    "thermal_pad_copper_mm2": 12.96,
+    "thermal_exposed_copper_mm2": 7.94412,
+    "thermal_paste_windows": 6,
+    "thermal_paste_mm2": 6.7952,
+    "thermal_paste_fraction": 0.524321
+  },
+  "printed_silkscreen": {
+    "printed_texts": 29,
+    "strokes": 656,
+    "minimum_text_to_exposed_pad_mm": 0.167266,
+    "texts": [
+      {
+        "side": "front",
+        "text": "BOOT",
+        "gap_mm": 0.167266,
+        "segments": 52
+      },
+      {
+        "side": "front",
+        "text": "RST",
+        "gap_mm": 0.360181,
+        "segments": 32
+      },
+      {
+        "side": "back",
+        "text": "REV B",
+        "gap_mm": 3.389716,
+        "segments": 35
+      },
+      {
+        "side": "back",
+        "text": "C6 PICO",
+        "gap_mm": 3.434355,
+        "segments": 78
+      },
+      {
+        "side": "back",
+        "text": "23",
+        "gap_mm": 0.679668,
+        "segments": 23
+      },
+      {
+        "side": "back",
+        "text": "USB",
+        "gap_mm": 2.806428,
+        "segments": 46
+      },
+      {
+        "side": "back",
+        "text": "TX",
+        "gap_mm": 0.679675,
+        "segments": 4
+      },
+      {
+        "side": "back",
+        "text": "1",
+        "gap_mm": 0.615,
+        "segments": 5
+      },
+      {
+        "side": "back",
+        "text": "2",
+        "gap_mm": 0.627885,
+        "segments": 10
+      },
+      {
+        "side": "back",
+        "text": "3",
+        "gap_mm": 0.61825,
+        "segments": 13
+      },
+      {
+        "side": "back",
+        "text": "5",
+        "gap_mm": 0.61825,
+        "segments": 15
+      },
+      {
+        "side": "back",
+        "text": "6",
+        "gap_mm": 0.61825,
+        "segments": 21
+      },
+      {
+        "side": "back",
+        "text": "8",
+        "gap_mm": 0.619135,
+        "segments": 31
+      },
+      {
+        "side": "back",
+        "text": "9",
+        "gap_mm": 0.61825,
+        "segments": 21
+      },
+      {
+        "side": "back",
+        "text": "G",
+        "gap_mm": 0.61825,
+        "segments": 16
+      },
+      {
+        "side": "back",
+        "text": "4",
+        "gap_mm": 0.624832,
+        "segments": 3
+      },
+      {
+        "side": "back",
+        "text": "7",
+        "gap_mm": 0.679675,
+        "segments": 2
+      },
+      {
+        "side": "back",
+        "text": "14",
+        "gap_mm": 0.307718,
+        "segments": 8
+      },
+      {
+        "side": "back",
+        "text": "3V3",
+        "gap_mm": 0.404281,
+        "segments": 28
+      },
+      {
+        "side": "back",
+        "text": "22",
+        "gap_mm": 0.679667,
+        "segments": 20
+      },
+      {
+        "side": "back",
+        "text": "21",
+        "gap_mm": 0.679667,
+        "segments": 15
+      },
+      {
+        "side": "back",
+        "text": "20",
+        "gap_mm": 0.679667,
+        "segments": 30
+      },
+      {
+        "side": "back",
+        "text": "RX",
+        "gap_mm": 0.456747,
+        "segments": 13
+      },
+      {
+        "side": "back",
+        "text": "19",
+        "gap_mm": 0.627892,
+        "segments": 26
+      },
+      {
+        "side": "back",
+        "text": "18",
+        "gap_mm": 0.627892,
+        "segments": 36
+      },
+      {
+        "side": "back",
+        "text": "15",
+        "gap_mm": 0.346571,
+        "segments": 20
+      },
+      {
+        "side": "back",
+        "text": "5V",
+        "gap_mm": 0.61825,
+        "segments": 17
+      },
+      {
+        "side": "back",
+        "text": "G",
+        "gap_mm": 0.61825,
+        "segments": 16
+      },
+      {
+        "side": "back",
+        "text": "0",
+        "gap_mm": 0.615,
+        "segments": 20
+      }
+    ]
+  },
+  "drill_to_drill_mm": {
+    "via to via": 0.25,
+    "component to via": 0.604123,
+    "component to component": 0.805
+  },
+  "verified_drill_feature_counts": {
+    "0.3": 75,
+    "0.8": 24,
+    "0.6": 4,
+    "0.65": 2
+  },
+  "total_holes_and_slots": 105,
+  "fill_refill_sha256": {
+    "GND_F.Cu": "ef119cefc063841db305d3fb675806e481d43e1391daaf62e85827b377b24427",
+    "GND_B.Cu": "fe9fc628b06baf4ce0e22236d20f2518043c507d522f5e7d00f41ba3fbcc3c99",
+    "GND_In1.Cu": "521d1b33511a1dc46bfa9a2c7c48bb855cdb8a2481b92beaed2e736293b75910",
+    "GND_In2.Cu": "410cdd799936e8d20b84d5d794d7fd2e418d68de6c9fc661d75a40d0fd09941b"
+  },
+  "native_checks": {
+    "erc": 0,
+    "drc": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "independent_qa": {
+    "passed": 51,
+    "total": 62,
+    "same_failed_checks": [
+      "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "Crystal and load capacitors are on the front beside the MCU",
+      "Crystal underside excludes routing and pads on the back and both inner layers",
+      "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "Each USB data net has two matched front/back transitions",
+      "Every PCB copper pad matches the schematic netlist",
+      "Header column center spacing is 15.5 mm",
+      "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "L2 is on the back with continuous filtered supply paths and C11 on the front",
+      "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "USB TVS is on the back; both buttons are on the front"
+    ]
+  },
+  "final_images": {
+    "u1-right-comparison.png": "9c700674584823096307de8117c9e67c86b366921cdb211d1b5ab0e7ce432021",
+    "u1-right-copper.png": "c6ef433b2622cc2731ad2d0d5a77e71cb77ea1ad17bf48a7668ec5d64d98db34",
+    "u1-right-thermal-pad.png": "9de743e6ee63917dfdd8a2e901fae5b3adca3d9a2c66932a4925f485a1ee5907",
+    "silkscreen-front-back.png": "eb10d1fcd7fb7e98cf47b6c5022d330b6d2f426d9175ff6a5d73022f8c68877e",
+    "board-3d-top.png": "833016503737be807e4144a3c468c154bd8ab19dab2d6f683ede82f9068ce0a3",
+    "board-3d-bottom.png": "a953b432d036c118baea48dacead3f082be6f9729ac21e50624aa4e424465863",
+    "hand-solder-rc-map.png": "62b118ace253524937b8378aaab4723122f2d5f8a1e72ea11b152629e0fdebf2",
+    "assembly-front.png": "7faf26c807caf759f158189368167a4daa47c4fcdf02d8530e8e2a35ce823efb"
+  },
+  "reports": {
+    "qa.json": "6bcadb70c863dc2ca03233ebff0928b65d93eabce79feee364fd91f6f8389b0a",
+    "drc-final.json": "21e5ddd7d5bf29e98b520690bb876dbd838a3bb6f45947001cfc99f725d7c373",
+    "erc.json": "5857396c8b364b83139ed31cab1a8031e2cda78d7869fdf28269b65fca5f5625",
+    "placement.csv": "dd168a86d8c99849c41f7ea53beeebc6851c5d386dc3595a603e9836c40b6dd9",
+    "via-in-pad.csv": "9c5a9a7c90ec43dafeef35555769c1694613393587abf754aa6aa4ab078f8146"
+  }
+}

@@ -1,0 +1,129 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-19T22:46:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [],
+    "source": "esp32-c6-pico.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 106.8,
+                        "y": 131.045
+                    },
+                    "uuid": "248936d8-848f-4568-8d87-c137b04fdc40"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 107.11,
+                        "y": 132.12
+                    },
+                    "uuid": "5eed42d8-e0ce-4c4e-aaa1-05ec515dba92"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B12 [GND]",
+                    "pos": {
+                        "x": 106.8,
+                        "y": 131.045
+                    },
+                    "uuid": "d93de697-fc9c-45e7-8ed6-5d43650b0421"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 107.11,
+                        "y": 132.12
+                    },
+                    "uuid": "5eed42d8-e0ce-4c4e-aaa1-05ec515dba92"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 A12 [GND]",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 131.045
+                    },
+                    "uuid": "4be9e2b5-9a9d-4cff-b425-9fcc57e41d47"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 112.89,
+                        "y": 132.12
+                    },
+                    "uuid": "3344e037-eb15-4e13-a1a0-74db217ab449"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 J1 的焊盘 B1 [GND]",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 131.045
+                    },
+                    "uuid": "c3d6186b-b941-4601-9fa1-1b3ab04f9577"
+                },
+                {
+                    "description": "J1 的 NPTH 焊盘",
+                    "pos": {
+                        "x": 112.89,
+                        "y": 132.12
+                    },
+                    "uuid": "3344e037-eb15-4e13-a1a0-74db217ab449"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

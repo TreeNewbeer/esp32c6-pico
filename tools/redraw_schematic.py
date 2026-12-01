@@ -12,6 +12,8 @@ ROOT=Path(__file__).resolve().parents[1]
 DOCS={s:read(ROOT/f) for s,f in [('core','esp32-c6-pico.kicad_sch'),('io','power-io.kicad_sch')]}
 SPEC=json.loads((ROOT/'design-spec.json').read_text())
 PARTS={x['ref']:x for x in SPEC}
+if PARTS.get('U1',{}).get('value')=='ESP32-C6FH4':
+    raise SystemExit('This historical QFN40 redraw template does not support the QFN32 revision. Edit the current schematic; see docs/ESP32_C6FH4_MIGRATION.md.')
 INST={prop(x,'Reference'):copy.deepcopy(x) for d in DOCS.values() for x in children(d,'symbol')}
 LIBS={x[1]:copy.deepcopy(x) for d in DOCS.values() for x in children(child(d,'lib_symbols'),'symbol')}
 RID=child(DOCS['core'],'uuid')[1]

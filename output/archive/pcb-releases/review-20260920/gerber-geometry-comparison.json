@@ -1,0 +1,19 @@
+{
+  "method": "Compare every Gerber/Excellon line excluding only CreationDate, KiCad creation-date comment, drill header date, and MD5 footer",
+  "all_13_plot_drill_files_equivalent": true,
+  "files": {
+    "esp32-c6-pico-B_Cu.gbl": true,
+    "esp32-c6-pico-B_Mask.gbs": true,
+    "esp32-c6-pico-B_Paste.gbp": true,
+    "esp32-c6-pico-B_Silkscreen.gbo": true,
+    "esp32-c6-pico-Edge_Cuts.gm1": true,
+    "esp32-c6-pico-F_Cu.gtl": true,
+    "esp32-c6-pico-F_Mask.gts": true,
+    "esp32-c6-pico-F_Paste.gtp": true,
+    "esp32-c6-pico-F_Silkscreen.gto": true,
+    "esp32-c6-pico-In1_Cu.g1": true,
+    "esp32-c6-pico-In2_Cu.g2": true,
+    "esp32-c6-pico-NPTH.drl": true,
+    "esp32-c6-pico-PTH.drl": true
+  }
+}

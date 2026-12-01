@@ -1,0 +1,68 @@
+{
+  "date": "2026-09-19",
+  "release": "Bare-PCB prototype; CAM confirmations required",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "49e80da9bb63761bb72459a16cdcd4d7e22c338e6e865a073966d4cdeb440b91",
+    "esp32-c6-pico.kicad_pro": "5c880dab4da0ece03765467ea11c528f81dcb35b92c0dde2cd7a65c53cc66ee7",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606"
+  },
+  "zip_sha256": "dc4add0154c07dd2ae44a41762dd3ae85c694e873ac3b3c5cad40df8bac6914a",
+  "zip_bytes": 255358,
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "e1e2d6f9423a5302e33b8908ff25fc4e5907d58a2a8912c0660a8ec0e5bb546c",
+    "VIPPO_MAP.png": "56442200035baabd11965121dfa0e0b48bb049ec5e6fa5bc0b4ad7146270872e",
+    "output/esp32-c6-pico-B_Cu.gbl": "436ab339a83752dc74cdd166bdc6374d590e005be81c5437e2c5aab954e191de",
+    "output/esp32-c6-pico-B_Mask.gbs": "f51a3b50f40bcabcbf87048788d8188196f5f7e88a9a2d8bccee5afc7be5122c",
+    "output/esp32-c6-pico-B_Paste.gbp": "28bab7724ea914648c4380a6e0bc1560773d6bc871eddad7a4f28bfad55e457a",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "b261366f6da1d7a04d66fd7ec4381c3ac93cac546f3195997d6cbc37ecd4c1c8",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "17e0fdc5b703a826393a49bc794ce0b0b438c65369700df82147524e647c52f0",
+    "output/esp32-c6-pico-F_Cu.gtl": "716098a6dcb5e1f78e49aba370654908edf7d0238ef89ee3d308a647ad69cbca",
+    "output/esp32-c6-pico-F_Mask.gts": "c92eabeb2a939e8a0b1a603cb5cd80caf688dc8ecf2f404cde0874037660fc51",
+    "output/esp32-c6-pico-F_Paste.gtp": "d4e4be276f6022bdd5eddc38ce1a533c43950d4d7d53f80702f40bcbcefe983a",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "143a16a3992a15ef87f6dc0ef1949b847c3745bc794906cc2132a0714c8a0f9f",
+    "output/esp32-c6-pico-In1_Cu.g1": "94f3d46675c86c0288bf48ffdd6df0c99d705a0447059546c2faaac14ad788a0",
+    "output/esp32-c6-pico-In2_Cu.g2": "6eafb436691b9b7141f74d46eaa3346ce1d465343d6c82a10c3b695326586d59",
+    "output/esp32-c6-pico-NPTH.drl": "45fc1d549498622cffe4aa6c9bdf1e10b1541056078061f483e6a216fd581503",
+    "output/esp32-c6-pico-PTH.drl": "37fbd18c2c8adcc0148e72ddc829e684d972afbaa03cd77a63dba3ec4d4828e2",
+    "output/esp32-c6-pico-job.gbrjob": "d7d2de897c6ef682e464fd3a9ce36847dae649945f2d261c1175b5bddaa0ee28"
+  },
+  "gerber_job_metadata_corrections": {
+    "GeneralSpecs.Size": {
+      "before": {
+        "X": 18.05,
+        "Y": 28.05
+      },
+      "after": {
+        "X": 18.0,
+        "Y": 28.0
+      }
+    },
+    "GeneralSpecs.ImpedanceControlled": {
+      "before": true,
+      "after": false
+    },
+    "GeneralSpecs.Finish": {
+      "before": "ENIG",
+      "after": "HASL",
+      "alloy": "lead-free; explicitly specified in FABRICATION_NOTES.txt"
+    }
+  },
+  "gerber_drill_bytes_identical_to_independently_validated_files": true,
+  "native_erc_violations": 0,
+  "native_drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "legacy_qa": "37/54; see dispositions in review",
+  "supplemental_dfm_remaining": "4 report entries / 2 physical J1 NPTH-to-pad interfaces, 0.1944 mm vs conservative 0.20 mm",
+  "surface_finish": "Lead-free HASL / 无铅喷锡",
+  "variant_of": "esp32-c6-pico_RevB_JLC_20260919.zip",
+  "changed_archive_entries": [
+    "FABRICATION_NOTES.txt",
+    "output/esp32-c6-pico-job.gbrjob"
+  ],
+  "geometry_and_vippo_map_identical_to_original": true,
+  "validation_scope": "Metadata and fabrication-note change only; existing electrical/CAM geometry reports remain applicable. No new physical solderability validation.",
+  "source_cad_finish_note": "CAD source still contains historical ENIG metadata. This variant job and fabrication notes specify lead-free HASL; geometry/source hashes unchanged."
+}

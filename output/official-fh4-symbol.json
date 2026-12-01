@@ -1,0 +1,207 @@
+{
+  "date": "2026-09-12",
+  "scope": "Replace U1 schematic symbol with the unmodified installed official library; rearrange main-sheet wires only",
+  "input_backup": "tmp/official-fh4-symbol-20260912/input",
+  "symbol": "espressif-kicad-addon:ESP32-C6FH4",
+  "installed_library": "C:\\Users\\Kang Colin\\Documents\\KiCad\\10.0\\3rdparty\\symbols\\com_github_espressif_kicad-libraries\\Espressif.kicad_sym",
+  "project_library_uri": "${KICAD10_3RD_PARTY}/symbols/com_github_espressif_kicad-libraries/Espressif.kicad_sym",
+  "official_library_sha256": "b0f9ee54d1a82dbfee189c7e9e29b2dbbaec7697f884198fe8517d3baf160b47",
+  "official_symbol_reference": "libs/Espressif-ESP32-C6FH4-reference.kicad_sym",
+  "official_symbol_sha256": "b699aab595572609b998743dadcf5bba3102c297c4ca2bfe309fb3d775bc6fc5",
+  "comparison_method": "Exact parsed symbol-tree equality; only strip the library prefix from the schematic cache name",
+  "cached_symbol_identical_to_installed_and_archived_official": true,
+  "custom_fh4_definition_removed": true,
+  "retained_instance_footprint": "Pico:QFN32_ESP32_C6FH4",
+  "component_values_fields_footprints_and_uuids_unchanged": true,
+  "electrical_netlist_identical": true,
+  "verified_pin_net_pairs": 165,
+  "components": 44,
+  "unchanged_files": {
+    "esp32-c6-pico.kicad_pcb": true,
+    "power-io.kicad_sch": true
+  },
+  "input_board_sha256": "0b7840d3401f3a6295c10645132239619f3613f3cefa85a347a956d78206409e",
+  "board_sha256": "0b7840d3401f3a6295c10645132239619f3613f3cefa85a347a956d78206409e",
+  "erc_violations": 0,
+  "drc_errors": 0,
+  "drc_warnings": 1,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "drc_results_identical_to_input": true,
+  "qa_passed": 45,
+  "qa_total": 54,
+  "qa_failed_checks": [
+    "Antenna-to-crystal body gap meets the 8.5 mm project target",
+    "At least nine ground vias under the MCU EPAD",
+    "Both logos keep at least 0.25 mm from the board edge",
+    "Codex and personal logos are native graphics on front and back silkscreen respectively",
+    "Crystal and load-capacitor ground pads have a ground via within 1 mm",
+    "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
+    "Crystal underside excludes routing and pads on the back and both inner layers",
+    "KiCad DRC has no violations",
+    "Only the nine MCU filled/capped thermal vias remain in SMD pads"
+  ],
+  "new_failed_checks": [],
+  "schematic_wiring": {
+    "all_passed": true,
+    "connections": [
+      {
+        "from_pin": "C19.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C20.1",
+        "to_pin": "U1.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C11.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "L2.2",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C12.1",
+        "to_pin": "U1.5",
+        "connected": true
+      },
+      {
+        "from_pin": "C13.1",
+        "to_pin": "U1.20",
+        "connected": true
+      },
+      {
+        "from_pin": "C14.1",
+        "to_pin": "U1.29",
+        "connected": true
+      },
+      {
+        "from_pin": "C15.1",
+        "to_pin": "U1.32",
+        "connected": true
+      },
+      {
+        "from_pin": "R7.2",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "C21.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "SW1.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "R8.2",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "SW2.1",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "R9.2",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.1",
+        "to_pin": "R18.2",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.3",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R18.1",
+        "to_pin": "U1.31",
+        "connected": true
+      },
+      {
+        "from_pin": "C5.1",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R14.1",
+        "to_pin": "U1.21",
+        "connected": true
+      },
+      {
+        "from_pin": "D6.1",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "R19.2",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.1",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.2",
+        "to_pin": "D2.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C3.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "C2.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "AE1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.16",
+        "to_label": "USB_D-",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.17",
+        "to_label": "USB_D+",
+        "connected": true
+      }
+    ],
+    "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+  },
+  "preview": "output/schematic/esp32-c6-pico.png",
+  "evidence_sha256": {
+    "esp32-c6-pico.kicad_sch": "a708f96552f9291322fef15ee190d2a9f4e637cb2d8695a1d9216f919636506e",
+    "power-io.kicad_sch": "6dab190292601b5076234dbbd58ef3d6b3d64492131040846acec2e4d743d05f",
+    "sym-lib-table": "27d5e70264295df35814fdb3ffd4b7c31b118eabf2e07b7121386c737c7d9864",
+    "libs/Espressif-ESP32-C6FH4-reference.kicad_sym": "b67c4f5809136720e658d420adecf96669166a20df8b3a21021605b3e1ee2e36",
+    "output/netlist.xml": "7aad2a8d9048a8c1d17bb64a5790f3b45f4b672f64f7261361c223f3e3498f06",
+    "output/erc.json": "904803c40925213fdc4e999896cb3592195c074d5fd4b9931892d7bf13cb8b88",
+    "output/drc-final.json": "bda3ce575183e362947291e8b7e4f3d899766a62294b54f49a76373a8b2ceaf6",
+    "output/qa.json": "eab9272d5ef559b6bf0ebc787c9bf6ec749633fc3eda3ca7c673673084fb761a"
+  }
+}

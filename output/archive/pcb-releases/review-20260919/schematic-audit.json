@@ -1,0 +1,466 @@
+{
+  "date": "2026-09-19",
+  "checks": [
+    {
+      "check": "All 33 FH4 pins match the QFN32 pin assignment",
+      "passed": true
+    },
+    {
+      "check": "U1 uses the official FH4 symbol with identical pins and graphics",
+      "passed": true
+    },
+    {
+      "check": "Removed external flash circuit stays absent",
+      "passed": true
+    },
+    {
+      "check": "EN RC and reset switch are connected correctly",
+      "passed": true
+    },
+    {
+      "check": "BOOT and GPIO8 strap pullups are present",
+      "passed": true
+    },
+    {
+      "check": "USB polarity, both orientations and TVS channels match",
+      "passed": true
+    },
+    {
+      "check": "USB CC pulldowns are separate 5.1 kohm resistors",
+      "passed": true
+    },
+    {
+      "check": "LDO and USB blocking diode have the expected polarity",
+      "passed": true
+    },
+    {
+      "check": "UART RX and 499 ohm TX series resistor are connected",
+      "passed": true
+    },
+    {
+      "check": "Crystal 40 MHz, 12 pF pair, ground pins and XTAL_P series branch match",
+      "passed": true
+    },
+    {
+      "check": "RF uses only the requested three-component CLC match",
+      "passed": true
+    },
+    {
+      "check": "RGB diode direction and DIN routing match the selected circuit",
+      "passed": true
+    },
+    {
+      "check": "Both 12-pin headers match the current FH4 mapping",
+      "passed": true
+    },
+    {
+      "check": "Only expected unused pins are unconnected",
+      "passed": true
+    },
+    {
+      "check": "Main peripheral connections use visible wires",
+      "passed": true
+    },
+    {
+      "check": "KiCad schematic ERC",
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "components": 44,
+  "pin_net_pairs": 165,
+  "headers": {
+    "J2": [
+      "GPIO1",
+      "GPIO2",
+      "GPIO3",
+      "GPIO4",
+      "GPIO5",
+      "GPIO6",
+      "GPIO7",
+      "GPIO8",
+      "GPIO9_BOOT",
+      "GPIO14",
+      "+3V3",
+      "GND"
+    ],
+    "J3": [
+      "GPIO0",
+      "GPIO23",
+      "GPIO22",
+      "GPIO21",
+      "GPIO20",
+      "GPIO19",
+      "GPIO18",
+      "U0TXD",
+      "U0RXD",
+      "GPIO15",
+      "+5V",
+      "GND"
+    ]
+  },
+  "expected_no_connects": [
+    "AE1.2",
+    "D2.1",
+    "J1.A8",
+    "J1.B8",
+    "U2.4"
+  ],
+  "official_pin_and_graphics_identical": true,
+  "schematic_wiring": {
+    "all_passed": true,
+    "connections": [
+      {
+        "from_pin": "C19.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C20.1",
+        "to_pin": "U1.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C11.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "L2.2",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C12.1",
+        "to_pin": "U1.5",
+        "connected": true
+      },
+      {
+        "from_pin": "C13.1",
+        "to_pin": "U1.20",
+        "connected": true
+      },
+      {
+        "from_pin": "C14.1",
+        "to_pin": "U1.29",
+        "connected": true
+      },
+      {
+        "from_pin": "C15.1",
+        "to_pin": "U1.32",
+        "connected": true
+      },
+      {
+        "from_pin": "R7.2",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "C21.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "SW1.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "R8.2",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "SW2.1",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "R9.2",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.1",
+        "to_pin": "R18.2",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.3",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R18.1",
+        "to_pin": "U1.31",
+        "connected": true
+      },
+      {
+        "from_pin": "C5.1",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R14.1",
+        "to_pin": "U1.21",
+        "connected": true
+      },
+      {
+        "from_pin": "D6.1",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "R19.2",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.1",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.2",
+        "to_pin": "D2.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C3.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "C2.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "AE1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.16",
+        "to_label": "USB_D-",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.17",
+        "to_label": "USB_D+",
+        "connected": true
+      }
+    ],
+    "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+  },
+  "u1_pin_audit": [
+    {
+      "pin": 1,
+      "net": "RF_CHIP",
+      "expected": "RF_CHIP",
+      "passed": true
+    },
+    {
+      "pin": 2,
+      "net": "V3A",
+      "expected": "V3A",
+      "passed": true
+    },
+    {
+      "pin": 3,
+      "net": "V3A",
+      "expected": "V3A",
+      "passed": true
+    },
+    {
+      "pin": 4,
+      "net": "CHIP_EN",
+      "expected": "CHIP_EN",
+      "passed": true
+    },
+    {
+      "pin": 5,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 6,
+      "net": "GPIO0",
+      "expected": "GPIO0",
+      "passed": true
+    },
+    {
+      "pin": 7,
+      "net": "GPIO1",
+      "expected": "GPIO1",
+      "passed": true
+    },
+    {
+      "pin": 8,
+      "net": "GPIO2",
+      "expected": "GPIO2",
+      "passed": true
+    },
+    {
+      "pin": 9,
+      "net": "GPIO3",
+      "expected": "GPIO3",
+      "passed": true
+    },
+    {
+      "pin": 10,
+      "net": "GPIO4",
+      "expected": "GPIO4",
+      "passed": true
+    },
+    {
+      "pin": 11,
+      "net": "GPIO5",
+      "expected": "GPIO5",
+      "passed": true
+    },
+    {
+      "pin": 12,
+      "net": "GPIO6",
+      "expected": "GPIO6",
+      "passed": true
+    },
+    {
+      "pin": 13,
+      "net": "GPIO7",
+      "expected": "GPIO7",
+      "passed": true
+    },
+    {
+      "pin": 14,
+      "net": "GPIO8",
+      "expected": "GPIO8",
+      "passed": true
+    },
+    {
+      "pin": 15,
+      "net": "GPIO9_BOOT",
+      "expected": "GPIO9_BOOT",
+      "passed": true
+    },
+    {
+      "pin": 16,
+      "net": "USB_D-",
+      "expected": "USB_D-",
+      "passed": true
+    },
+    {
+      "pin": 17,
+      "net": "USB_D+",
+      "expected": "USB_D+",
+      "passed": true
+    },
+    {
+      "pin": 18,
+      "net": "GPIO14",
+      "expected": "GPIO14",
+      "passed": true
+    },
+    {
+      "pin": 19,
+      "net": "GPIO15",
+      "expected": "GPIO15",
+      "passed": true
+    },
+    {
+      "pin": 20,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 21,
+      "net": "U0TXD_MCU",
+      "expected": "U0TXD_MCU",
+      "passed": true
+    },
+    {
+      "pin": 22,
+      "net": "U0RXD",
+      "expected": "U0RXD",
+      "passed": true
+    },
+    {
+      "pin": 23,
+      "net": "GPIO18",
+      "expected": "GPIO18",
+      "passed": true
+    },
+    {
+      "pin": 24,
+      "net": "GPIO19",
+      "expected": "GPIO19",
+      "passed": true
+    },
+    {
+      "pin": 25,
+      "net": "GPIO20",
+      "expected": "GPIO20",
+      "passed": true
+    },
+    {
+      "pin": 26,
+      "net": "GPIO21",
+      "expected": "GPIO21",
+      "passed": true
+    },
+    {
+      "pin": 27,
+      "net": "GPIO22",
+      "expected": "GPIO22",
+      "passed": true
+    },
+    {
+      "pin": 28,
+      "net": "GPIO23",
+      "expected": "GPIO23",
+      "passed": true
+    },
+    {
+      "pin": 29,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 30,
+      "net": "XTAL_N",
+      "expected": "XTAL_N",
+      "passed": true
+    },
+    {
+      "pin": 31,
+      "net": "XTAL_P",
+      "expected": "XTAL_P",
+      "passed": true
+    },
+    {
+      "pin": 32,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 33,
+      "net": "GND",
+      "expected": "GND",
+      "passed": true
+    }
+  ],
+  "schematic_sha256": {
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606"
+  },
+  "netlist_sha256": "39aff2b806a4f77f16d2e4ee890afb592015fbdd7585ae7e999d9c8498f19afd"
+}

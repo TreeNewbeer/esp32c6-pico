@@ -1,4 +1,37 @@
-# Rev A 工艺与样板验证
+# Rev B 工艺与样板验证
+
+**当前下单配置为四层 FR-4、1.6 mm、绿油白字、OSP、5 片单片，阻抗管控选“无”。** U1 右移后共有 75 个 0.30 / 0.40 mm 贯通过孔。U1 中央九孔双面盖油，周围六窗上锡。C13 新增就近地孔。KiCad 文件使用国内四层 OSP 通用券。[当前生产 ZIP](output/production/esp32-c6-pico_RevB_JLC_20261124_header_gnd_square.zip) · [当前校验清单](output/production/esp32-c6-pico_RevB_JLC_20261124_header_gnd_square.manifest.json) · [主控布局复核](docs/U1_RIGHT_030_20261124.md) · [免费工艺规则](docs/JLC_FREE_4L_20261124.md)
+
+J2、J3 各有 12 个 Ø0.80 mm 钻孔。天线端 1 脚为 Ø1.35 mm 圆盘，USB 端 12 脚 GND 为 1.35 × 1.35 mm 方盘，中间各脚为圆盘。生产 Gerber 四层铜和双面阻焊均逐脚回读。J2.1 到 +3V3 的最小铜边净距为 0.1967 mm，改动前为 0.1150 mm。两个 GND 方盘到异网铜的最小净距均为 0.650 mm。[焊盘前后对比](output/header-pad-clearance.png) · [四层铜图](output/header-pad-copper.png)
+
+### 此前的喷锡与填孔盖铜版本
+
+**2026-11-24 改孔前的裸板采用简洁丝印、左置天线、45° 主控和推挽 RGB。** 板框为 18 × 28 mm，四层 1.6 mm、有铅喷锡、绿油白字、外层 1 oz / 内层 0.5 oz。指定嘉立创标准 JLC04161H-2116，外层至参考地的介质厚度 0.1164 mm，RF / USB 均匀段目标为 50 Ω / 90 Ω 差分。若改换叠层或涉及阻抗费用，应先复核厂商选项及报价。[改孔前的裸板 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_back_title_top.zip) · [校验清单](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_back_title_top.manifest.json) · [投板复核](docs/PREFLIGHT_ANTENNA_LEFT_20261124.md)
+
+74 个过孔统一为 0.15/0.30 mm。U1.33 的九孔按包内 VIPPO_MAP.png 注明的位置树脂填孔、磨平并两端电镀盖铜。其余 65 个普通过孔双面盖油。回读核对 74 个过孔、24 个排针孔、4 个金属化槽和 2 个非金属化孔，共 104 个孔槽。[九孔坐标](output/via-in-pad.csv)
+
+J1 定位孔到相邻地焊盘的实际 Gerber 净距为 0.2340 mm，到四层铺铜至少 0.2223 mm。两面丝印共 29 处可见文字，656 段笔画均已回读。背面板名和版本位于顶部中央，USB 标在底部接口旁，排针两侧标注引脚功能。独立焊接图按元件面朝上、天线在上方读图。[孔距前后图](output/usb-peg-ground-review.png) · [最终截图](output/silkscreen-front-back.png) · [焊接图](output/hand-solder-rc-map.png)
+
+同日旋转前版本的 63 个过孔及 93 个孔槽属于上次交付，其填孔图对应原来的 U1 朝向。[旋转前 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261123_015via.zip) · [当时的校验清单](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261123_015via.manifest.json)
+
+2026-09-20 历史版本采用 **1.6 mm、4 层、18 × 28 mm、有铅喷锡、绿油白字、外层 1 oz / 内层 0.5 oz**。按厂商标准 1.6 mm 四层叠层制作，采用默认介质配置和常规阻抗选项。0.8 mm 与沉金为历史选项。[当时的生产 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260920_1p6_HASL.zip) · [当时的工艺备注](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260920_1p6_HASL/FABRICATION_NOTES.txt)
+
+该版过孔孔径为 0.15/0.20 mm。截图中的两种免费 0.30 mm 规格原位放大后均有间距违规，候选板仅用于评估。9 个 MCU 孔须树脂填孔并电镀盖帽，USB 两处孔到焊盘 0.1944 mm 需 CAM 确认。该版原生 ERC/DRC/未连接/一致性均 0，独立 QA 37/54。下文 0.8 mm 参数为历史记录。[过孔费用评估](docs/VIA_SIZE_COST_REVIEW_20260920.md)
+
+2026-09-19 成本方案更新：[0.8 mm 无铅喷锡版 ZIP（归档）](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260919_LFHASL.zip)。沉金不作为硬性要求；本版改用无铅喷锡的工艺说明，Gerber、钻孔与板厚完全保持。树脂填孔并盖铜可配合喷锡，[嘉立创说明](https://www.jlc.com/portal/server_guide_15544.html)。无铅喷锡相较沉金平整度较差，细间距器件的焊接品质仍待实物检查；没有完成新的实物工艺验证。九孔填孔盖铜及 USB 孔距确认仍需保留。下方原沉金交付是历史选项。
+
+2026-09-19 最新交付：[裸板 JLC ZIP（归档）](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260919.zip) 和 [生产前 review / 当前参数](docs/PREPRODUCTION_REVIEW_20260919.md)。以本次 review 为准，下面表格与轮次叙述保留为历史，不能覆盖当前交付参数。实际 18 × 28 mm、4 层/0.8 mm，建议沉金、绿油、白字；排针列距 15.70 mm。生产包包含四层 Gerber、PTH/NPTH 钻孔及九孔工艺图。
+
+当前原生 ERC、DRC、未连接、一致性均 0，专项原理图审查 16/16；原始 QA 37/54，未宣称全部通过。**U1.33 的 9 孔必须树脂填孔并电镀盖铜，USB 两处 0.1944 mm NPTH 到焊盘间距需 CAM 确认**；选择生产稿确认后再放行。本次没有放宽源工程规则。RF/阻抗、晶振、LED 电平、LDO 热及实际物料仍需样板验证，不能把文件可上传视为性能已验证或板厂已接受。
+
+2026-09-19 最新单面布局微调后：**ERC 0、DRC 错误/警告/未连接/一致性问题均为 0**，未放宽任何规则；独立 QA 为 37/54，17 项输入已有失败仍保留，未进行实板或工艺验证。普通孔显式双面盖油，MCU 现有填孔盖铜孔保持，非热焊盘孔边至 SMD 开窗的 0.10 mm 检查通过；当前共 65 个过孔。二维预览、[装配坐标](output/placement.csv)及[孔位清单](output/via-in-pad.csv)已更新。器件保持用户的单面方案，详见[本轮修复与限制](docs/DRC_MICRO_FIX_20260919.md)。以下为历史状态。
+
+2026-09-19 当前为 **18 × 28 mm layout 第一版**：已重新填铜，DRC 电气/制造错误 0，但仍有 GPIO2、GPIO8 两处未连接和 21 项警告，QA 44/54，尚不能视为完成的生产版本。U1.33 的实际九个地孔均指定填孔盖铜，其余普通孔双面盖油，0.10 mm 孔边至 SMD 开窗检查通过；[孔位清单](output/via-in-pad.csv)、[贴装坐标](output/placement.csv)及二维预览已更新。当前排针列距为输入已有的 15.70 mm，铜环至侧板边 0.475 mm；没有修改历史 QA 目标以取得通过。详见[第一版交接与限制](docs/LAYOUT_V1_20260919.md)。下方检查数字、孔位和 3D 说明均为历史状态。
+
+2026-09-13：当前编辑板框为 **18 × 28 mm**，已纠正为从天线端缩短：上边 Y=109.50 mm，底边恢复 Y=137.50 mm，辅助原点 (101.00, 137.50) mm。天线及其铜箔、禁布区和板头图形下移 1 mm，底部排针铜环到板边为 0.825 mm。未覆铜或运行 DRC；新天线禁布区内旧过孔/残线和其他占位重叠仍待重布局，此状态尚不能用于制板。以下历史检查结果及旧装配坐标不适用于当前板。见[板框记录](output/outline-18x28.json)。
+
+Rev B 正反面 3D 预览已更新；U1 / D2 使用[本地封装示意模型](libs/preview_models/README.md)，用于查看位置与标称外形，不作为精确 MCAD、焊盘或制造依据。PCB 的 3.60 mm 地焊盘及其他铜几何均未改变。以下历次交付中关于旧 3D 图的说明仅作历史参考。
+2026-09-11 当前 Rev B：U1 改为 **ESP32-C6FH4，QFN32 / 5 × 5 mm / 0.50 mm 间距 / 3.60 × 3.60 mm 中心焊盘**，中心地焊盘编号为 **33**；外置 Flash U3 与其外围已删除。当前 44 个器件均默认装配，板框仍为 18 × 29 mm。仅 C2/C3 为 0201 电容，其余 26 个 R/C 为 0402；RF 串联 L1 = 3.0 nH / 0201，L2 供电滤波保留。原来 GPIO10/11 排针改为 GPIO8/14。请使用当前 BOM、贴装坐标及二维装配图，旧 3D 图与以下 Rev A 内容仅作历史参考。ERC 0、DRC 错误 0 / 丝印警告 1、未连接 0、一致性问题 0；QA 45/54。九孔工艺目标不变，实际仍为七个填孔盖铜孔，相关既有失败未被忽略；尚未进行实板和射频验证。见 [Rev B 改造与验证](docs/ESP32_C6FH4_MIGRATION.md)。
 
 2026-09-11 第一版提交快照：已保留用户后续调整的 R19 / R15 位置、局部短线和图形，重新填铜并更新当前贴装坐标、二维装配图及检查报告。ERC 0、DRC 错误 0 / 丝印警告 1、未连接 0、一致性问题 0，独立 QA 39/53；未进行实板验证。以 [第一版提交记录](output/first-pcb-revision.json) 及当前坐标、装配图为准，下文居中过程记录与旧 3D 图保留作历史参考。
 
@@ -22,7 +55,7 @@
 
 | 项目 | 当前设计 |
 | --- | --- |
-| 板框 | 18.00 × 29.00 mm；USB 金属壳略伸出板边 |
+| 板框 | 18.00 × 28.00 mm；从天线端缩短，底边与 USB 位置恢复，布局待完成 |
 | 层数 / 厚度 | 四层；标称 0.80 mm |
 | 排针安装 / 间距 | 背面安装；针距 2.00 mm；两列中心距 15.50 mm；焊盘距侧边 0.575 mm |
 | 顶层 / 底层铜 | 35 µm 名义值 |

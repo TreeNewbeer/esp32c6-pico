@@ -1,0 +1,1265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="18.599999999999994mm" height="28.60000000000001mm" viewBox="100.7 -138.3 18.599999999999994 28.60000000000001" style="background-color:white" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <g transform="translate(100.7 -109.7) scale(1 -1) translate(-100.7 138.3)">
+    <path d="M 103.8 -118.72 L 104.08 -118.72 L 104.08 -118.38 L 103.8 -118.38 L 103.8 -118.72" fill="black"/>
+    <circle cx="103.8" cy="-118.72" r="0.14" fill="black"/>
+    <circle cx="104.08" cy="-118.72" r="0.14" fill="black"/>
+    <circle cx="104.08" cy="-118.38" r="0.14" fill="black"/>
+    <circle cx="103.8" cy="-118.38" r="0.14" fill="black"/>
+    <rect x="103.8" y="-118.86" width="0.28" height="0.28" fill="black"/>
+    <rect x="103.91" y="-118.69" width="0.34" height="0.28" transform="rotate(90.0 104.08 -118.55)" fill="black"/>
+    <rect x="103.8" y="-118.52" width="0.28" height="0.28" transform="rotate(180.0 103.94 -118.38)" fill="black"/>
+    <rect x="103.63" y="-118.69" width="0.34" height="0.28" transform="rotate(-90.0 103.8 -118.55)" fill="black"/>
+    <path d="M 104.76 -118.72 L 105.04 -118.72 L 105.04 -118.38 L 104.76 -118.38 L 104.76 -118.72" fill="black"/>
+    <circle cx="104.76" cy="-118.72" r="0.14" fill="black"/>
+    <circle cx="105.04" cy="-118.72" r="0.14" fill="black"/>
+    <circle cx="105.04" cy="-118.38" r="0.14" fill="black"/>
+    <circle cx="104.76" cy="-118.38" r="0.14" fill="black"/>
+    <rect x="104.76" y="-118.86" width="0.28" height="0.28" fill="black"/>
+    <rect x="104.87" y="-118.69" width="0.34" height="0.28" transform="rotate(90.0 105.04 -118.55)" fill="black"/>
+    <rect x="104.76" y="-118.52" width="0.28" height="0.28" transform="rotate(180.0 104.9 -118.38)" fill="black"/>
+    <rect x="104.59" y="-118.69" width="0.34" height="0.28" transform="rotate(-90.0 104.76 -118.55)" fill="black"/>
+    <path d="M 110.9 -115.004 L 110.9 -114.846 L 110.7 -114.846 L 110.7 -115.004 L 110.9 -115.004" fill="black"/>
+    <circle cx="110.9" cy="-115.004" r="0.0795" fill="black"/>
+    <circle cx="110.9" cy="-114.846" r="0.0795" fill="black"/>
+    <circle cx="110.7" cy="-114.846" r="0.0795" fill="black"/>
+    <circle cx="110.7" cy="-115.004" r="0.0795" fill="black"/>
+    <rect x="110.821" y="-115.004" width="0.159" height="0.159" transform="rotate(90.0 110.9 -114.925)" fill="black"/>
+    <rect x="110.7" y="-114.925" width="0.201" height="0.159" transform="rotate(180.0 110.8 -114.846)" fill="black"/>
+    <rect x="110.62" y="-115.004" width="0.159" height="0.159" transform="rotate(-90.0 110.7 -114.925)" fill="black"/>
+    <rect x="110.7" y="-115.084" width="0.201" height="0.159" fill="black"/>
+    <path d="M 110.9 -114.314 L 110.9 -114.156 L 110.7 -114.156 L 110.7 -114.314 L 110.9 -114.314" fill="black"/>
+    <circle cx="110.9" cy="-114.314" r="0.0795" fill="black"/>
+    <circle cx="110.9" cy="-114.156" r="0.0795" fill="black"/>
+    <circle cx="110.7" cy="-114.156" r="0.0795" fill="black"/>
+    <circle cx="110.7" cy="-114.314" r="0.0795" fill="black"/>
+    <rect x="110.821" y="-114.314" width="0.159" height="0.159" transform="rotate(90.0 110.9 -114.235)" fill="black"/>
+    <rect x="110.7" y="-114.235" width="0.201" height="0.159" transform="rotate(180.0 110.8 -114.156)" fill="black"/>
+    <rect x="110.62" y="-114.314" width="0.159" height="0.159" transform="rotate(-90.0 110.7 -114.235)" fill="black"/>
+    <rect x="110.7" y="-114.394" width="0.201" height="0.159" fill="black"/>
+    <path d="M 115.985 -133.145 L 115.985 -132.875 L 115.615 -132.875 L 115.615 -133.145 L 115.985 -133.145" fill="black"/>
+    <circle cx="115.985" cy="-133.145" r="0.135" fill="black"/>
+    <circle cx="115.985" cy="-132.875" r="0.135" fill="black"/>
+    <circle cx="115.615" cy="-132.875" r="0.135" fill="black"/>
+    <circle cx="115.615" cy="-133.145" r="0.135" fill="black"/>
+    <rect x="115.85" y="-133.145" width="0.27" height="0.27" transform="rotate(90.0 115.985 -133.01)" fill="black"/>
+    <rect x="115.615" y="-133.01" width="0.37" height="0.27" transform="rotate(180.0 115.8 -132.875)" fill="black"/>
+    <rect x="115.48" y="-133.145" width="0.27" height="0.27" transform="rotate(-90.0 115.615 -133.01)" fill="black"/>
+    <rect x="115.615" y="-133.28" width="0.37" height="0.27" fill="black"/>
+    <path d="M 115.985 -132.125 L 115.985 -131.855 L 115.615 -131.855 L 115.615 -132.125 L 115.985 -132.125" fill="black"/>
+    <circle cx="115.985" cy="-132.125" r="0.135" fill="black"/>
+    <circle cx="115.985" cy="-131.855" r="0.135" fill="black"/>
+    <circle cx="115.615" cy="-131.855" r="0.135" fill="black"/>
+    <circle cx="115.615" cy="-132.125" r="0.135" fill="black"/>
+    <rect x="115.85" y="-132.125" width="0.27" height="0.27" transform="rotate(90.0 115.985 -131.99)" fill="black"/>
+    <rect x="115.615" y="-131.99" width="0.37" height="0.27" transform="rotate(180.0 115.8 -131.855)" fill="black"/>
+    <rect x="115.48" y="-132.125" width="0.27" height="0.27" transform="rotate(-90.0 115.615 -131.99)" fill="black"/>
+    <rect x="115.615" y="-132.26" width="0.37" height="0.27" fill="black"/>
+    <path d="M 115.737 -130.752 L 115.737 -130.988 L 115.862 -130.988 L 115.862 -130.752 L 115.737 -130.752" fill="black"/>
+    <circle cx="115.737" cy="-130.752" r="0.0625" fill="black"/>
+    <circle cx="115.737" cy="-130.988" r="0.0625" fill="black"/>
+    <circle cx="115.862" cy="-130.988" r="0.0625" fill="black"/>
+    <circle cx="115.862" cy="-130.752" r="0.0625" fill="black"/>
+    <rect x="115.62" y="-130.933" width="0.235" height="0.125" transform="rotate(-90.0 115.737 -130.87)" fill="black"/>
+    <rect x="115.737" y="-131.05" width="0.125" height="0.125" fill="black"/>
+    <rect x="115.745" y="-130.933" width="0.235" height="0.125" transform="rotate(90.0 115.862 -130.87)" fill="black"/>
+    <rect x="115.737" y="-130.815" width="0.125" height="0.125" transform="rotate(180.0 115.8 -130.752)" fill="black"/>
+    <path d="M 115.737 -129.912 L 115.737 -130.148 L 115.862 -130.148 L 115.862 -129.912 L 115.737 -129.912" fill="black"/>
+    <circle cx="115.737" cy="-129.912" r="0.0625" fill="black"/>
+    <circle cx="115.737" cy="-130.148" r="0.0625" fill="black"/>
+    <circle cx="115.862" cy="-130.148" r="0.0625" fill="black"/>
+    <circle cx="115.862" cy="-129.912" r="0.0625" fill="black"/>
+    <rect x="115.62" y="-130.093" width="0.235" height="0.125" transform="rotate(-90.0 115.737 -130.03)" fill="black"/>
+    <rect x="115.737" y="-130.21" width="0.125" height="0.125" fill="black"/>
+    <rect x="115.745" y="-130.093" width="0.235" height="0.125" transform="rotate(90.0 115.862 -130.03)" fill="black"/>
+    <rect x="115.737" y="-129.975" width="0.125" height="0.125" transform="rotate(180.0 115.8 -129.912)" fill="black"/>
+    <path d="M 106.65 -131.47 L 106.95 -131.47 L 106.95 -130.62 L 106.65 -130.62 L 106.65 -131.47" fill="black"/>
+    <circle cx="106.65" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="106.95" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="106.95" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="106.65" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="106.65" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="106.525" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 106.95 -131.045)" fill="black"/>
+    <rect x="106.65" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 106.8 -130.62)" fill="black"/>
+    <rect x="106.225" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 106.65 -131.045)" fill="black"/>
+    <path d="M 107.45 -131.47 L 107.75 -131.47 L 107.75 -130.62 L 107.45 -130.62 L 107.45 -131.47" fill="black"/>
+    <circle cx="107.45" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="107.75" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="107.75" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="107.45" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="107.45" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="107.325" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 107.75 -131.045)" fill="black"/>
+    <rect x="107.45" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 107.6 -130.62)" fill="black"/>
+    <rect x="107.025" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 107.45 -131.045)" fill="black"/>
+    <path d="M 108.675 -131.545 L 108.825 -131.545 L 108.825 -130.545 L 108.675 -130.545 L 108.675 -131.545" fill="black"/>
+    <circle cx="108.675" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="108.825" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="108.825" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="108.675" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="108.675" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="108.325" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 108.825 -131.045)" fill="black"/>
+    <rect x="108.675" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 108.75 -130.545)" fill="black"/>
+    <rect x="108.175" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 108.675 -131.045)" fill="black"/>
+    <path d="M 109.675 -131.545 L 109.825 -131.545 L 109.825 -130.545 L 109.675 -130.545 L 109.675 -131.545" fill="black"/>
+    <circle cx="109.675" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="109.825" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="109.825" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="109.675" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="109.675" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="109.325" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 109.825 -131.045)" fill="black"/>
+    <rect x="109.675" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 109.75 -130.545)" fill="black"/>
+    <rect x="109.175" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 109.675 -131.045)" fill="black"/>
+    <path d="M 110.175 -131.545 L 110.325 -131.545 L 110.325 -130.545 L 110.175 -130.545 L 110.175 -131.545" fill="black"/>
+    <circle cx="110.175" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="110.325" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="110.325" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="110.175" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="110.175" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="109.825" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 110.325 -131.045)" fill="black"/>
+    <rect x="110.175" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 110.25 -130.545)" fill="black"/>
+    <rect x="109.675" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 110.175 -131.045)" fill="black"/>
+    <path d="M 111.175 -131.545 L 111.325 -131.545 L 111.325 -130.545 L 111.175 -130.545 L 111.175 -131.545" fill="black"/>
+    <circle cx="111.175" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="111.325" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="111.325" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="111.175" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="111.175" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="110.825" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 111.325 -131.045)" fill="black"/>
+    <rect x="111.175" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 111.25 -130.545)" fill="black"/>
+    <rect x="110.675" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 111.175 -131.045)" fill="black"/>
+    <path d="M 112.25 -131.47 L 112.55 -131.47 L 112.55 -130.62 L 112.25 -130.62 L 112.25 -131.47" fill="black"/>
+    <circle cx="112.25" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="112.55" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="112.55" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="112.25" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="112.25" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="112.125" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 112.55 -131.045)" fill="black"/>
+    <rect x="112.25" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 112.4 -130.62)" fill="black"/>
+    <rect x="111.825" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 112.25 -131.045)" fill="black"/>
+    <path d="M 113.05 -131.47 L 113.35 -131.47 L 113.35 -130.62 L 113.05 -130.62 L 113.05 -131.47" fill="black"/>
+    <circle cx="113.05" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="113.35" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="113.35" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="113.05" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="113.05" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="112.925" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 113.35 -131.045)" fill="black"/>
+    <rect x="113.05" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 113.2 -130.62)" fill="black"/>
+    <rect x="112.625" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 113.05 -131.045)" fill="black"/>
+    <path d="M 113.05 -131.47 L 113.35 -131.47 L 113.35 -130.62 L 113.05 -130.62 L 113.05 -131.47" fill="black"/>
+    <circle cx="113.05" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="113.35" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="113.35" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="113.05" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="113.05" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="112.925" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 113.35 -131.045)" fill="black"/>
+    <rect x="113.05" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 113.2 -130.62)" fill="black"/>
+    <rect x="112.625" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 113.05 -131.045)" fill="black"/>
+    <path d="M 112.25 -131.47 L 112.55 -131.47 L 112.55 -130.62 L 112.25 -130.62 L 112.25 -131.47" fill="black"/>
+    <circle cx="112.25" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="112.55" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="112.55" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="112.25" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="112.25" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="112.125" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 112.55 -131.045)" fill="black"/>
+    <rect x="112.25" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 112.4 -130.62)" fill="black"/>
+    <rect x="111.825" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 112.25 -131.045)" fill="black"/>
+    <path d="M 111.675 -131.545 L 111.825 -131.545 L 111.825 -130.545 L 111.675 -130.545 L 111.675 -131.545" fill="black"/>
+    <circle cx="111.675" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="111.825" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="111.825" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="111.675" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="111.675" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="111.325" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 111.825 -131.045)" fill="black"/>
+    <rect x="111.675" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 111.75 -130.545)" fill="black"/>
+    <rect x="111.175" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 111.675 -131.045)" fill="black"/>
+    <path d="M 110.675 -131.545 L 110.825 -131.545 L 110.825 -130.545 L 110.675 -130.545 L 110.675 -131.545" fill="black"/>
+    <circle cx="110.675" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="110.825" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="110.825" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="110.675" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="110.675" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="110.325" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 110.825 -131.045)" fill="black"/>
+    <rect x="110.675" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 110.75 -130.545)" fill="black"/>
+    <rect x="110.175" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 110.675 -131.045)" fill="black"/>
+    <path d="M 109.175 -131.545 L 109.325 -131.545 L 109.325 -130.545 L 109.175 -130.545 L 109.175 -131.545" fill="black"/>
+    <circle cx="109.175" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="109.325" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="109.325" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="109.175" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="109.175" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="108.825" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 109.325 -131.045)" fill="black"/>
+    <rect x="109.175" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 109.25 -130.545)" fill="black"/>
+    <rect x="108.675" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 109.175 -131.045)" fill="black"/>
+    <path d="M 108.175 -131.545 L 108.325 -131.545 L 108.325 -130.545 L 108.175 -130.545 L 108.175 -131.545" fill="black"/>
+    <circle cx="108.175" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="108.325" cy="-131.545" r="0.075" fill="black"/>
+    <circle cx="108.325" cy="-130.545" r="0.075" fill="black"/>
+    <circle cx="108.175" cy="-130.545" r="0.075" fill="black"/>
+    <rect x="108.175" y="-131.62" width="0.15" height="0.15" fill="black"/>
+    <rect x="107.825" y="-131.12" width="1.0" height="0.15" transform="rotate(90.0 108.325 -131.045)" fill="black"/>
+    <rect x="108.175" y="-130.62" width="0.15" height="0.15" transform="rotate(180.0 108.25 -130.545)" fill="black"/>
+    <rect x="107.675" y="-131.12" width="1.0" height="0.15" transform="rotate(-90.0 108.175 -131.045)" fill="black"/>
+    <path d="M 107.45 -131.47 L 107.75 -131.47 L 107.75 -130.62 L 107.45 -130.62 L 107.45 -131.47" fill="black"/>
+    <circle cx="107.45" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="107.75" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="107.75" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="107.45" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="107.45" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="107.325" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 107.75 -131.045)" fill="black"/>
+    <rect x="107.45" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 107.6 -130.62)" fill="black"/>
+    <rect x="107.025" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 107.45 -131.045)" fill="black"/>
+    <path d="M 106.65 -131.47 L 106.95 -131.47 L 106.95 -130.62 L 106.65 -130.62 L 106.65 -131.47" fill="black"/>
+    <circle cx="106.65" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="106.95" cy="-131.47" r="0.15" fill="black"/>
+    <circle cx="106.95" cy="-130.62" r="0.15" fill="black"/>
+    <circle cx="106.65" cy="-130.62" r="0.15" fill="black"/>
+    <rect x="106.65" y="-131.62" width="0.3" height="0.3" fill="black"/>
+    <rect x="106.525" y="-131.195" width="0.85" height="0.3" transform="rotate(90.0 106.95 -131.045)" fill="black"/>
+    <rect x="106.65" y="-130.77" width="0.3" height="0.3" transform="rotate(180.0 106.8 -130.62)" fill="black"/>
+    <rect x="106.225" y="-131.195" width="0.85" height="0.3" transform="rotate(-90.0 106.65 -131.045)" fill="black"/>
+    <path d="M 105.68 -132.17 L 105.68 -131.07" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.0"/>
+    <path d="M 105.68 -136.2 L 105.68 -135.4" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.0"/>
+    <path d="M 114.32 -132.17 L 114.32 -131.07" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.0"/>
+    <path d="M 114.32 -136.2 L 114.32 -135.4" fill="none" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.0"/>
+    <path d="M 106.728 -113.718 L 106.728 -114.012 L 107.073 -114.012 L 107.073 -113.718 L 106.728 -113.718" fill="black"/>
+    <circle cx="106.728" cy="-113.718" r="0.1475" fill="black"/>
+    <circle cx="106.728" cy="-114.012" r="0.1475" fill="black"/>
+    <circle cx="107.073" cy="-114.012" r="0.1475" fill="black"/>
+    <circle cx="107.073" cy="-113.718" r="0.1475" fill="black"/>
+    <rect x="106.58" y="-114.012" width="0.295" height="0.295" transform="rotate(-90.0 106.728 -113.865)" fill="black"/>
+    <rect x="106.728" y="-114.16" width="0.345" height="0.295" fill="black"/>
+    <rect x="106.925" y="-114.012" width="0.295" height="0.295" transform="rotate(90.0 107.073 -113.865)" fill="black"/>
+    <rect x="106.728" y="-113.865" width="0.345" height="0.295" transform="rotate(180.0 106.9 -113.718)" fill="black"/>
+    <path d="M 106.728 -114.688 L 106.728 -114.982 L 107.073 -114.982 L 107.073 -114.688 L 106.728 -114.688" fill="black"/>
+    <circle cx="106.728" cy="-114.688" r="0.1475" fill="black"/>
+    <circle cx="106.728" cy="-114.982" r="0.1475" fill="black"/>
+    <circle cx="107.073" cy="-114.982" r="0.1475" fill="black"/>
+    <circle cx="107.073" cy="-114.688" r="0.1475" fill="black"/>
+    <rect x="106.58" y="-114.982" width="0.295" height="0.295" transform="rotate(-90.0 106.728 -114.835)" fill="black"/>
+    <rect x="106.728" y="-115.13" width="0.345" height="0.295" fill="black"/>
+    <rect x="106.925" y="-114.982" width="0.295" height="0.295" transform="rotate(90.0 107.073 -114.835)" fill="black"/>
+    <rect x="106.728" y="-114.835" width="0.345" height="0.295" transform="rotate(180.0 106.9 -114.688)" fill="black"/>
+    <path d="M 115.28 -118.9 L 115.56 -118.9 L 115.56 -118.56 L 115.28 -118.56 L 115.28 -118.9" fill="black"/>
+    <circle cx="115.28" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="115.56" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="115.56" cy="-118.56" r="0.14" fill="black"/>
+    <circle cx="115.28" cy="-118.56" r="0.14" fill="black"/>
+    <rect x="115.28" y="-119.04" width="0.28" height="0.28" fill="black"/>
+    <rect x="115.39" y="-118.87" width="0.34" height="0.28" transform="rotate(90.0 115.56 -118.73)" fill="black"/>
+    <rect x="115.28" y="-118.7" width="0.28" height="0.28" transform="rotate(180.0 115.42 -118.56)" fill="black"/>
+    <rect x="115.11" y="-118.87" width="0.34" height="0.28" transform="rotate(-90.0 115.28 -118.73)" fill="black"/>
+    <path d="M 116.24 -118.9 L 116.52 -118.9 L 116.52 -118.56 L 116.24 -118.56 L 116.24 -118.9" fill="black"/>
+    <circle cx="116.24" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="116.52" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="116.52" cy="-118.56" r="0.14" fill="black"/>
+    <circle cx="116.24" cy="-118.56" r="0.14" fill="black"/>
+    <rect x="116.24" y="-119.04" width="0.28" height="0.28" fill="black"/>
+    <rect x="116.35" y="-118.87" width="0.34" height="0.28" transform="rotate(90.0 116.52 -118.73)" fill="black"/>
+    <rect x="116.24" y="-118.7" width="0.28" height="0.28" transform="rotate(180.0 116.38 -118.56)" fill="black"/>
+    <rect x="116.07" y="-118.87" width="0.34" height="0.28" transform="rotate(-90.0 116.24 -118.73)" fill="black"/>
+    <path d="M 114.1 -128.9 L 113.075 -128.9 L 113.075 -129.2 L 114.1 -129.2 L 114.1 -128.9" fill="black"/>
+    <circle cx="114.1" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="114.1" cy="-129.2" r="0.15" fill="black"/>
+    <rect x="113.075" y="-129.05" width="1.025" height="0.3" transform="rotate(180.0 113.588 -128.9)" fill="black"/>
+    <rect x="112.925" y="-129.2" width="0.3" height="0.3" transform="rotate(-90.0 113.075 -129.05)" fill="black"/>
+    <rect x="113.075" y="-129.35" width="1.025" height="0.3" fill="black"/>
+    <rect x="113.95" y="-129.2" width="0.3" height="0.3" transform="rotate(90.0 114.1 -129.05)" fill="black"/>
+    <path d="M 114.1 -127.95 L 113.075 -127.95 L 113.075 -128.25 L 114.1 -128.25 L 114.1 -127.95" fill="black"/>
+    <circle cx="114.1" cy="-127.95" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-127.95" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-128.25" r="0.15" fill="black"/>
+    <circle cx="114.1" cy="-128.25" r="0.15" fill="black"/>
+    <rect x="113.075" y="-128.1" width="1.025" height="0.3" transform="rotate(180.0 113.588 -127.95)" fill="black"/>
+    <rect x="112.925" y="-128.25" width="0.3" height="0.3" transform="rotate(-90.0 113.075 -128.1)" fill="black"/>
+    <rect x="113.075" y="-128.4" width="1.025" height="0.3" fill="black"/>
+    <rect x="113.95" y="-128.25" width="0.3" height="0.3" transform="rotate(90.0 114.1 -128.1)" fill="black"/>
+    <path d="M 114.1 -127.0 L 113.075 -127.0 L 113.075 -127.3 L 114.1 -127.3 L 114.1 -127.0" fill="black"/>
+    <circle cx="114.1" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="113.075" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="114.1" cy="-127.3" r="0.15" fill="black"/>
+    <rect x="113.075" y="-127.15" width="1.025" height="0.3" transform="rotate(180.0 113.588 -127.0)" fill="black"/>
+    <rect x="112.925" y="-127.3" width="0.3" height="0.3" transform="rotate(-90.0 113.075 -127.15)" fill="black"/>
+    <rect x="113.075" y="-127.45" width="1.025" height="0.3" fill="black"/>
+    <rect x="113.95" y="-127.3" width="0.3" height="0.3" transform="rotate(90.0 114.1 -127.15)" fill="black"/>
+    <path d="M 111.825 -127.0 L 110.8 -127.0 L 110.8 -127.3 L 111.825 -127.3 L 111.825 -127.0" fill="black"/>
+    <circle cx="111.825" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="110.8" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="110.8" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="111.825" cy="-127.3" r="0.15" fill="black"/>
+    <rect x="110.8" y="-127.15" width="1.025" height="0.3" transform="rotate(180.0 111.312 -127.0)" fill="black"/>
+    <rect x="110.65" y="-127.3" width="0.3" height="0.3" transform="rotate(-90.0 110.8 -127.15)" fill="black"/>
+    <rect x="110.8" y="-127.45" width="1.025" height="0.3" fill="black"/>
+    <rect x="111.675" y="-127.3" width="0.3" height="0.3" transform="rotate(90.0 111.825 -127.15)" fill="black"/>
+    <path d="M 111.825 -128.9 L 110.8 -128.9 L 110.8 -129.2 L 111.825 -129.2 L 111.825 -128.9" fill="black"/>
+    <circle cx="111.825" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="110.8" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="110.8" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="111.825" cy="-129.2" r="0.15" fill="black"/>
+    <rect x="110.8" y="-129.05" width="1.025" height="0.3" transform="rotate(180.0 111.312 -128.9)" fill="black"/>
+    <rect x="110.65" y="-129.2" width="0.3" height="0.3" transform="rotate(-90.0 110.8 -129.05)" fill="black"/>
+    <rect x="110.8" y="-129.35" width="1.025" height="0.3" fill="black"/>
+    <rect x="111.675" y="-129.2" width="0.3" height="0.3" transform="rotate(90.0 111.825 -129.05)" fill="black"/>
+    <path d="M 110.07 -114.97 L 110.07 -114.69 L 109.73 -114.69 L 109.73 -114.97 L 110.07 -114.97" fill="black"/>
+    <circle cx="110.07" cy="-114.97" r="0.14" fill="black"/>
+    <circle cx="110.07" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="109.73" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="109.73" cy="-114.97" r="0.14" fill="black"/>
+    <rect x="109.93" y="-114.97" width="0.28" height="0.28" transform="rotate(90.0 110.07 -114.83)" fill="black"/>
+    <rect x="109.73" y="-114.83" width="0.34" height="0.28" transform="rotate(180.0 109.9 -114.69)" fill="black"/>
+    <rect x="109.59" y="-114.97" width="0.28" height="0.28" transform="rotate(-90.0 109.73 -114.83)" fill="black"/>
+    <rect x="109.73" y="-115.11" width="0.34" height="0.28" fill="black"/>
+    <path d="M 110.07 -114.01 L 110.07 -113.73 L 109.73 -113.73 L 109.73 -114.01 L 110.07 -114.01" fill="black"/>
+    <circle cx="110.07" cy="-114.01" r="0.14" fill="black"/>
+    <circle cx="110.07" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="109.73" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="109.73" cy="-114.01" r="0.14" fill="black"/>
+    <rect x="109.93" y="-114.01" width="0.28" height="0.28" transform="rotate(90.0 110.07 -113.87)" fill="black"/>
+    <rect x="109.73" y="-113.87" width="0.34" height="0.28" transform="rotate(180.0 109.9 -113.73)" fill="black"/>
+    <rect x="109.59" y="-114.01" width="0.28" height="0.28" transform="rotate(-90.0 109.73 -113.87)" fill="black"/>
+    <rect x="109.73" y="-114.15" width="0.34" height="0.28" fill="black"/>
+    <path d="M 103.78 -117.72 L 104.06 -117.72 L 104.06 -117.38 L 103.78 -117.38 L 103.78 -117.72" fill="black"/>
+    <circle cx="103.78" cy="-117.72" r="0.14" fill="black"/>
+    <circle cx="104.06" cy="-117.72" r="0.14" fill="black"/>
+    <circle cx="104.06" cy="-117.38" r="0.14" fill="black"/>
+    <circle cx="103.78" cy="-117.38" r="0.14" fill="black"/>
+    <rect x="103.78" y="-117.86" width="0.28" height="0.28" fill="black"/>
+    <rect x="103.89" y="-117.69" width="0.34" height="0.28" transform="rotate(90.0 104.06 -117.55)" fill="black"/>
+    <rect x="103.78" y="-117.52" width="0.28" height="0.28" transform="rotate(180.0 103.92 -117.38)" fill="black"/>
+    <rect x="103.61" y="-117.69" width="0.34" height="0.28" transform="rotate(-90.0 103.78 -117.55)" fill="black"/>
+    <path d="M 104.74 -117.72 L 105.02 -117.72 L 105.02 -117.38 L 104.74 -117.38 L 104.74 -117.72" fill="black"/>
+    <circle cx="104.74" cy="-117.72" r="0.14" fill="black"/>
+    <circle cx="105.02" cy="-117.72" r="0.14" fill="black"/>
+    <circle cx="105.02" cy="-117.38" r="0.14" fill="black"/>
+    <circle cx="104.74" cy="-117.38" r="0.14" fill="black"/>
+    <rect x="104.74" y="-117.86" width="0.28" height="0.28" fill="black"/>
+    <rect x="104.85" y="-117.69" width="0.34" height="0.28" transform="rotate(90.0 105.02 -117.55)" fill="black"/>
+    <rect x="104.74" y="-117.52" width="0.28" height="0.28" transform="rotate(180.0 104.88 -117.38)" fill="black"/>
+    <rect x="104.57" y="-117.69" width="0.34" height="0.28" transform="rotate(-90.0 104.74 -117.55)" fill="black"/>
+    <path d="M 104.335 -133.145 L 104.335 -132.875 L 103.965 -132.875 L 103.965 -133.145 L 104.335 -133.145" fill="black"/>
+    <circle cx="104.335" cy="-133.145" r="0.135" fill="black"/>
+    <circle cx="104.335" cy="-132.875" r="0.135" fill="black"/>
+    <circle cx="103.965" cy="-132.875" r="0.135" fill="black"/>
+    <circle cx="103.965" cy="-133.145" r="0.135" fill="black"/>
+    <rect x="104.2" y="-133.145" width="0.27" height="0.27" transform="rotate(90.0 104.335 -133.01)" fill="black"/>
+    <rect x="103.965" y="-133.01" width="0.37" height="0.27" transform="rotate(180.0 104.15 -132.875)" fill="black"/>
+    <rect x="103.83" y="-133.145" width="0.27" height="0.27" transform="rotate(-90.0 103.965 -133.01)" fill="black"/>
+    <rect x="103.965" y="-133.28" width="0.37" height="0.27" fill="black"/>
+    <path d="M 104.335 -132.125 L 104.335 -131.855 L 103.965 -131.855 L 103.965 -132.125 L 104.335 -132.125" fill="black"/>
+    <circle cx="104.335" cy="-132.125" r="0.135" fill="black"/>
+    <circle cx="104.335" cy="-131.855" r="0.135" fill="black"/>
+    <circle cx="103.965" cy="-131.855" r="0.135" fill="black"/>
+    <circle cx="103.965" cy="-132.125" r="0.135" fill="black"/>
+    <rect x="104.2" y="-132.125" width="0.27" height="0.27" transform="rotate(90.0 104.335 -131.99)" fill="black"/>
+    <rect x="103.965" y="-131.99" width="0.37" height="0.27" transform="rotate(180.0 104.15 -131.855)" fill="black"/>
+    <rect x="103.83" y="-132.125" width="0.27" height="0.27" transform="rotate(-90.0 103.965 -131.99)" fill="black"/>
+    <rect x="103.965" y="-132.26" width="0.37" height="0.27" fill="black"/>
+    <path d="M 113.43 -118.9 L 113.71 -118.9 L 113.71 -118.56 L 113.43 -118.56 L 113.43 -118.9" fill="black"/>
+    <circle cx="113.43" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="113.71" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="113.71" cy="-118.56" r="0.14" fill="black"/>
+    <circle cx="113.43" cy="-118.56" r="0.14" fill="black"/>
+    <rect x="113.43" y="-119.04" width="0.28" height="0.28" fill="black"/>
+    <rect x="113.54" y="-118.87" width="0.34" height="0.28" transform="rotate(90.0 113.71 -118.73)" fill="black"/>
+    <rect x="113.43" y="-118.7" width="0.28" height="0.28" transform="rotate(180.0 113.57 -118.56)" fill="black"/>
+    <rect x="113.26" y="-118.87" width="0.34" height="0.28" transform="rotate(-90.0 113.43 -118.73)" fill="black"/>
+    <path d="M 114.39 -118.9 L 114.67 -118.9 L 114.67 -118.56 L 114.39 -118.56 L 114.39 -118.9" fill="black"/>
+    <circle cx="114.39" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="114.67" cy="-118.9" r="0.14" fill="black"/>
+    <circle cx="114.67" cy="-118.56" r="0.14" fill="black"/>
+    <circle cx="114.39" cy="-118.56" r="0.14" fill="black"/>
+    <rect x="114.39" y="-119.04" width="0.28" height="0.28" fill="black"/>
+    <rect x="114.5" y="-118.87" width="0.34" height="0.28" transform="rotate(90.0 114.67 -118.73)" fill="black"/>
+    <rect x="114.39" y="-118.7" width="0.28" height="0.28" transform="rotate(180.0 114.53 -118.56)" fill="black"/>
+    <rect x="114.22" y="-118.87" width="0.34" height="0.28" transform="rotate(-90.0 114.39 -118.73)" fill="black"/>
+    <path d="M 115.2 -114.92 L 115.48 -114.92 L 115.48 -114.58 L 115.2 -114.58 L 115.2 -114.92" fill="black"/>
+    <circle cx="115.2" cy="-114.92" r="0.14" fill="black"/>
+    <circle cx="115.48" cy="-114.92" r="0.14" fill="black"/>
+    <circle cx="115.48" cy="-114.58" r="0.14" fill="black"/>
+    <circle cx="115.2" cy="-114.58" r="0.14" fill="black"/>
+    <rect x="115.2" y="-115.06" width="0.28" height="0.28" fill="black"/>
+    <rect x="115.31" y="-114.89" width="0.34" height="0.28" transform="rotate(90.0 115.48 -114.75)" fill="black"/>
+    <rect x="115.2" y="-114.72" width="0.28" height="0.28" transform="rotate(180.0 115.34 -114.58)" fill="black"/>
+    <rect x="115.03" y="-114.89" width="0.34" height="0.28" transform="rotate(-90.0 115.2 -114.75)" fill="black"/>
+    <path d="M 116.16 -114.92 L 116.44 -114.92 L 116.44 -114.58 L 116.16 -114.58 L 116.16 -114.92" fill="black"/>
+    <circle cx="116.16" cy="-114.92" r="0.14" fill="black"/>
+    <circle cx="116.44" cy="-114.92" r="0.14" fill="black"/>
+    <circle cx="116.44" cy="-114.58" r="0.14" fill="black"/>
+    <circle cx="116.16" cy="-114.58" r="0.14" fill="black"/>
+    <rect x="116.16" y="-115.06" width="0.28" height="0.28" fill="black"/>
+    <rect x="116.27" y="-114.89" width="0.34" height="0.28" transform="rotate(90.0 116.44 -114.75)" fill="black"/>
+    <rect x="116.16" y="-114.72" width="0.28" height="0.28" transform="rotate(180.0 116.3 -114.58)" fill="black"/>
+    <rect x="115.99" y="-114.89" width="0.34" height="0.28" transform="rotate(-90.0 116.16 -114.75)" fill="black"/>
+    <path d="M 104.085 -115.735 L 104.085 -115.465 L 103.715 -115.465 L 103.715 -115.735 L 104.085 -115.735" fill="black"/>
+    <circle cx="104.085" cy="-115.735" r="0.135" fill="black"/>
+    <circle cx="104.085" cy="-115.465" r="0.135" fill="black"/>
+    <circle cx="103.715" cy="-115.465" r="0.135" fill="black"/>
+    <circle cx="103.715" cy="-115.735" r="0.135" fill="black"/>
+    <rect x="103.95" y="-115.735" width="0.27" height="0.27" transform="rotate(90.0 104.085 -115.6)" fill="black"/>
+    <rect x="103.715" y="-115.6" width="0.37" height="0.27" transform="rotate(180.0 103.9 -115.465)" fill="black"/>
+    <rect x="103.58" y="-115.735" width="0.27" height="0.27" transform="rotate(-90.0 103.715 -115.6)" fill="black"/>
+    <rect x="103.715" y="-115.87" width="0.37" height="0.27" fill="black"/>
+    <path d="M 104.085 -114.715 L 104.085 -114.445 L 103.715 -114.445 L 103.715 -114.715 L 104.085 -114.715" fill="black"/>
+    <circle cx="104.085" cy="-114.715" r="0.135" fill="black"/>
+    <circle cx="104.085" cy="-114.445" r="0.135" fill="black"/>
+    <circle cx="103.715" cy="-114.445" r="0.135" fill="black"/>
+    <circle cx="103.715" cy="-114.715" r="0.135" fill="black"/>
+    <rect x="103.95" y="-114.715" width="0.27" height="0.27" transform="rotate(90.0 104.085 -114.58)" fill="black"/>
+    <rect x="103.715" y="-114.58" width="0.37" height="0.27" transform="rotate(180.0 103.9 -114.445)" fill="black"/>
+    <rect x="103.58" y="-114.715" width="0.27" height="0.27" transform="rotate(-90.0 103.715 -114.58)" fill="black"/>
+    <rect x="103.715" y="-114.85" width="0.37" height="0.27" fill="black"/>
+    <path d="M 109.462 -129.287 L 109.462 -128.912 L 109.237 -128.912 L 109.237 -129.287 L 109.462 -129.287" fill="black"/>
+    <circle cx="109.462" cy="-129.287" r="0.1125" fill="black"/>
+    <circle cx="109.462" cy="-128.912" r="0.1125" fill="black"/>
+    <circle cx="109.237" cy="-128.912" r="0.1125" fill="black"/>
+    <circle cx="109.237" cy="-129.287" r="0.1125" fill="black"/>
+    <rect x="109.275" y="-129.213" width="0.375" height="0.225" transform="rotate(90.0 109.462 -129.1)" fill="black"/>
+    <rect x="109.237" y="-129.025" width="0.225" height="0.225" transform="rotate(180.0 109.35 -128.912)" fill="black"/>
+    <rect x="109.05" y="-129.213" width="0.375" height="0.225" transform="rotate(-90.0 109.237 -129.1)" fill="black"/>
+    <rect x="109.237" y="-129.4" width="0.225" height="0.225" fill="black"/>
+    <path d="M 109.462 -127.188 L 109.462 -126.812 L 109.237 -126.812 L 109.237 -127.188 L 109.462 -127.188" fill="black"/>
+    <circle cx="109.462" cy="-127.188" r="0.1125" fill="black"/>
+    <circle cx="109.462" cy="-126.812" r="0.1125" fill="black"/>
+    <circle cx="109.237" cy="-126.812" r="0.1125" fill="black"/>
+    <circle cx="109.237" cy="-127.188" r="0.1125" fill="black"/>
+    <rect x="109.275" y="-127.112" width="0.375" height="0.225" transform="rotate(90.0 109.462 -127.0)" fill="black"/>
+    <rect x="109.237" y="-126.925" width="0.225" height="0.225" transform="rotate(180.0 109.35 -126.812)" fill="black"/>
+    <rect x="109.05" y="-127.112" width="0.375" height="0.225" transform="rotate(-90.0 109.237 -127.0)" fill="black"/>
+    <rect x="109.237" y="-127.3" width="0.225" height="0.225" fill="black"/>
+    <path d="M 116.11 -116.15 L 115.61 -116.15 L 115.61 -116.55 L 116.11 -116.55 L 116.11 -116.15" fill="black"/>
+    <circle cx="116.11" cy="-116.15" r="0.2" fill="black"/>
+    <circle cx="115.61" cy="-116.15" r="0.2" fill="black"/>
+    <circle cx="115.61" cy="-116.55" r="0.2" fill="black"/>
+    <circle cx="116.11" cy="-116.55" r="0.2" fill="black"/>
+    <rect x="115.61" y="-116.35" width="0.5" height="0.4" transform="rotate(180.0 115.86 -116.15)" fill="black"/>
+    <rect x="115.41" y="-116.55" width="0.4" height="0.4" transform="rotate(-90.0 115.61 -116.35)" fill="black"/>
+    <rect x="115.61" y="-116.75" width="0.5" height="0.4" fill="black"/>
+    <rect x="115.91" y="-116.55" width="0.4" height="0.4" transform="rotate(90.0 116.11 -116.35)" fill="black"/>
+    <path d="M 114.71 -116.15 L 114.21 -116.15 L 114.21 -116.55 L 114.71 -116.55 L 114.71 -116.15" fill="black"/>
+    <circle cx="114.71" cy="-116.15" r="0.2" fill="black"/>
+    <circle cx="114.21" cy="-116.15" r="0.2" fill="black"/>
+    <circle cx="114.21" cy="-116.55" r="0.2" fill="black"/>
+    <circle cx="114.71" cy="-116.55" r="0.2" fill="black"/>
+    <rect x="114.21" y="-116.35" width="0.5" height="0.4" transform="rotate(180.0 114.46 -116.15)" fill="black"/>
+    <rect x="114.01" y="-116.55" width="0.4" height="0.4" transform="rotate(-90.0 114.21 -116.35)" fill="black"/>
+    <rect x="114.21" y="-116.75" width="0.5" height="0.4" fill="black"/>
+    <rect x="114.51" y="-116.55" width="0.4" height="0.4" transform="rotate(90.0 114.71 -116.35)" fill="black"/>
+    <path d="M 114.71 -117.25 L 114.21 -117.25 L 114.21 -117.65 L 114.71 -117.65 L 114.71 -117.25" fill="black"/>
+    <circle cx="114.71" cy="-117.25" r="0.2" fill="black"/>
+    <circle cx="114.21" cy="-117.25" r="0.2" fill="black"/>
+    <circle cx="114.21" cy="-117.65" r="0.2" fill="black"/>
+    <circle cx="114.71" cy="-117.65" r="0.2" fill="black"/>
+    <rect x="114.21" y="-117.45" width="0.5" height="0.4" transform="rotate(180.0 114.46 -117.25)" fill="black"/>
+    <rect x="114.01" y="-117.65" width="0.4" height="0.4" transform="rotate(-90.0 114.21 -117.45)" fill="black"/>
+    <rect x="114.21" y="-117.85" width="0.5" height="0.4" fill="black"/>
+    <rect x="114.51" y="-117.65" width="0.4" height="0.4" transform="rotate(90.0 114.71 -117.45)" fill="black"/>
+    <path d="M 116.11 -117.25 L 115.61 -117.25 L 115.61 -117.65 L 116.11 -117.65 L 116.11 -117.25" fill="black"/>
+    <circle cx="116.11" cy="-117.25" r="0.2" fill="black"/>
+    <circle cx="115.61" cy="-117.25" r="0.2" fill="black"/>
+    <circle cx="115.61" cy="-117.65" r="0.2" fill="black"/>
+    <circle cx="116.11" cy="-117.65" r="0.2" fill="black"/>
+    <rect x="115.61" y="-117.45" width="0.5" height="0.4" transform="rotate(180.0 115.86 -117.25)" fill="black"/>
+    <rect x="115.41" y="-117.65" width="0.4" height="0.4" transform="rotate(-90.0 115.61 -117.45)" fill="black"/>
+    <rect x="115.61" y="-117.85" width="0.5" height="0.4" fill="black"/>
+    <rect x="115.91" y="-117.65" width="0.4" height="0.4" transform="rotate(90.0 116.11 -117.45)" fill="black"/>
+    <path d="M 109.07 -114.97 L 109.07 -114.69 L 108.73 -114.69 L 108.73 -114.97 L 109.07 -114.97" fill="black"/>
+    <circle cx="109.07" cy="-114.97" r="0.14" fill="black"/>
+    <circle cx="109.07" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="108.73" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="108.73" cy="-114.97" r="0.14" fill="black"/>
+    <rect x="108.93" y="-114.97" width="0.28" height="0.28" transform="rotate(90.0 109.07 -114.83)" fill="black"/>
+    <rect x="108.73" y="-114.83" width="0.34" height="0.28" transform="rotate(180.0 108.9 -114.69)" fill="black"/>
+    <rect x="108.59" y="-114.97" width="0.28" height="0.28" transform="rotate(-90.0 108.73 -114.83)" fill="black"/>
+    <rect x="108.73" y="-115.11" width="0.34" height="0.28" fill="black"/>
+    <path d="M 109.07 -114.01 L 109.07 -113.73 L 108.73 -113.73 L 108.73 -114.01 L 109.07 -114.01" fill="black"/>
+    <circle cx="109.07" cy="-114.01" r="0.14" fill="black"/>
+    <circle cx="109.07" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="108.73" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="108.73" cy="-114.01" r="0.14" fill="black"/>
+    <rect x="108.93" y="-114.01" width="0.28" height="0.28" transform="rotate(90.0 109.07 -113.87)" fill="black"/>
+    <rect x="108.73" y="-113.87" width="0.34" height="0.28" transform="rotate(180.0 108.9 -113.73)" fill="black"/>
+    <rect x="108.59" y="-114.01" width="0.28" height="0.28" transform="rotate(-90.0 108.73 -113.87)" fill="black"/>
+    <rect x="108.73" y="-114.15" width="0.34" height="0.28" fill="black"/>
+    <rect x="114.4" y="-112.45" width="1.0" height="2.0" fill="black"/>
+    <rect x="109.0" y="-112.45" width="1.0" height="2.0" fill="black"/>
+    <rect x="110.3" y="-124.3" width="0.9" height="1.0" fill="black"/>
+    <rect x="114.4" y="-124.3" width="0.9" height="1.0" fill="black"/>
+    <rect x="110.3" y="-125.9" width="0.9" height="1.0" fill="black"/>
+    <rect x="114.4" y="-125.9" width="0.9" height="1.0" fill="black"/>
+    <path d="M 108.07 -114.97 L 108.07 -114.69 L 107.73 -114.69 L 107.73 -114.97 L 108.07 -114.97" fill="black"/>
+    <circle cx="108.07" cy="-114.97" r="0.14" fill="black"/>
+    <circle cx="108.07" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="107.73" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="107.73" cy="-114.97" r="0.14" fill="black"/>
+    <rect x="107.93" y="-114.97" width="0.28" height="0.28" transform="rotate(90.0 108.07 -114.83)" fill="black"/>
+    <rect x="107.73" y="-114.83" width="0.34" height="0.28" transform="rotate(180.0 107.9 -114.69)" fill="black"/>
+    <rect x="107.59" y="-114.97" width="0.28" height="0.28" transform="rotate(-90.0 107.73 -114.83)" fill="black"/>
+    <rect x="107.73" y="-115.11" width="0.34" height="0.28" fill="black"/>
+    <path d="M 108.07 -114.01 L 108.07 -113.73 L 107.73 -113.73 L 107.73 -114.01 L 108.07 -114.01" fill="black"/>
+    <circle cx="108.07" cy="-114.01" r="0.14" fill="black"/>
+    <circle cx="108.07" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="107.73" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="107.73" cy="-114.01" r="0.14" fill="black"/>
+    <rect x="107.93" y="-114.01" width="0.28" height="0.28" transform="rotate(90.0 108.07 -113.87)" fill="black"/>
+    <rect x="107.73" y="-113.87" width="0.34" height="0.28" transform="rotate(180.0 107.9 -113.73)" fill="black"/>
+    <rect x="107.59" y="-114.01" width="0.28" height="0.28" transform="rotate(-90.0 107.73 -113.87)" fill="black"/>
+    <rect x="107.73" y="-114.15" width="0.34" height="0.28" fill="black"/>
+    <path d="M 111.476 -114.3 L 111.635 -114.3 L 111.635 -114.1 L 111.476 -114.1 L 111.476 -114.3" fill="black"/>
+    <circle cx="111.476" cy="-114.3" r="0.0795" fill="black"/>
+    <circle cx="111.635" cy="-114.3" r="0.0795" fill="black"/>
+    <circle cx="111.635" cy="-114.1" r="0.0795" fill="black"/>
+    <circle cx="111.476" cy="-114.1" r="0.0795" fill="black"/>
+    <rect x="111.476" y="-114.38" width="0.159" height="0.159" fill="black"/>
+    <rect x="111.534" y="-114.279" width="0.201" height="0.159" transform="rotate(90.0 111.635 -114.2)" fill="black"/>
+    <rect x="111.476" y="-114.179" width="0.159" height="0.159" transform="rotate(180.0 111.555 -114.1)" fill="black"/>
+    <rect x="111.375" y="-114.279" width="0.201" height="0.159" transform="rotate(-90.0 111.476 -114.2)" fill="black"/>
+    <path d="M 112.166 -114.3 L 112.325 -114.3 L 112.325 -114.1 L 112.166 -114.1 L 112.166 -114.3" fill="black"/>
+    <circle cx="112.166" cy="-114.3" r="0.0795" fill="black"/>
+    <circle cx="112.325" cy="-114.3" r="0.0795" fill="black"/>
+    <circle cx="112.325" cy="-114.1" r="0.0795" fill="black"/>
+    <circle cx="112.166" cy="-114.1" r="0.0795" fill="black"/>
+    <rect x="112.166" y="-114.38" width="0.159" height="0.159" fill="black"/>
+    <rect x="112.224" y="-114.279" width="0.201" height="0.159" transform="rotate(90.0 112.325 -114.2)" fill="black"/>
+    <rect x="112.166" y="-114.179" width="0.159" height="0.159" transform="rotate(180.0 112.245 -114.1)" fill="black"/>
+    <rect x="112.065" y="-114.279" width="0.201" height="0.159" transform="rotate(-90.0 112.166 -114.2)" fill="black"/>
+    <path d="M 111.476 -115.05 L 111.635 -115.05 L 111.635 -114.85 L 111.476 -114.85 L 111.476 -115.05" fill="black"/>
+    <circle cx="111.476" cy="-115.05" r="0.0795" fill="black"/>
+    <circle cx="111.635" cy="-115.05" r="0.0795" fill="black"/>
+    <circle cx="111.635" cy="-114.85" r="0.0795" fill="black"/>
+    <circle cx="111.476" cy="-114.85" r="0.0795" fill="black"/>
+    <rect x="111.476" y="-115.13" width="0.159" height="0.159" fill="black"/>
+    <rect x="111.534" y="-115.029" width="0.201" height="0.159" transform="rotate(90.0 111.635 -114.95)" fill="black"/>
+    <rect x="111.476" y="-114.929" width="0.159" height="0.159" transform="rotate(180.0 111.555 -114.85)" fill="black"/>
+    <rect x="111.375" y="-115.029" width="0.201" height="0.159" transform="rotate(-90.0 111.476 -114.95)" fill="black"/>
+    <path d="M 112.166 -115.05 L 112.325 -115.05 L 112.325 -114.85 L 112.166 -114.85 L 112.166 -115.05" fill="black"/>
+    <circle cx="112.166" cy="-115.05" r="0.0795" fill="black"/>
+    <circle cx="112.325" cy="-115.05" r="0.0795" fill="black"/>
+    <circle cx="112.325" cy="-114.85" r="0.0795" fill="black"/>
+    <circle cx="112.166" cy="-114.85" r="0.0795" fill="black"/>
+    <rect x="112.166" y="-115.13" width="0.159" height="0.159" fill="black"/>
+    <rect x="112.224" y="-115.029" width="0.201" height="0.159" transform="rotate(90.0 112.325 -114.95)" fill="black"/>
+    <rect x="112.166" y="-114.929" width="0.159" height="0.159" transform="rotate(180.0 112.245 -114.85)" fill="black"/>
+    <rect x="112.065" y="-115.029" width="0.201" height="0.159" transform="rotate(-90.0 112.166 -114.95)" fill="black"/>
+    <path d="M 105.68 -113.73 L 105.68 -114.01 L 106.02 -114.01 L 106.02 -113.73 L 105.68 -113.73" fill="black"/>
+    <circle cx="105.68" cy="-113.73" r="0.14" fill="black"/>
+    <circle cx="105.68" cy="-114.01" r="0.14" fill="black"/>
+    <circle cx="106.02" cy="-114.01" r="0.14" fill="black"/>
+    <circle cx="106.02" cy="-113.73" r="0.14" fill="black"/>
+    <rect x="105.54" y="-114.01" width="0.28" height="0.28" transform="rotate(-90.0 105.68 -113.87)" fill="black"/>
+    <rect x="105.68" y="-114.15" width="0.34" height="0.28" fill="black"/>
+    <rect x="105.88" y="-114.01" width="0.28" height="0.28" transform="rotate(90.0 106.02 -113.87)" fill="black"/>
+    <rect x="105.68" y="-113.87" width="0.34" height="0.28" transform="rotate(180.0 105.85 -113.73)" fill="black"/>
+    <path d="M 105.68 -114.69 L 105.68 -114.97 L 106.02 -114.97 L 106.02 -114.69 L 105.68 -114.69" fill="black"/>
+    <circle cx="105.68" cy="-114.69" r="0.14" fill="black"/>
+    <circle cx="105.68" cy="-114.97" r="0.14" fill="black"/>
+    <circle cx="106.02" cy="-114.97" r="0.14" fill="black"/>
+    <circle cx="106.02" cy="-114.69" r="0.14" fill="black"/>
+    <rect x="105.54" y="-114.97" width="0.28" height="0.28" transform="rotate(-90.0 105.68 -114.83)" fill="black"/>
+    <rect x="105.68" y="-115.11" width="0.34" height="0.28" fill="black"/>
+    <rect x="105.88" y="-114.97" width="0.28" height="0.28" transform="rotate(90.0 106.02 -114.83)" fill="black"/>
+    <rect x="105.68" y="-114.83" width="0.34" height="0.28" transform="rotate(180.0 105.85 -114.69)" fill="black"/>
+    <path d="M 115.185 -128.095 L 115.185 -127.825 L 114.815 -127.825 L 114.815 -128.095 L 115.185 -128.095" fill="black"/>
+    <circle cx="115.185" cy="-128.095" r="0.135" fill="black"/>
+    <circle cx="115.185" cy="-127.825" r="0.135" fill="black"/>
+    <circle cx="114.815" cy="-127.825" r="0.135" fill="black"/>
+    <circle cx="114.815" cy="-128.095" r="0.135" fill="black"/>
+    <rect x="115.05" y="-128.095" width="0.27" height="0.27" transform="rotate(90.0 115.185 -127.96)" fill="black"/>
+    <rect x="114.815" y="-127.96" width="0.37" height="0.27" transform="rotate(180.0 115.0 -127.825)" fill="black"/>
+    <rect x="114.68" y="-128.095" width="0.27" height="0.27" transform="rotate(-90.0 114.815 -127.96)" fill="black"/>
+    <rect x="114.815" y="-128.23" width="0.37" height="0.27" fill="black"/>
+    <path d="M 115.185 -127.075 L 115.185 -126.805 L 114.815 -126.805 L 114.815 -127.075 L 115.185 -127.075" fill="black"/>
+    <circle cx="115.185" cy="-127.075" r="0.135" fill="black"/>
+    <circle cx="115.185" cy="-126.805" r="0.135" fill="black"/>
+    <circle cx="114.815" cy="-126.805" r="0.135" fill="black"/>
+    <circle cx="114.815" cy="-127.075" r="0.135" fill="black"/>
+    <rect x="115.05" y="-127.075" width="0.27" height="0.27" transform="rotate(90.0 115.185 -126.94)" fill="black"/>
+    <rect x="114.815" y="-126.94" width="0.37" height="0.27" transform="rotate(180.0 115.0 -126.805)" fill="black"/>
+    <rect x="114.68" y="-127.075" width="0.27" height="0.27" transform="rotate(-90.0 114.815 -126.94)" fill="black"/>
+    <rect x="114.815" y="-127.21" width="0.37" height="0.27" fill="black"/>
+    <path d="M 103.412 -121.712 L 103.787 -121.712 L 103.787 -121.487 L 103.412 -121.487 L 103.412 -121.712" fill="black"/>
+    <circle cx="103.412" cy="-121.712" r="0.1125" fill="black"/>
+    <circle cx="103.787" cy="-121.712" r="0.1125" fill="black"/>
+    <circle cx="103.787" cy="-121.487" r="0.1125" fill="black"/>
+    <circle cx="103.412" cy="-121.487" r="0.1125" fill="black"/>
+    <rect x="103.412" y="-121.825" width="0.375" height="0.225" fill="black"/>
+    <rect x="103.675" y="-121.712" width="0.225" height="0.225" transform="rotate(90.0 103.787 -121.6)" fill="black"/>
+    <rect x="103.412" y="-121.6" width="0.375" height="0.225" transform="rotate(180.0 103.6 -121.487)" fill="black"/>
+    <rect x="103.3" y="-121.712" width="0.225" height="0.225" transform="rotate(-90.0 103.412 -121.6)" fill="black"/>
+    <path d="M 105.513 -121.712 L 105.888 -121.712 L 105.888 -121.487 L 105.513 -121.487 L 105.513 -121.712" fill="black"/>
+    <circle cx="105.513" cy="-121.712" r="0.1125" fill="black"/>
+    <circle cx="105.888" cy="-121.712" r="0.1125" fill="black"/>
+    <circle cx="105.888" cy="-121.487" r="0.1125" fill="black"/>
+    <circle cx="105.513" cy="-121.487" r="0.1125" fill="black"/>
+    <rect x="105.513" y="-121.825" width="0.375" height="0.225" fill="black"/>
+    <rect x="105.775" y="-121.712" width="0.225" height="0.225" transform="rotate(90.0 105.888 -121.6)" fill="black"/>
+    <rect x="105.513" y="-121.6" width="0.375" height="0.225" transform="rotate(180.0 105.7 -121.487)" fill="black"/>
+    <rect x="105.4" y="-121.712" width="0.225" height="0.225" transform="rotate(-90.0 105.513 -121.6)" fill="black"/>
+    <path d="M 108.455 -122.485 L 108.725 -122.485 L 108.725 -122.115 L 108.455 -122.115 L 108.455 -122.485" fill="black"/>
+    <circle cx="108.455" cy="-122.485" r="0.135" fill="black"/>
+    <circle cx="108.725" cy="-122.485" r="0.135" fill="black"/>
+    <circle cx="108.725" cy="-122.115" r="0.135" fill="black"/>
+    <circle cx="108.455" cy="-122.115" r="0.135" fill="black"/>
+    <rect x="108.455" y="-122.62" width="0.27" height="0.27" fill="black"/>
+    <rect x="108.54" y="-122.435" width="0.37" height="0.27" transform="rotate(90.0 108.725 -122.3)" fill="black"/>
+    <rect x="108.455" y="-122.25" width="0.27" height="0.27" transform="rotate(180.0 108.59 -122.115)" fill="black"/>
+    <rect x="108.27" y="-122.435" width="0.37" height="0.27" transform="rotate(-90.0 108.455 -122.3)" fill="black"/>
+    <path d="M 109.475 -122.485 L 109.745 -122.485 L 109.745 -122.115 L 109.475 -122.115 L 109.475 -122.485" fill="black"/>
+    <circle cx="109.475" cy="-122.485" r="0.135" fill="black"/>
+    <circle cx="109.745" cy="-122.485" r="0.135" fill="black"/>
+    <circle cx="109.745" cy="-122.115" r="0.135" fill="black"/>
+    <circle cx="109.475" cy="-122.115" r="0.135" fill="black"/>
+    <rect x="109.475" y="-122.62" width="0.27" height="0.27" fill="black"/>
+    <rect x="109.56" y="-122.435" width="0.37" height="0.27" transform="rotate(90.0 109.745 -122.3)" fill="black"/>
+    <rect x="109.475" y="-122.25" width="0.27" height="0.27" transform="rotate(180.0 109.61 -122.115)" fill="black"/>
+    <rect x="109.29" y="-122.435" width="0.37" height="0.27" transform="rotate(-90.0 109.475 -122.3)" fill="black"/>
+    <path d="M 111.62 -122.13 L 111.34 -122.13 L 111.34 -122.47 L 111.62 -122.47 L 111.62 -122.13" fill="black"/>
+    <circle cx="111.62" cy="-122.13" r="0.14" fill="black"/>
+    <circle cx="111.34" cy="-122.13" r="0.14" fill="black"/>
+    <circle cx="111.34" cy="-122.47" r="0.14" fill="black"/>
+    <circle cx="111.62" cy="-122.47" r="0.14" fill="black"/>
+    <rect x="111.34" y="-122.27" width="0.28" height="0.28" transform="rotate(180.0 111.48 -122.13)" fill="black"/>
+    <rect x="111.17" y="-122.44" width="0.34" height="0.28" transform="rotate(-90.0 111.34 -122.3)" fill="black"/>
+    <rect x="111.34" y="-122.61" width="0.28" height="0.28" fill="black"/>
+    <rect x="111.45" y="-122.44" width="0.34" height="0.28" transform="rotate(90.0 111.62 -122.3)" fill="black"/>
+    <path d="M 110.66 -122.13 L 110.38 -122.13 L 110.38 -122.47 L 110.66 -122.47 L 110.66 -122.13" fill="black"/>
+    <circle cx="110.66" cy="-122.13" r="0.14" fill="black"/>
+    <circle cx="110.38" cy="-122.13" r="0.14" fill="black"/>
+    <circle cx="110.38" cy="-122.47" r="0.14" fill="black"/>
+    <circle cx="110.66" cy="-122.47" r="0.14" fill="black"/>
+    <rect x="110.38" y="-122.27" width="0.28" height="0.28" transform="rotate(180.0 110.52 -122.13)" fill="black"/>
+    <rect x="110.21" y="-122.44" width="0.34" height="0.28" transform="rotate(-90.0 110.38 -122.3)" fill="black"/>
+    <rect x="110.38" y="-122.61" width="0.28" height="0.28" fill="black"/>
+    <rect x="110.49" y="-122.44" width="0.34" height="0.28" transform="rotate(90.0 110.66 -122.3)" fill="black"/>
+    <path d="M 104.73 -114.47 L 104.73 -114.75 L 105.07 -114.75 L 105.07 -114.47 L 104.73 -114.47" fill="black"/>
+    <circle cx="104.73" cy="-114.47" r="0.14" fill="black"/>
+    <circle cx="104.73" cy="-114.75" r="0.14" fill="black"/>
+    <circle cx="105.07" cy="-114.75" r="0.14" fill="black"/>
+    <circle cx="105.07" cy="-114.47" r="0.14" fill="black"/>
+    <rect x="104.59" y="-114.75" width="0.28" height="0.28" transform="rotate(-90.0 104.73 -114.61)" fill="black"/>
+    <rect x="104.73" y="-114.89" width="0.34" height="0.28" fill="black"/>
+    <rect x="104.93" y="-114.75" width="0.28" height="0.28" transform="rotate(90.0 105.07 -114.61)" fill="black"/>
+    <rect x="104.73" y="-114.61" width="0.34" height="0.28" transform="rotate(180.0 104.9 -114.47)" fill="black"/>
+    <path d="M 104.73 -115.43 L 104.73 -115.71 L 105.07 -115.71 L 105.07 -115.43 L 104.73 -115.43" fill="black"/>
+    <circle cx="104.73" cy="-115.43" r="0.14" fill="black"/>
+    <circle cx="104.73" cy="-115.71" r="0.14" fill="black"/>
+    <circle cx="105.07" cy="-115.71" r="0.14" fill="black"/>
+    <circle cx="105.07" cy="-115.43" r="0.14" fill="black"/>
+    <rect x="104.59" y="-115.71" width="0.28" height="0.28" transform="rotate(-90.0 104.73 -115.57)" fill="black"/>
+    <rect x="104.73" y="-115.85" width="0.34" height="0.28" fill="black"/>
+    <rect x="104.93" y="-115.71" width="0.28" height="0.28" transform="rotate(90.0 105.07 -115.57)" fill="black"/>
+    <rect x="104.73" y="-115.57" width="0.34" height="0.28" transform="rotate(180.0 104.9 -115.43)" fill="black"/>
+    <path d="M 103.755 -119.785 L 104.025 -119.785 L 104.025 -119.415 L 103.755 -119.415 L 103.755 -119.785" fill="black"/>
+    <circle cx="103.755" cy="-119.785" r="0.135" fill="black"/>
+    <circle cx="104.025" cy="-119.785" r="0.135" fill="black"/>
+    <circle cx="104.025" cy="-119.415" r="0.135" fill="black"/>
+    <circle cx="103.755" cy="-119.415" r="0.135" fill="black"/>
+    <rect x="103.755" y="-119.92" width="0.27" height="0.27" fill="black"/>
+    <rect x="103.84" y="-119.735" width="0.37" height="0.27" transform="rotate(90.0 104.025 -119.6)" fill="black"/>
+    <rect x="103.755" y="-119.55" width="0.27" height="0.27" transform="rotate(180.0 103.89 -119.415)" fill="black"/>
+    <rect x="103.57" y="-119.735" width="0.37" height="0.27" transform="rotate(-90.0 103.755 -119.6)" fill="black"/>
+    <path d="M 104.775 -119.785 L 105.045 -119.785 L 105.045 -119.415 L 104.775 -119.415 L 104.775 -119.785" fill="black"/>
+    <circle cx="104.775" cy="-119.785" r="0.135" fill="black"/>
+    <circle cx="105.045" cy="-119.785" r="0.135" fill="black"/>
+    <circle cx="105.045" cy="-119.415" r="0.135" fill="black"/>
+    <circle cx="104.775" cy="-119.415" r="0.135" fill="black"/>
+    <rect x="104.775" y="-119.92" width="0.27" height="0.27" fill="black"/>
+    <rect x="104.86" y="-119.735" width="0.37" height="0.27" transform="rotate(90.0 105.045 -119.6)" fill="black"/>
+    <rect x="104.775" y="-119.55" width="0.27" height="0.27" transform="rotate(180.0 104.91 -119.415)" fill="black"/>
+    <rect x="104.59" y="-119.735" width="0.37" height="0.27" transform="rotate(-90.0 104.775 -119.6)" fill="black"/>
+    <path d="M 113.415 -119.885 L 113.685 -119.885 L 113.685 -119.515 L 113.415 -119.515 L 113.415 -119.885" fill="black"/>
+    <circle cx="113.415" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="113.685" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="113.685" cy="-119.515" r="0.135" fill="black"/>
+    <circle cx="113.415" cy="-119.515" r="0.135" fill="black"/>
+    <rect x="113.415" y="-120.02" width="0.27" height="0.27" fill="black"/>
+    <rect x="113.5" y="-119.835" width="0.37" height="0.27" transform="rotate(90.0 113.685 -119.7)" fill="black"/>
+    <rect x="113.415" y="-119.65" width="0.27" height="0.27" transform="rotate(180.0 113.55 -119.515)" fill="black"/>
+    <rect x="113.23" y="-119.835" width="0.37" height="0.27" transform="rotate(-90.0 113.415 -119.7)" fill="black"/>
+    <path d="M 114.435 -119.885 L 114.705 -119.885 L 114.705 -119.515 L 114.435 -119.515 L 114.435 -119.885" fill="black"/>
+    <circle cx="114.435" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="114.705" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="114.705" cy="-119.515" r="0.135" fill="black"/>
+    <circle cx="114.435" cy="-119.515" r="0.135" fill="black"/>
+    <rect x="114.435" y="-120.02" width="0.27" height="0.27" fill="black"/>
+    <rect x="114.52" y="-119.835" width="0.37" height="0.27" transform="rotate(90.0 114.705 -119.7)" fill="black"/>
+    <rect x="114.435" y="-119.65" width="0.27" height="0.27" transform="rotate(180.0 114.57 -119.515)" fill="black"/>
+    <rect x="114.25" y="-119.835" width="0.37" height="0.27" transform="rotate(-90.0 114.435 -119.7)" fill="black"/>
+    <path d="M 112.82 -116.85 L 112.82 -116.57 L 112.48 -116.57 L 112.48 -116.85 L 112.82 -116.85" fill="black"/>
+    <circle cx="112.82" cy="-116.85" r="0.14" fill="black"/>
+    <circle cx="112.82" cy="-116.57" r="0.14" fill="black"/>
+    <circle cx="112.48" cy="-116.57" r="0.14" fill="black"/>
+    <circle cx="112.48" cy="-116.85" r="0.14" fill="black"/>
+    <rect x="112.68" y="-116.85" width="0.28" height="0.28" transform="rotate(90.0 112.82 -116.71)" fill="black"/>
+    <rect x="112.48" y="-116.71" width="0.34" height="0.28" transform="rotate(180.0 112.65 -116.57)" fill="black"/>
+    <rect x="112.34" y="-116.85" width="0.28" height="0.28" transform="rotate(-90.0 112.48 -116.71)" fill="black"/>
+    <rect x="112.48" y="-116.99" width="0.34" height="0.28" fill="black"/>
+    <path d="M 112.82 -115.89 L 112.82 -115.61 L 112.48 -115.61 L 112.48 -115.89 L 112.82 -115.89" fill="black"/>
+    <circle cx="112.82" cy="-115.89" r="0.14" fill="black"/>
+    <circle cx="112.82" cy="-115.61" r="0.14" fill="black"/>
+    <circle cx="112.48" cy="-115.61" r="0.14" fill="black"/>
+    <circle cx="112.48" cy="-115.89" r="0.14" fill="black"/>
+    <rect x="112.68" y="-115.89" width="0.28" height="0.28" transform="rotate(90.0 112.82 -115.75)" fill="black"/>
+    <rect x="112.48" y="-115.75" width="0.34" height="0.28" transform="rotate(180.0 112.65 -115.61)" fill="black"/>
+    <rect x="112.34" y="-115.89" width="0.28" height="0.28" transform="rotate(-90.0 112.48 -115.75)" fill="black"/>
+    <rect x="112.48" y="-116.03" width="0.34" height="0.28" fill="black"/>
+    <rect x="112.485" y="-121.25" width="0.7" height="0.7" fill="black"/>
+    <rect x="112.485" y="-122.35" width="0.7" height="0.7" fill="black"/>
+    <rect x="114.315" y="-122.35" width="0.7" height="0.7" fill="black"/>
+    <rect x="114.315" y="-121.25" width="0.7" height="0.7" fill="black"/>
+    <path d="M 113.255 -114.935 L 113.525 -114.935 L 113.525 -114.565 L 113.255 -114.565 L 113.255 -114.935" fill="black"/>
+    <circle cx="113.255" cy="-114.935" r="0.135" fill="black"/>
+    <circle cx="113.525" cy="-114.935" r="0.135" fill="black"/>
+    <circle cx="113.525" cy="-114.565" r="0.135" fill="black"/>
+    <circle cx="113.255" cy="-114.565" r="0.135" fill="black"/>
+    <rect x="113.255" y="-115.07" width="0.27" height="0.27" fill="black"/>
+    <rect x="113.34" y="-114.885" width="0.37" height="0.27" transform="rotate(90.0 113.525 -114.75)" fill="black"/>
+    <rect x="113.255" y="-114.7" width="0.27" height="0.27" transform="rotate(180.0 113.39 -114.565)" fill="black"/>
+    <rect x="113.07" y="-114.885" width="0.37" height="0.27" transform="rotate(-90.0 113.255 -114.75)" fill="black"/>
+    <path d="M 114.275 -114.935 L 114.545 -114.935 L 114.545 -114.565 L 114.275 -114.565 L 114.275 -114.935" fill="black"/>
+    <circle cx="114.275" cy="-114.935" r="0.135" fill="black"/>
+    <circle cx="114.545" cy="-114.935" r="0.135" fill="black"/>
+    <circle cx="114.545" cy="-114.565" r="0.135" fill="black"/>
+    <circle cx="114.275" cy="-114.565" r="0.135" fill="black"/>
+    <rect x="114.275" y="-115.07" width="0.27" height="0.27" fill="black"/>
+    <rect x="114.36" y="-114.885" width="0.37" height="0.27" transform="rotate(90.0 114.545 -114.75)" fill="black"/>
+    <rect x="114.275" y="-114.7" width="0.27" height="0.27" transform="rotate(180.0 114.41 -114.565)" fill="black"/>
+    <rect x="114.09" y="-114.885" width="0.37" height="0.27" transform="rotate(-90.0 114.275 -114.75)" fill="black"/>
+    <path d="M 103.98 -129.98 L 103.98 -130.26 L 104.32 -130.26 L 104.32 -129.98 L 103.98 -129.98" fill="black"/>
+    <circle cx="103.98" cy="-129.98" r="0.14" fill="black"/>
+    <circle cx="103.98" cy="-130.26" r="0.14" fill="black"/>
+    <circle cx="104.32" cy="-130.26" r="0.14" fill="black"/>
+    <circle cx="104.32" cy="-129.98" r="0.14" fill="black"/>
+    <rect x="103.84" y="-130.26" width="0.28" height="0.28" transform="rotate(-90.0 103.98 -130.12)" fill="black"/>
+    <rect x="103.98" y="-130.4" width="0.34" height="0.28" fill="black"/>
+    <rect x="104.18" y="-130.26" width="0.28" height="0.28" transform="rotate(90.0 104.32 -130.12)" fill="black"/>
+    <rect x="103.98" y="-130.12" width="0.34" height="0.28" transform="rotate(180.0 104.15 -129.98)" fill="black"/>
+    <path d="M 103.98 -130.94 L 103.98 -131.22 L 104.32 -131.22 L 104.32 -130.94 L 103.98 -130.94" fill="black"/>
+    <circle cx="103.98" cy="-130.94" r="0.14" fill="black"/>
+    <circle cx="103.98" cy="-131.22" r="0.14" fill="black"/>
+    <circle cx="104.32" cy="-131.22" r="0.14" fill="black"/>
+    <circle cx="104.32" cy="-130.94" r="0.14" fill="black"/>
+    <rect x="103.84" y="-131.22" width="0.28" height="0.28" transform="rotate(-90.0 103.98 -131.08)" fill="black"/>
+    <rect x="103.98" y="-131.36" width="0.34" height="0.28" fill="black"/>
+    <rect x="104.18" y="-131.22" width="0.28" height="0.28" transform="rotate(90.0 104.32 -131.08)" fill="black"/>
+    <rect x="103.98" y="-131.08" width="0.34" height="0.28" transform="rotate(180.0 104.15 -130.94)" fill="black"/>
+    <path d="M 114.83 -129.12 L 115.11 -129.12 L 115.11 -128.78 L 114.83 -128.78 L 114.83 -129.12" fill="black"/>
+    <circle cx="114.83" cy="-129.12" r="0.14" fill="black"/>
+    <circle cx="115.11" cy="-129.12" r="0.14" fill="black"/>
+    <circle cx="115.11" cy="-128.78" r="0.14" fill="black"/>
+    <circle cx="114.83" cy="-128.78" r="0.14" fill="black"/>
+    <rect x="114.83" y="-129.26" width="0.28" height="0.28" fill="black"/>
+    <rect x="114.94" y="-129.09" width="0.34" height="0.28" transform="rotate(90.0 115.11 -128.95)" fill="black"/>
+    <rect x="114.83" y="-128.92" width="0.28" height="0.28" transform="rotate(180.0 114.97 -128.78)" fill="black"/>
+    <rect x="114.66" y="-129.09" width="0.34" height="0.28" transform="rotate(-90.0 114.83 -128.95)" fill="black"/>
+    <path d="M 115.79 -129.12 L 116.07 -129.12 L 116.07 -128.78 L 115.79 -128.78 L 115.79 -129.12" fill="black"/>
+    <circle cx="115.79" cy="-129.12" r="0.14" fill="black"/>
+    <circle cx="116.07" cy="-129.12" r="0.14" fill="black"/>
+    <circle cx="116.07" cy="-128.78" r="0.14" fill="black"/>
+    <circle cx="115.79" cy="-128.78" r="0.14" fill="black"/>
+    <rect x="115.79" y="-129.26" width="0.28" height="0.28" fill="black"/>
+    <rect x="115.9" y="-129.09" width="0.34" height="0.28" transform="rotate(90.0 116.07 -128.95)" fill="black"/>
+    <rect x="115.79" y="-128.92" width="0.28" height="0.28" transform="rotate(180.0 115.93 -128.78)" fill="black"/>
+    <rect x="115.62" y="-129.09" width="0.34" height="0.28" transform="rotate(-90.0 115.79 -128.95)" fill="black"/>
+    <path d="M 103.78 -116.71 L 104.06 -116.71 L 104.06 -116.37 L 103.78 -116.37 L 103.78 -116.71" fill="black"/>
+    <circle cx="103.78" cy="-116.71" r="0.14" fill="black"/>
+    <circle cx="104.06" cy="-116.71" r="0.14" fill="black"/>
+    <circle cx="104.06" cy="-116.37" r="0.14" fill="black"/>
+    <circle cx="103.78" cy="-116.37" r="0.14" fill="black"/>
+    <rect x="103.78" y="-116.85" width="0.28" height="0.28" fill="black"/>
+    <rect x="103.89" y="-116.68" width="0.34" height="0.28" transform="rotate(90.0 104.06 -116.54)" fill="black"/>
+    <rect x="103.78" y="-116.51" width="0.28" height="0.28" transform="rotate(180.0 103.92 -116.37)" fill="black"/>
+    <rect x="103.61" y="-116.68" width="0.34" height="0.28" transform="rotate(-90.0 103.78 -116.54)" fill="black"/>
+    <path d="M 104.74 -116.71 L 105.02 -116.71 L 105.02 -116.37 L 104.74 -116.37 L 104.74 -116.71" fill="black"/>
+    <circle cx="104.74" cy="-116.71" r="0.14" fill="black"/>
+    <circle cx="105.02" cy="-116.71" r="0.14" fill="black"/>
+    <circle cx="105.02" cy="-116.37" r="0.14" fill="black"/>
+    <circle cx="104.74" cy="-116.37" r="0.14" fill="black"/>
+    <rect x="104.74" y="-116.85" width="0.28" height="0.28" fill="black"/>
+    <rect x="104.85" y="-116.68" width="0.34" height="0.28" transform="rotate(90.0 105.02 -116.54)" fill="black"/>
+    <rect x="104.74" y="-116.51" width="0.28" height="0.28" transform="rotate(180.0 104.88 -116.37)" fill="black"/>
+    <rect x="104.57" y="-116.68" width="0.34" height="0.28" transform="rotate(-90.0 104.74 -116.54)" fill="black"/>
+    <rect x="104.65" y="-124.3" width="0.9" height="1.0" fill="black"/>
+    <rect x="108.75" y="-124.3" width="0.9" height="1.0" fill="black"/>
+    <rect x="104.65" y="-125.9" width="0.9" height="1.0" fill="black"/>
+    <rect x="108.75" y="-125.9" width="0.9" height="1.0" fill="black"/>
+    <path d="M 115.78 -120.68 L 115.78 -120.96 L 116.12 -120.96 L 116.12 -120.68 L 115.78 -120.68" fill="black"/>
+    <circle cx="115.78" cy="-120.68" r="0.14" fill="black"/>
+    <circle cx="115.78" cy="-120.96" r="0.14" fill="black"/>
+    <circle cx="116.12" cy="-120.96" r="0.14" fill="black"/>
+    <circle cx="116.12" cy="-120.68" r="0.14" fill="black"/>
+    <rect x="115.64" y="-120.96" width="0.28" height="0.28" transform="rotate(-90.0 115.78 -120.82)" fill="black"/>
+    <rect x="115.78" y="-121.1" width="0.34" height="0.28" fill="black"/>
+    <rect x="115.98" y="-120.96" width="0.28" height="0.28" transform="rotate(90.0 116.12 -120.82)" fill="black"/>
+    <rect x="115.78" y="-120.82" width="0.34" height="0.28" transform="rotate(180.0 115.95 -120.68)" fill="black"/>
+    <path d="M 115.78 -121.64 L 115.78 -121.92 L 116.12 -121.92 L 116.12 -121.64 L 115.78 -121.64" fill="black"/>
+    <circle cx="115.78" cy="-121.64" r="0.14" fill="black"/>
+    <circle cx="115.78" cy="-121.92" r="0.14" fill="black"/>
+    <circle cx="116.12" cy="-121.92" r="0.14" fill="black"/>
+    <circle cx="116.12" cy="-121.64" r="0.14" fill="black"/>
+    <rect x="115.64" y="-121.92" width="0.28" height="0.28" transform="rotate(-90.0 115.78 -121.78)" fill="black"/>
+    <rect x="115.78" y="-122.06" width="0.34" height="0.28" fill="black"/>
+    <rect x="115.98" y="-121.92" width="0.28" height="0.28" transform="rotate(90.0 116.12 -121.78)" fill="black"/>
+    <rect x="115.78" y="-121.78" width="0.34" height="0.28" transform="rotate(180.0 115.95 -121.64)" fill="black"/>
+    <path d="M 104.263 -127.3 L 105.288 -127.3 L 105.288 -127.0 L 104.263 -127.0 L 104.263 -127.3" fill="black"/>
+    <circle cx="104.263" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="104.263" cy="-127.0" r="0.15" fill="black"/>
+    <rect x="104.263" y="-127.45" width="1.025" height="0.3" fill="black"/>
+    <rect x="105.138" y="-127.3" width="0.3" height="0.3" transform="rotate(90.0 105.288 -127.15)" fill="black"/>
+    <rect x="104.263" y="-127.15" width="1.025" height="0.3" transform="rotate(180.0 104.775 -127.0)" fill="black"/>
+    <rect x="104.112" y="-127.3" width="0.3" height="0.3" transform="rotate(-90.0 104.263 -127.15)" fill="black"/>
+    <path d="M 104.263 -128.25 L 105.288 -128.25 L 105.288 -127.95 L 104.263 -127.95 L 104.263 -128.25" fill="black"/>
+    <circle cx="104.263" cy="-128.25" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-128.25" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-127.95" r="0.15" fill="black"/>
+    <circle cx="104.263" cy="-127.95" r="0.15" fill="black"/>
+    <rect x="104.263" y="-128.4" width="1.025" height="0.3" fill="black"/>
+    <rect x="105.138" y="-128.25" width="0.3" height="0.3" transform="rotate(90.0 105.288 -128.1)" fill="black"/>
+    <rect x="104.263" y="-128.1" width="1.025" height="0.3" transform="rotate(180.0 104.775 -127.95)" fill="black"/>
+    <rect x="104.112" y="-128.25" width="0.3" height="0.3" transform="rotate(-90.0 104.263 -128.1)" fill="black"/>
+    <path d="M 104.263 -129.2 L 105.288 -129.2 L 105.288 -128.9 L 104.263 -128.9 L 104.263 -129.2" fill="black"/>
+    <circle cx="104.263" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="105.288" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="104.263" cy="-128.9" r="0.15" fill="black"/>
+    <rect x="104.263" y="-129.35" width="1.025" height="0.3" fill="black"/>
+    <rect x="105.138" y="-129.2" width="0.3" height="0.3" transform="rotate(90.0 105.288 -129.05)" fill="black"/>
+    <rect x="104.263" y="-129.05" width="1.025" height="0.3" transform="rotate(180.0 104.775 -128.9)" fill="black"/>
+    <rect x="104.112" y="-129.2" width="0.3" height="0.3" transform="rotate(-90.0 104.263 -129.05)" fill="black"/>
+    <path d="M 106.537 -129.2 L 107.562 -129.2 L 107.562 -128.9 L 106.537 -128.9 L 106.537 -129.2" fill="black"/>
+    <circle cx="106.537" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-129.2" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-128.9" r="0.15" fill="black"/>
+    <circle cx="106.537" cy="-128.9" r="0.15" fill="black"/>
+    <rect x="106.537" y="-129.35" width="1.025" height="0.3" fill="black"/>
+    <rect x="107.412" y="-129.2" width="0.3" height="0.3" transform="rotate(90.0 107.562 -129.05)" fill="black"/>
+    <rect x="106.537" y="-129.05" width="1.025" height="0.3" transform="rotate(180.0 107.05 -128.9)" fill="black"/>
+    <rect x="106.387" y="-129.2" width="0.3" height="0.3" transform="rotate(-90.0 106.537 -129.05)" fill="black"/>
+    <path d="M 106.537 -128.25 L 107.562 -128.25 L 107.562 -127.95 L 106.537 -127.95 L 106.537 -128.25" fill="black"/>
+    <circle cx="106.537" cy="-128.25" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-128.25" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-127.95" r="0.15" fill="black"/>
+    <circle cx="106.537" cy="-127.95" r="0.15" fill="black"/>
+    <rect x="106.537" y="-128.4" width="1.025" height="0.3" fill="black"/>
+    <rect x="107.412" y="-128.25" width="0.3" height="0.3" transform="rotate(90.0 107.562 -128.1)" fill="black"/>
+    <rect x="106.537" y="-128.1" width="1.025" height="0.3" transform="rotate(180.0 107.05 -127.95)" fill="black"/>
+    <rect x="106.387" y="-128.25" width="0.3" height="0.3" transform="rotate(-90.0 106.537 -128.1)" fill="black"/>
+    <path d="M 106.537 -127.3 L 107.562 -127.3 L 107.562 -127.0 L 106.537 -127.0 L 106.537 -127.3" fill="black"/>
+    <circle cx="106.537" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-127.3" r="0.15" fill="black"/>
+    <circle cx="107.562" cy="-127.0" r="0.15" fill="black"/>
+    <circle cx="106.537" cy="-127.0" r="0.15" fill="black"/>
+    <rect x="106.537" y="-127.45" width="1.025" height="0.3" fill="black"/>
+    <rect x="107.412" y="-127.3" width="0.3" height="0.3" transform="rotate(90.0 107.562 -127.15)" fill="black"/>
+    <rect x="106.537" y="-127.15" width="1.025" height="0.3" transform="rotate(180.0 107.05 -127.0)" fill="black"/>
+    <rect x="106.387" y="-127.3" width="0.3" height="0.3" transform="rotate(-90.0 106.537 -127.15)" fill="black"/>
+    <path d="M 109.957 -117.057 L 109.957 -117.543 L 110.443 -117.543 L 110.443 -117.057 L 109.957 -117.057" fill="black"/>
+    <circle cx="109.957" cy="-117.057" r="0.2425" fill="black"/>
+    <circle cx="109.957" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-117.057" r="0.2425" fill="black"/>
+    <rect x="109.715" y="-117.543" width="0.485" height="0.485" transform="rotate(-90.0 109.957 -117.3)" fill="black"/>
+    <rect x="109.957" y="-117.785" width="0.485" height="0.485" fill="black"/>
+    <rect x="110.2" y="-117.543" width="0.485" height="0.485" transform="rotate(90.0 110.443 -117.3)" fill="black"/>
+    <rect x="109.957" y="-117.3" width="0.485" height="0.485" transform="rotate(180.0 110.2 -117.057)" fill="black"/>
+    <path d="M 108.757 -117.057 L 108.757 -117.543 L 109.243 -117.543 L 109.243 -117.057 L 108.757 -117.057" fill="black"/>
+    <circle cx="108.757" cy="-117.057" r="0.2425" fill="black"/>
+    <circle cx="108.757" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-117.057" r="0.2425" fill="black"/>
+    <rect x="108.515" y="-117.543" width="0.485" height="0.485" transform="rotate(-90.0 108.757 -117.3)" fill="black"/>
+    <rect x="108.757" y="-117.785" width="0.485" height="0.485" fill="black"/>
+    <rect x="109.0" y="-117.543" width="0.485" height="0.485" transform="rotate(90.0 109.243 -117.3)" fill="black"/>
+    <rect x="108.757" y="-117.3" width="0.485" height="0.485" transform="rotate(180.0 109.0 -117.057)" fill="black"/>
+    <path d="M 107.557 -117.057 L 107.557 -117.543 L 108.043 -117.543 L 108.043 -117.057 L 107.557 -117.057" fill="black"/>
+    <circle cx="107.557" cy="-117.057" r="0.2425" fill="black"/>
+    <circle cx="107.557" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-117.543" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-117.057" r="0.2425" fill="black"/>
+    <rect x="107.315" y="-117.543" width="0.485" height="0.485" transform="rotate(-90.0 107.557 -117.3)" fill="black"/>
+    <rect x="107.557" y="-117.785" width="0.485" height="0.485" fill="black"/>
+    <rect x="107.8" y="-117.543" width="0.485" height="0.485" transform="rotate(90.0 108.043 -117.3)" fill="black"/>
+    <rect x="107.557" y="-117.3" width="0.485" height="0.485" transform="rotate(180.0 107.8 -117.057)" fill="black"/>
+    <path d="M 109.957 -118.257 L 109.957 -118.743 L 110.443 -118.743 L 110.443 -118.257 L 109.957 -118.257" fill="black"/>
+    <circle cx="109.957" cy="-118.257" r="0.2425" fill="black"/>
+    <circle cx="109.957" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-118.257" r="0.2425" fill="black"/>
+    <rect x="109.715" y="-118.743" width="0.485" height="0.485" transform="rotate(-90.0 109.957 -118.5)" fill="black"/>
+    <rect x="109.957" y="-118.985" width="0.485" height="0.485" fill="black"/>
+    <rect x="110.2" y="-118.743" width="0.485" height="0.485" transform="rotate(90.0 110.443 -118.5)" fill="black"/>
+    <rect x="109.957" y="-118.5" width="0.485" height="0.485" transform="rotate(180.0 110.2 -118.257)" fill="black"/>
+    <path d="M 108.757 -118.257 L 108.757 -118.743 L 109.243 -118.743 L 109.243 -118.257 L 108.757 -118.257" fill="black"/>
+    <circle cx="108.757" cy="-118.257" r="0.2425" fill="black"/>
+    <circle cx="108.757" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-118.257" r="0.2425" fill="black"/>
+    <rect x="108.515" y="-118.743" width="0.485" height="0.485" transform="rotate(-90.0 108.757 -118.5)" fill="black"/>
+    <rect x="108.757" y="-118.985" width="0.485" height="0.485" fill="black"/>
+    <rect x="109.0" y="-118.743" width="0.485" height="0.485" transform="rotate(90.0 109.243 -118.5)" fill="black"/>
+    <rect x="108.757" y="-118.5" width="0.485" height="0.485" transform="rotate(180.0 109.0 -118.257)" fill="black"/>
+    <path d="M 107.557 -118.257 L 107.557 -118.743 L 108.043 -118.743 L 108.043 -118.257 L 107.557 -118.257" fill="black"/>
+    <circle cx="107.557" cy="-118.257" r="0.2425" fill="black"/>
+    <circle cx="107.557" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-118.743" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-118.257" r="0.2425" fill="black"/>
+    <rect x="107.315" y="-118.743" width="0.485" height="0.485" transform="rotate(-90.0 107.557 -118.5)" fill="black"/>
+    <rect x="107.557" y="-118.985" width="0.485" height="0.485" fill="black"/>
+    <rect x="107.8" y="-118.743" width="0.485" height="0.485" transform="rotate(90.0 108.043 -118.5)" fill="black"/>
+    <rect x="107.557" y="-118.5" width="0.485" height="0.485" transform="rotate(180.0 107.8 -118.257)" fill="black"/>
+    <path d="M 109.957 -119.457 L 109.957 -119.943 L 110.443 -119.943 L 110.443 -119.457 L 109.957 -119.457" fill="black"/>
+    <circle cx="109.957" cy="-119.457" r="0.2425" fill="black"/>
+    <circle cx="109.957" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="110.443" cy="-119.457" r="0.2425" fill="black"/>
+    <rect x="109.715" y="-119.943" width="0.485" height="0.485" transform="rotate(-90.0 109.957 -119.7)" fill="black"/>
+    <rect x="109.957" y="-120.185" width="0.485" height="0.485" fill="black"/>
+    <rect x="110.2" y="-119.943" width="0.485" height="0.485" transform="rotate(90.0 110.443 -119.7)" fill="black"/>
+    <rect x="109.957" y="-119.7" width="0.485" height="0.485" transform="rotate(180.0 110.2 -119.457)" fill="black"/>
+    <path d="M 108.757 -119.457 L 108.757 -119.943 L 109.243 -119.943 L 109.243 -119.457 L 108.757 -119.457" fill="black"/>
+    <circle cx="108.757" cy="-119.457" r="0.2425" fill="black"/>
+    <circle cx="108.757" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="109.243" cy="-119.457" r="0.2425" fill="black"/>
+    <rect x="108.515" y="-119.943" width="0.485" height="0.485" transform="rotate(-90.0 108.757 -119.7)" fill="black"/>
+    <rect x="108.757" y="-120.185" width="0.485" height="0.485" fill="black"/>
+    <rect x="109.0" y="-119.943" width="0.485" height="0.485" transform="rotate(90.0 109.243 -119.7)" fill="black"/>
+    <rect x="108.757" y="-119.7" width="0.485" height="0.485" transform="rotate(180.0 109.0 -119.457)" fill="black"/>
+    <path d="M 107.557 -119.457 L 107.557 -119.943 L 108.043 -119.943 L 108.043 -119.457 L 107.557 -119.457" fill="black"/>
+    <circle cx="107.557" cy="-119.457" r="0.2425" fill="black"/>
+    <circle cx="107.557" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-119.943" r="0.2425" fill="black"/>
+    <circle cx="108.043" cy="-119.457" r="0.2425" fill="black"/>
+    <rect x="107.315" y="-119.943" width="0.485" height="0.485" transform="rotate(-90.0 107.557 -119.7)" fill="black"/>
+    <rect x="107.557" y="-120.185" width="0.485" height="0.485" fill="black"/>
+    <rect x="107.8" y="-119.943" width="0.485" height="0.485" transform="rotate(90.0 108.043 -119.7)" fill="black"/>
+    <rect x="107.557" y="-119.7" width="0.485" height="0.485" transform="rotate(180.0 107.8 -119.457)" fill="black"/>
+    <path d="M 110.688 -115.712 L 110.688 -116.388 L 110.812 -116.388 L 110.812 -115.712 L 110.688 -115.712" fill="black"/>
+    <circle cx="110.688" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="110.688" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="110.812" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="110.812" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="110.35" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 110.688 -116.05)" fill="black"/>
+    <rect x="110.688" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="110.475" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 110.812 -116.05)" fill="black"/>
+    <rect x="110.688" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 110.75 -115.712)" fill="black"/>
+    <path d="M 110.188 -115.712 L 110.188 -116.388 L 110.312 -116.388 L 110.312 -115.712 L 110.188 -115.712" fill="black"/>
+    <circle cx="110.188" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="110.188" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="110.312" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="110.312" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="109.85" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 110.188 -116.05)" fill="black"/>
+    <rect x="110.188" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="109.975" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 110.312 -116.05)" fill="black"/>
+    <rect x="110.188" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 110.25 -115.712)" fill="black"/>
+    <path d="M 109.688 -115.712 L 109.688 -116.388 L 109.812 -116.388 L 109.812 -115.712 L 109.688 -115.712" fill="black"/>
+    <circle cx="109.688" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="109.688" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="109.812" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="109.812" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="109.35" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 109.688 -116.05)" fill="black"/>
+    <rect x="109.688" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="109.475" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 109.812 -116.05)" fill="black"/>
+    <rect x="109.688" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 109.75 -115.712)" fill="black"/>
+    <path d="M 109.188 -115.712 L 109.188 -116.388 L 109.312 -116.388 L 109.312 -115.712 L 109.188 -115.712" fill="black"/>
+    <circle cx="109.188" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="109.188" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="109.312" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="109.312" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="108.85" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 109.188 -116.05)" fill="black"/>
+    <rect x="109.188" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="108.975" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 109.312 -116.05)" fill="black"/>
+    <rect x="109.188" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 109.25 -115.712)" fill="black"/>
+    <path d="M 108.688 -115.712 L 108.688 -116.388 L 108.812 -116.388 L 108.812 -115.712 L 108.688 -115.712" fill="black"/>
+    <circle cx="108.688" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="108.688" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="108.812" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="108.812" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="108.35" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 108.688 -116.05)" fill="black"/>
+    <rect x="108.688" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="108.475" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 108.812 -116.05)" fill="black"/>
+    <rect x="108.688" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 108.75 -115.712)" fill="black"/>
+    <path d="M 108.188 -115.712 L 108.188 -116.388 L 108.312 -116.388 L 108.312 -115.712 L 108.188 -115.712" fill="black"/>
+    <circle cx="108.188" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="108.188" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="108.312" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="108.312" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="107.85" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 108.188 -116.05)" fill="black"/>
+    <rect x="108.188" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="107.975" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 108.312 -116.05)" fill="black"/>
+    <rect x="108.188" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 108.25 -115.712)" fill="black"/>
+    <path d="M 107.688 -115.712 L 107.688 -116.388 L 107.812 -116.388 L 107.812 -115.712 L 107.688 -115.712" fill="black"/>
+    <circle cx="107.688" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="107.688" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="107.812" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="107.812" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="107.35" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 107.688 -116.05)" fill="black"/>
+    <rect x="107.688" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="107.475" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 107.812 -116.05)" fill="black"/>
+    <rect x="107.688" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 107.75 -115.712)" fill="black"/>
+    <path d="M 107.188 -115.712 L 107.188 -116.388 L 107.312 -116.388 L 107.312 -115.712 L 107.188 -115.712" fill="black"/>
+    <circle cx="107.188" cy="-115.712" r="0.0625" fill="black"/>
+    <circle cx="107.188" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="107.312" cy="-116.388" r="0.0625" fill="black"/>
+    <circle cx="107.312" cy="-115.712" r="0.0625" fill="black"/>
+    <rect x="106.85" y="-116.112" width="0.675" height="0.125" transform="rotate(-90.0 107.188 -116.05)" fill="black"/>
+    <rect x="107.188" y="-116.45" width="0.125" height="0.125" fill="black"/>
+    <rect x="106.975" y="-116.112" width="0.675" height="0.125" transform="rotate(90.0 107.312 -116.05)" fill="black"/>
+    <rect x="107.188" y="-115.775" width="0.125" height="0.125" transform="rotate(180.0 107.25 -115.712)" fill="black"/>
+    <path d="M 106.212 -116.688 L 106.212 -116.812 L 106.888 -116.812 L 106.888 -116.688 L 106.212 -116.688" fill="black"/>
+    <circle cx="106.212" cy="-116.688" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-116.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-116.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-116.688" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-116.812" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -116.75)" fill="black"/>
+    <rect x="106.212" y="-116.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-116.812" width="0.125" height="0.125" transform="rotate(90.0 106.888 -116.75)" fill="black"/>
+    <rect x="106.212" y="-116.75" width="0.675" height="0.125" transform="rotate(180.0 106.55 -116.688)" fill="black"/>
+    <path d="M 106.212 -117.188 L 106.212 -117.312 L 106.888 -117.312 L 106.888 -117.188 L 106.212 -117.188" fill="black"/>
+    <circle cx="106.212" cy="-117.188" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-117.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-117.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-117.188" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-117.312" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -117.25)" fill="black"/>
+    <rect x="106.212" y="-117.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-117.312" width="0.125" height="0.125" transform="rotate(90.0 106.888 -117.25)" fill="black"/>
+    <rect x="106.212" y="-117.25" width="0.675" height="0.125" transform="rotate(180.0 106.55 -117.188)" fill="black"/>
+    <path d="M 106.212 -117.688 L 106.212 -117.812 L 106.888 -117.812 L 106.888 -117.688 L 106.212 -117.688" fill="black"/>
+    <circle cx="106.212" cy="-117.688" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-117.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-117.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-117.688" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-117.812" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -117.75)" fill="black"/>
+    <rect x="106.212" y="-117.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-117.812" width="0.125" height="0.125" transform="rotate(90.0 106.888 -117.75)" fill="black"/>
+    <rect x="106.212" y="-117.75" width="0.675" height="0.125" transform="rotate(180.0 106.55 -117.688)" fill="black"/>
+    <path d="M 106.212 -118.188 L 106.212 -118.312 L 106.888 -118.312 L 106.888 -118.188 L 106.212 -118.188" fill="black"/>
+    <circle cx="106.212" cy="-118.188" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-118.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-118.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-118.188" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-118.312" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -118.25)" fill="black"/>
+    <rect x="106.212" y="-118.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-118.312" width="0.125" height="0.125" transform="rotate(90.0 106.888 -118.25)" fill="black"/>
+    <rect x="106.212" y="-118.25" width="0.675" height="0.125" transform="rotate(180.0 106.55 -118.188)" fill="black"/>
+    <path d="M 106.212 -118.688 L 106.212 -118.812 L 106.888 -118.812 L 106.888 -118.688 L 106.212 -118.688" fill="black"/>
+    <circle cx="106.212" cy="-118.688" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-118.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-118.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-118.688" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-118.812" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -118.75)" fill="black"/>
+    <rect x="106.212" y="-118.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-118.812" width="0.125" height="0.125" transform="rotate(90.0 106.888 -118.75)" fill="black"/>
+    <rect x="106.212" y="-118.75" width="0.675" height="0.125" transform="rotate(180.0 106.55 -118.688)" fill="black"/>
+    <path d="M 106.212 -119.188 L 106.212 -119.312 L 106.888 -119.312 L 106.888 -119.188 L 106.212 -119.188" fill="black"/>
+    <circle cx="106.212" cy="-119.188" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-119.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-119.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-119.188" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-119.312" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -119.25)" fill="black"/>
+    <rect x="106.212" y="-119.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-119.312" width="0.125" height="0.125" transform="rotate(90.0 106.888 -119.25)" fill="black"/>
+    <rect x="106.212" y="-119.25" width="0.675" height="0.125" transform="rotate(180.0 106.55 -119.188)" fill="black"/>
+    <path d="M 106.212 -119.688 L 106.212 -119.812 L 106.888 -119.812 L 106.888 -119.688 L 106.212 -119.688" fill="black"/>
+    <circle cx="106.212" cy="-119.688" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-119.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-119.812" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-119.688" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-119.812" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -119.75)" fill="black"/>
+    <rect x="106.212" y="-119.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-119.812" width="0.125" height="0.125" transform="rotate(90.0 106.888 -119.75)" fill="black"/>
+    <rect x="106.212" y="-119.75" width="0.675" height="0.125" transform="rotate(180.0 106.55 -119.688)" fill="black"/>
+    <path d="M 106.212 -120.188 L 106.212 -120.312 L 106.888 -120.312 L 106.888 -120.188 L 106.212 -120.188" fill="black"/>
+    <circle cx="106.212" cy="-120.188" r="0.0625" fill="black"/>
+    <circle cx="106.212" cy="-120.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-120.312" r="0.0625" fill="black"/>
+    <circle cx="106.888" cy="-120.188" r="0.0625" fill="black"/>
+    <rect x="106.15" y="-120.312" width="0.125" height="0.125" transform="rotate(-90.0 106.212 -120.25)" fill="black"/>
+    <rect x="106.212" y="-120.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="106.825" y="-120.312" width="0.125" height="0.125" transform="rotate(90.0 106.888 -120.25)" fill="black"/>
+    <rect x="106.212" y="-120.25" width="0.675" height="0.125" transform="rotate(180.0 106.55 -120.188)" fill="black"/>
+    <path d="M 107.188 -120.612 L 107.188 -121.288 L 107.312 -121.288 L 107.312 -120.612 L 107.188 -120.612" fill="black"/>
+    <circle cx="107.188" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="107.188" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="107.312" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="107.312" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="106.85" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 107.188 -120.95)" fill="black"/>
+    <rect x="107.188" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="106.975" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 107.312 -120.95)" fill="black"/>
+    <rect x="107.188" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 107.25 -120.612)" fill="black"/>
+    <path d="M 107.688 -120.612 L 107.688 -121.288 L 107.812 -121.288 L 107.812 -120.612 L 107.688 -120.612" fill="black"/>
+    <circle cx="107.688" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="107.688" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="107.812" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="107.812" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="107.35" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 107.688 -120.95)" fill="black"/>
+    <rect x="107.688" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="107.475" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 107.812 -120.95)" fill="black"/>
+    <rect x="107.688" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 107.75 -120.612)" fill="black"/>
+    <path d="M 108.188 -120.612 L 108.188 -121.288 L 108.312 -121.288 L 108.312 -120.612 L 108.188 -120.612" fill="black"/>
+    <circle cx="108.188" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="108.188" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="108.312" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="108.312" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="107.85" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 108.188 -120.95)" fill="black"/>
+    <rect x="108.188" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="107.975" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 108.312 -120.95)" fill="black"/>
+    <rect x="108.188" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 108.25 -120.612)" fill="black"/>
+    <path d="M 108.688 -120.612 L 108.688 -121.288 L 108.812 -121.288 L 108.812 -120.612 L 108.688 -120.612" fill="black"/>
+    <circle cx="108.688" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="108.688" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="108.812" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="108.812" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="108.35" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 108.688 -120.95)" fill="black"/>
+    <rect x="108.688" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="108.475" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 108.812 -120.95)" fill="black"/>
+    <rect x="108.688" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 108.75 -120.612)" fill="black"/>
+    <path d="M 109.188 -120.612 L 109.188 -121.288 L 109.312 -121.288 L 109.312 -120.612 L 109.188 -120.612" fill="black"/>
+    <circle cx="109.188" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="109.188" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="109.312" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="109.312" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="108.85" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 109.188 -120.95)" fill="black"/>
+    <rect x="109.188" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="108.975" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 109.312 -120.95)" fill="black"/>
+    <rect x="109.188" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 109.25 -120.612)" fill="black"/>
+    <path d="M 109.688 -120.612 L 109.688 -121.288 L 109.812 -121.288 L 109.812 -120.612 L 109.688 -120.612" fill="black"/>
+    <circle cx="109.688" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="109.688" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="109.812" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="109.812" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="109.35" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 109.688 -120.95)" fill="black"/>
+    <rect x="109.688" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="109.475" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 109.812 -120.95)" fill="black"/>
+    <rect x="109.688" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 109.75 -120.612)" fill="black"/>
+    <path d="M 110.188 -120.612 L 110.188 -121.288 L 110.312 -121.288 L 110.312 -120.612 L 110.188 -120.612" fill="black"/>
+    <circle cx="110.188" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="110.188" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="110.312" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="110.312" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="109.85" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 110.188 -120.95)" fill="black"/>
+    <rect x="110.188" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="109.975" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 110.312 -120.95)" fill="black"/>
+    <rect x="110.188" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 110.25 -120.612)" fill="black"/>
+    <path d="M 110.688 -120.612 L 110.688 -121.288 L 110.812 -121.288 L 110.812 -120.612 L 110.688 -120.612" fill="black"/>
+    <circle cx="110.688" cy="-120.612" r="0.0625" fill="black"/>
+    <circle cx="110.688" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="110.812" cy="-121.288" r="0.0625" fill="black"/>
+    <circle cx="110.812" cy="-120.612" r="0.0625" fill="black"/>
+    <rect x="110.35" y="-121.013" width="0.675" height="0.125" transform="rotate(-90.0 110.688 -120.95)" fill="black"/>
+    <rect x="110.688" y="-121.35" width="0.125" height="0.125" fill="black"/>
+    <rect x="110.475" y="-121.013" width="0.675" height="0.125" transform="rotate(90.0 110.812 -120.95)" fill="black"/>
+    <rect x="110.688" y="-120.675" width="0.125" height="0.125" transform="rotate(180.0 110.75 -120.612)" fill="black"/>
+    <path d="M 111.112 -120.188 L 111.112 -120.312 L 111.788 -120.312 L 111.788 -120.188 L 111.112 -120.188" fill="black"/>
+    <circle cx="111.112" cy="-120.188" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-120.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-120.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-120.188" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-120.312" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -120.25)" fill="black"/>
+    <rect x="111.112" y="-120.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-120.312" width="0.125" height="0.125" transform="rotate(90.0 111.788 -120.25)" fill="black"/>
+    <rect x="111.112" y="-120.25" width="0.675" height="0.125" transform="rotate(180.0 111.45 -120.188)" fill="black"/>
+    <path d="M 111.112 -119.688 L 111.112 -119.812 L 111.788 -119.812 L 111.788 -119.688 L 111.112 -119.688" fill="black"/>
+    <circle cx="111.112" cy="-119.688" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-119.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-119.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-119.688" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-119.812" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -119.75)" fill="black"/>
+    <rect x="111.112" y="-119.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-119.812" width="0.125" height="0.125" transform="rotate(90.0 111.788 -119.75)" fill="black"/>
+    <rect x="111.112" y="-119.75" width="0.675" height="0.125" transform="rotate(180.0 111.45 -119.688)" fill="black"/>
+    <path d="M 111.112 -119.188 L 111.112 -119.312 L 111.788 -119.312 L 111.788 -119.188 L 111.112 -119.188" fill="black"/>
+    <circle cx="111.112" cy="-119.188" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-119.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-119.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-119.188" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-119.312" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -119.25)" fill="black"/>
+    <rect x="111.112" y="-119.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-119.312" width="0.125" height="0.125" transform="rotate(90.0 111.788 -119.25)" fill="black"/>
+    <rect x="111.112" y="-119.25" width="0.675" height="0.125" transform="rotate(180.0 111.45 -119.188)" fill="black"/>
+    <path d="M 111.112 -118.688 L 111.112 -118.812 L 111.788 -118.812 L 111.788 -118.688 L 111.112 -118.688" fill="black"/>
+    <circle cx="111.112" cy="-118.688" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-118.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-118.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-118.688" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-118.812" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -118.75)" fill="black"/>
+    <rect x="111.112" y="-118.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-118.812" width="0.125" height="0.125" transform="rotate(90.0 111.788 -118.75)" fill="black"/>
+    <rect x="111.112" y="-118.75" width="0.675" height="0.125" transform="rotate(180.0 111.45 -118.688)" fill="black"/>
+    <path d="M 111.112 -118.188 L 111.112 -118.312 L 111.788 -118.312 L 111.788 -118.188 L 111.112 -118.188" fill="black"/>
+    <circle cx="111.112" cy="-118.188" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-118.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-118.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-118.188" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-118.312" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -118.25)" fill="black"/>
+    <rect x="111.112" y="-118.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-118.312" width="0.125" height="0.125" transform="rotate(90.0 111.788 -118.25)" fill="black"/>
+    <rect x="111.112" y="-118.25" width="0.675" height="0.125" transform="rotate(180.0 111.45 -118.188)" fill="black"/>
+    <path d="M 111.112 -117.688 L 111.112 -117.812 L 111.788 -117.812 L 111.788 -117.688 L 111.112 -117.688" fill="black"/>
+    <circle cx="111.112" cy="-117.688" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-117.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-117.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-117.688" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-117.812" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -117.75)" fill="black"/>
+    <rect x="111.112" y="-117.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-117.812" width="0.125" height="0.125" transform="rotate(90.0 111.788 -117.75)" fill="black"/>
+    <rect x="111.112" y="-117.75" width="0.675" height="0.125" transform="rotate(180.0 111.45 -117.688)" fill="black"/>
+    <path d="M 111.112 -117.188 L 111.112 -117.312 L 111.788 -117.312 L 111.788 -117.188 L 111.112 -117.188" fill="black"/>
+    <circle cx="111.112" cy="-117.188" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-117.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-117.312" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-117.188" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-117.312" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -117.25)" fill="black"/>
+    <rect x="111.112" y="-117.375" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-117.312" width="0.125" height="0.125" transform="rotate(90.0 111.788 -117.25)" fill="black"/>
+    <rect x="111.112" y="-117.25" width="0.675" height="0.125" transform="rotate(180.0 111.45 -117.188)" fill="black"/>
+    <path d="M 111.112 -116.688 L 111.112 -116.812 L 111.788 -116.812 L 111.788 -116.688 L 111.112 -116.688" fill="black"/>
+    <circle cx="111.112" cy="-116.688" r="0.0625" fill="black"/>
+    <circle cx="111.112" cy="-116.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-116.812" r="0.0625" fill="black"/>
+    <circle cx="111.788" cy="-116.688" r="0.0625" fill="black"/>
+    <rect x="111.05" y="-116.812" width="0.125" height="0.125" transform="rotate(-90.0 111.112 -116.75)" fill="black"/>
+    <rect x="111.112" y="-116.875" width="0.675" height="0.125" fill="black"/>
+    <rect x="111.725" y="-116.812" width="0.125" height="0.125" transform="rotate(90.0 111.788 -116.75)" fill="black"/>
+    <rect x="111.112" y="-116.75" width="0.675" height="0.125" transform="rotate(180.0 111.45 -116.688)" fill="black"/>
+    <path d="M 115.315 -119.885 L 115.585 -119.885 L 115.585 -119.515 L 115.315 -119.515 L 115.315 -119.885" fill="black"/>
+    <circle cx="115.315" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="115.585" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="115.585" cy="-119.515" r="0.135" fill="black"/>
+    <circle cx="115.315" cy="-119.515" r="0.135" fill="black"/>
+    <rect x="115.315" y="-120.02" width="0.27" height="0.27" fill="black"/>
+    <rect x="115.4" y="-119.835" width="0.37" height="0.27" transform="rotate(90.0 115.585 -119.7)" fill="black"/>
+    <rect x="115.315" y="-119.65" width="0.27" height="0.27" transform="rotate(180.0 115.45 -119.515)" fill="black"/>
+    <rect x="115.13" y="-119.835" width="0.37" height="0.27" transform="rotate(-90.0 115.315 -119.7)" fill="black"/>
+    <path d="M 116.335 -119.885 L 116.605 -119.885 L 116.605 -119.515 L 116.335 -119.515 L 116.335 -119.885" fill="black"/>
+    <circle cx="116.335" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="116.605" cy="-119.885" r="0.135" fill="black"/>
+    <circle cx="116.605" cy="-119.515" r="0.135" fill="black"/>
+    <circle cx="116.335" cy="-119.515" r="0.135" fill="black"/>
+    <rect x="116.335" y="-120.02" width="0.27" height="0.27" fill="black"/>
+    <rect x="116.42" y="-119.835" width="0.37" height="0.27" transform="rotate(90.0 116.605 -119.7)" fill="black"/>
+    <rect x="116.335" y="-119.65" width="0.27" height="0.27" transform="rotate(180.0 116.47 -119.515)" fill="black"/>
+    <rect x="116.15" y="-119.835" width="0.37" height="0.27" transform="rotate(-90.0 116.335 -119.7)" fill="black"/>
+    <path d="M 116.17 -128.07 L 116.17 -127.79 L 115.83 -127.79 L 115.83 -128.07 L 116.17 -128.07" fill="black"/>
+    <circle cx="116.17" cy="-128.07" r="0.14" fill="black"/>
+    <circle cx="116.17" cy="-127.79" r="0.14" fill="black"/>
+    <circle cx="115.83" cy="-127.79" r="0.14" fill="black"/>
+    <circle cx="115.83" cy="-128.07" r="0.14" fill="black"/>
+    <rect x="116.03" y="-128.07" width="0.28" height="0.28" transform="rotate(90.0 116.17 -127.93)" fill="black"/>
+    <rect x="115.83" y="-127.93" width="0.34" height="0.28" transform="rotate(180.0 116.0 -127.79)" fill="black"/>
+    <rect x="115.69" y="-128.07" width="0.28" height="0.28" transform="rotate(-90.0 115.83 -127.93)" fill="black"/>
+    <rect x="115.83" y="-128.21" width="0.34" height="0.28" fill="black"/>
+    <path d="M 116.17 -127.11 L 116.17 -126.83 L 115.83 -126.83 L 115.83 -127.11 L 116.17 -127.11" fill="black"/>
+    <circle cx="116.17" cy="-127.11" r="0.14" fill="black"/>
+    <circle cx="116.17" cy="-126.83" r="0.14" fill="black"/>
+    <circle cx="115.83" cy="-126.83" r="0.14" fill="black"/>
+    <circle cx="115.83" cy="-127.11" r="0.14" fill="black"/>
+    <rect x="116.03" y="-127.11" width="0.28" height="0.28" transform="rotate(90.0 116.17 -126.97)" fill="black"/>
+    <rect x="115.83" y="-126.97" width="0.34" height="0.28" transform="rotate(180.0 116.0 -126.83)" fill="black"/>
+    <rect x="115.69" y="-127.11" width="0.28" height="0.28" transform="rotate(-90.0 115.83 -126.97)" fill="black"/>
+    <rect x="115.83" y="-127.25" width="0.34" height="0.28" fill="black"/>
+  </g>
+</svg>

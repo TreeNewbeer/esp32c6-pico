@@ -1,0 +1,257 @@
+{
+  "date": "2026-09-12T09:14:48",
+  "purpose": "Manual layout work in progress",
+  "backup": "tmp/manual-layout-20260912-091448",
+  "input_board_sha256": "58ff5b45a6c6cdf4ef908ac633b8721fc17ff65d099e031acbc53dfe64b838f6",
+  "board_sha256": "c0e8c67ec123f7848394fea96a341f67ab784dbdc5fd1398b4e13616fe2b2335",
+  "unlocked_vias": [
+    {
+      "uuid": "a142abed-3c89-40ca-82d9-2918b9b32ee3",
+      "net": "+3V3",
+      "position_mm": [
+        112.525,
+        116.425
+      ]
+    },
+    {
+      "uuid": "a24f3998-348b-4ea0-8d99-4b72b65525c0",
+      "net": "+3V3",
+      "position_mm": [
+        105.525,
+        119.1
+      ]
+    },
+    {
+      "uuid": "a6685e82-a2a0-4d52-8e63-0b1c23602b58",
+      "net": "+3V3",
+      "position_mm": [
+        106.4,
+        120.0
+      ]
+    },
+    {
+      "uuid": "8ce708a4-827f-4b21-9223-5488d17365b2",
+      "net": "U0TXD",
+      "position_mm": [
+        112.0,
+        120.6
+      ]
+    },
+    {
+      "uuid": "45c2565c-016a-4da4-b5eb-0ff81968924a",
+      "net": "GPIO2",
+      "position_mm": [
+        103.55,
+        114.375
+      ]
+    },
+    {
+      "uuid": "8b8876fd-d4ae-4ad6-afa1-49fa6c800347",
+      "net": "GPIO2",
+      "position_mm": [
+        106.025,
+        114.525
+      ]
+    },
+    {
+      "uuid": "2c545234-bb48-46d3-8a9b-dd2eb0265ec4",
+      "net": "GPIO18",
+      "position_mm": [
+        112.95,
+        120.6
+      ]
+    }
+  ],
+  "remaining_locked_vias": 0,
+  "translation_mm": [
+    0,
+    0.5
+  ],
+  "moved_components": {
+    "C10": {
+      "before": [
+        104.67,
+        115.15
+      ],
+      "after": [
+        104.67,
+        115.65
+      ]
+    },
+    "C11": {
+      "before": [
+        109.0,
+        113.0
+      ],
+      "after": [
+        109.0,
+        113.5
+      ]
+    },
+    "C12": {
+      "before": [
+        109.85,
+        115.31
+      ],
+      "after": [
+        109.85,
+        115.81
+      ]
+    },
+    "C15": {
+      "before": [
+        112.65,
+        114.73
+      ],
+      "after": [
+        112.65,
+        115.23
+      ]
+    },
+    "C19": {
+      "before": [
+        104.65,
+        113.1
+      ],
+      "after": [
+        104.65,
+        113.6
+      ]
+    },
+    "C2": {
+      "before": [
+        112.5,
+        112.995
+      ],
+      "after": [
+        112.5,
+        113.495
+      ]
+    },
+    "C20": {
+      "before": [
+        106.85,
+        113.1
+      ],
+      "after": [
+        106.85,
+        113.6
+      ]
+    },
+    "C21": {
+      "before": [
+        108.75,
+        115.31
+      ],
+      "after": [
+        108.75,
+        115.81
+      ]
+    },
+    "C3": {
+      "before": [
+        111.12,
+        113.4
+      ],
+      "after": [
+        111.12,
+        113.9
+      ]
+    },
+    "C4": {
+      "before": [
+        115.95,
+        115.05
+      ],
+      "after": [
+        115.95,
+        115.55
+      ]
+    },
+    "C8": {
+      "before": [
+        104.25,
+        113.1
+      ],
+      "after": [
+        104.25,
+        113.6
+      ]
+    },
+    "C9": {
+      "before": [
+        104.65,
+        114.15
+      ],
+      "after": [
+        104.65,
+        114.65
+      ]
+    },
+    "L1": {
+      "before": [
+        111.4,
+        112.65
+      ],
+      "after": [
+        111.4,
+        113.15
+      ]
+    },
+    "L2": {
+      "before": [
+        111.55,
+        112.65
+      ],
+      "after": [
+        111.55,
+        113.15
+      ]
+    },
+    "R18": {
+      "before": [
+        114.05,
+        115.05
+      ],
+      "after": [
+        114.05,
+        115.55
+      ]
+    },
+    "R7": {
+      "before": [
+        110.9,
+        115.31
+      ],
+      "after": [
+        110.9,
+        115.81
+      ]
+    },
+    "R9": {
+      "before": [
+        104.65,
+        116.2
+      ],
+      "after": [
+        104.65,
+        116.7
+      ]
+    },
+    "U1": {
+      "before": [
+        109.0,
+        117.0
+      ],
+      "after": [
+        109.0,
+        117.5
+      ]
+    }
+  },
+  "tracks_and_via_geometry_unchanged": true,
+  "copper_refilled": true,
+  "drc_run": false,
+  "qa_run": false,
+  "previous_reports_and_previews": "Historical results before this manual layout edit; not validation of the current PCB"
+}

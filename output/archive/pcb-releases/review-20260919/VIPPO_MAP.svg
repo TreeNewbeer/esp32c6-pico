@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020">
+<rect width="1600" height="1020" fill="#ffffff"/>
+<text x="55" y="60" font-family="Arial" font-size="36" fill="#142b3c" font-weight="bold">ESP32-C6-PICO Rev B | VIPPO fabrication map</text>
+<text x="55" y="100" font-family="Arial" font-size="25" fill="#b44112" font-weight="bold">REQUIRED: resin / epoxy fill + planarize + copper plate both ends. NINE holes only.</text>
+<text x="55" y="135" font-family="Arial" font-size="20" fill="#142b3c" font-weight="normal">Reference drawing only. Drill/CAM data remain authoritative. All coordinates below are absolute millimeters.</text>
+<text x="65" y="200" font-family="Arial" font-size="22" fill="#142b3c" font-weight="bold">TOP VIEW / LOCATOR</text>
+<rect x="65" y="225" width="216" height="336" fill="#f0f5f7" stroke="#64748b" stroke-width="2"/>
+<text x="70" y="215" font-family="Arial" font-size="16" fill="#142b3c" font-weight="normal">ANTENNA</text>
+<rect x="131.0" y="297" width="60" height="60" fill="#fee7c9" stroke="#bd510f" stroke-width="2"/>
+<text x="143" y="323" font-family="Arial" font-size="17" fill="#9a3412" font-weight="bold">U1</text>
+<text x="139" y="592" font-family="Arial" font-size="19" fill="#142b3c" font-weight="normal">USB</text>
+<text x="55" y="640" font-family="Arial" font-size="20" fill="#142b3c" font-weight="normal">18 x 28 mm board</text>
+<text x="55" y="675" font-family="Arial" font-size="18" fill="#142b3c" font-weight="normal">Top shown, not mirrored</text>
+<text x="55" y="710" font-family="Arial" font-size="18" fill="#142b3c" font-weight="normal">+X right; KiCad +Y down</text>
+<text x="55" y="745" font-family="Arial" font-size="18" fill="#142b3c" font-weight="normal">Gerber Y = -KiCad Y</text>
+<text x="430" y="200" font-family="Arial" font-size="22" fill="#142b3c" font-weight="bold">U1.33 EXPOSED GROUND PAD / ENLARGED</text>
+<rect x="480.0" y="280.0" width="550" height="550" fill="#f8fafc" stroke="#64748b" stroke-width="2"/>
+<rect x="557.0000000000003" y="357.00000000000034" width="396" height="396" fill="#ecd9aa" stroke="#9a7c33" stroke-width="2"/>
+<text x="597.0000000000003" y="732.0000000000003" font-family="Arial" font-size="16" fill="#142b3c" font-weight="normal">U1.33 / GND / 3.6 x 3.6 mm</text>
+<circle cx="645.0" cy="390.0" r="11.0" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="659.0" y="380.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">1</text>
+<circle cx="645.0" cy="500.0" r="11.0" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="659.0" y="490.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">2</text>
+<circle cx="755.0" cy="500.0" r="11.0" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="769.0" y="490.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">3</text>
+<circle cx="865.0" cy="500.0" r="11.0" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="879.0" y="490.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">4</text>
+<circle cx="810.0" cy="577.0000000000003" r="8.25" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="824.0" y="567.0000000000003" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">5</text>
+<circle cx="600.9999999999993" cy="599.0000000000007" r="8.25" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="614.9999999999993" y="589.0000000000007" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">6</text>
+<circle cx="897.9999999999997" cy="665.0" r="8.25" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="911.9999999999997" y="655.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">7</text>
+<circle cx="600.9999999999993" cy="709.0000000000007" r="8.25" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="614.9999999999993" y="699.0000000000007" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">8</text>
+<circle cx="810.0" cy="720.0" r="8.25" fill="#c45418" stroke="#7c2d12" stroke-width="2"/>
+<text x="824.0" y="710.0" font-family="Arial" font-size="20" fill="#7c2d12" font-weight="bold">9</text>
+<text x="1100" y="225" font-family="Arial" font-size="19" fill="#142b3c" font-weight="bold">ABSOLUTE GERBER / EXCELLON</text>
+<text x="1100" y="260" font-family="Arial" font-size="21" fill="#142b3c" font-weight="bold">ID</text>
+<text x="1150" y="260" font-family="Arial" font-size="21" fill="#142b3c" font-weight="bold">X</text>
+<text x="1270" y="260" font-family="Arial" font-size="21" fill="#142b3c" font-weight="bold">Y</text>
+<text x="1420" y="260" font-family="Arial" font-size="21" fill="#142b3c" font-weight="bold">Drill</text>
+<text x="1100" y="300" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">1</text>
+<text x="1150" y="300" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">108.000</text>
+<text x="1270" y="300" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-117.000</text>
+<text x="1420" y="300" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.20</text>
+<text x="1100" y="342" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">2</text>
+<text x="1150" y="342" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">108.000</text>
+<text x="1270" y="342" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-118.000</text>
+<text x="1420" y="342" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.20</text>
+<text x="1100" y="384" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">3</text>
+<text x="1150" y="384" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">109.000</text>
+<text x="1270" y="384" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-118.000</text>
+<text x="1420" y="384" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.20</text>
+<text x="1100" y="426" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">4</text>
+<text x="1150" y="426" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">110.000</text>
+<text x="1270" y="426" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-118.000</text>
+<text x="1420" y="426" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.20</text>
+<text x="1100" y="468" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">5</text>
+<text x="1150" y="468" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">109.500</text>
+<text x="1270" y="468" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-118.700</text>
+<text x="1420" y="468" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.15</text>
+<text x="1100" y="510" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">6</text>
+<text x="1150" y="510" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">107.600</text>
+<text x="1270" y="510" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-118.900</text>
+<text x="1420" y="510" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.15</text>
+<text x="1100" y="552" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">7</text>
+<text x="1150" y="552" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">110.300</text>
+<text x="1270" y="552" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-119.500</text>
+<text x="1420" y="552" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.15</text>
+<text x="1100" y="594" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">8</text>
+<text x="1150" y="594" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">107.600</text>
+<text x="1270" y="594" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-119.900</text>
+<text x="1420" y="594" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.15</text>
+<text x="1100" y="636" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">9</text>
+<text x="1150" y="636" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">109.500</text>
+<text x="1270" y="636" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">-120.000</text>
+<text x="1420" y="636" font-family="Arial" font-size="21" fill="#142b3c" font-weight="normal">0.15</text>
+<text x="1100" y="720" font-family="Arial" font-size="21" fill="#9a3412" font-weight="bold">5 x 0.15 mm + 4 x 0.20 mm</text>
+<text x="1100" y="757" font-family="Arial" font-size="20" fill="#142b3c" font-weight="normal">Through vias: L1 to L4</text>
+<text x="430" y="850" font-family="Arial" font-size="22" fill="#142b3c" font-weight="normal">All nine holes lie within the top exposed-pad solder mask opening.</text>
+<text x="55" y="920" font-family="Arial" font-size="24" fill="#142b3c" font-weight="bold">OTHER VIAS: tent both sides. Do not fill header holes, USB slots, or the two NPTH locating holes.</text>
+<text x="55" y="965" font-family="Arial" font-size="22" fill="#142b3c" font-weight="normal">Contact designer before any change to holes, pads, RF copper or board outline. See FABRICATION_NOTES.txt.</text>
+</svg>

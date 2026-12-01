@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-24",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "86694ab8b5c19eae50649f3b192992cb51b840895f8212a72ab883825ced4348",
+    "esp32-c6-pico.kicad_pro": "f617b74aeb2145b47855c49228c8457c4d9687937dbbda2b626d47fbeaf3c976",
+    "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "design-spec.json": "d721e8714fa66dbc9ff4a1474e47b0449b4ef784b9f3d1483bf9f21d63a37608",
+    "libs/Pico_Design.kicad_sym": "5985bcd0bf53e83b504002eeb5468ca7d3ec7f197b1744d8ba20c43f4330c9e3",
+    "libs/Walsin_Antenna.pretty/RFANT5220110A0T.kicad_mod": "4081d7b6070a8037b0421175338ec9d2ca3bf56e6766fd05709bc3b4870f81d1",
+    "libs/Pico.pretty/USB_C_GCT_USB4105_GroundCorner.kicad_mod": "fb8b95c746f7098f6d9285170ab6a4cc6b27559118c86e4b20404fbcdb11f01a"
+  },
+  "zip_sha256": "31fd140c29ecfa0d8cf84070449894cfa191820bbe23567357c15897c4cedd38",
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261124_antenna_left.zip",
+    "zip_sha256": "3f51d82f608dab77efb56931858340b322791291d1c927ae380b7efa06e0f9c1",
+    "board_sha256": "a874037c8856c7566a9b43572b7482ac1e19a2312b94bfe56aa83716f884df6f"
+  },
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "36f6dee121be2ae2812f0aabbce2885e8f0399b68029c09a2b1c133a1df55270",
+    "VIPPO_MAP.png": "cf7670a3816c93763902e9f4a955b0d3640ccf29d6b3660536c65ffc1e97ec8e",
+    "output/esp32-c6-pico-B_Cu.gbl": "b746e6d34fb34037fcf07dde6d501c231c80968bbc802ab45dbc90890e00287e",
+    "output/esp32-c6-pico-B_Mask.gbs": "a9d9b1c4568fa1bb391d338c627895763b068fd752567d08041708a31cb986d6",
+    "output/esp32-c6-pico-B_Paste.gbp": "a437782d61892717e3cb652b9fc859eff7e529fcff327078e918b371d1941128",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "0d483d174f25c2c4179905a096e455b7bb18468fdf46f380e87d183fe7595d7b",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "88e18e06dab2761efcb5ebecc6c5714258b3ba60ed67fba39855b987c3c07bdb",
+    "output/esp32-c6-pico-F_Cu.gtl": "1681b355ae054ef77750360a6a8228b9d39e462bd7a843ba928eb21e0629f33f",
+    "output/esp32-c6-pico-F_Mask.gts": "e62cb6ef8e550991dd9d72f3cbe0d99c44b25942fd01dfc4d2a89ba73df1b927",
+    "output/esp32-c6-pico-F_Paste.gtp": "2dfe497d2b58029517a17ce1ad1912a68e6fcbba40505dba691b74ad39665926",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "e28e4900c4d85b28a05989094b147e51c34b987a1f7e56bb1af0d41a74d74d0b",
+    "output/esp32-c6-pico-In1_Cu.g1": "4c8f185426de94c856f356fee36f014998214281dfbe41e3aff2bd46eefafd09",
+    "output/esp32-c6-pico-In2_Cu.g2": "c20c0fbd408f8d154784ab0b25fa3eb404deca9b6fb4378c867391872744333f",
+    "output/esp32-c6-pico-NPTH.drl": "0990ace38ac81550bb81d3815d5a524e915937492b505846c83b9c5c6c9a3f2c",
+    "output/esp32-c6-pico-PTH.drl": "a1cf7442638ab489a3c20298012e0b4b1018594eb9044910a60e829ab1418599",
+    "output/esp32-c6-pico-job.gbrjob": "616c667ca1ad212a623780a11918520a81402748147822fd6e930ea7aac0a7a9"
+  },
+  "changed_members": [
+    "FABRICATION_NOTES.txt",
+    "output/esp32-c6-pico-B_Silkscreen.gbo",
+    "output/esp32-c6-pico-F_Silkscreen.gto"
+  ],
+  "identical_previous_members": [
+    "VIPPO_MAP.png",
+    "output/esp32-c6-pico-B_Cu.gbl",
+    "output/esp32-c6-pico-B_Mask.gbs",
+    "output/esp32-c6-pico-B_Paste.gbp",
+    "output/esp32-c6-pico-Edge_Cuts.gm1",
+    "output/esp32-c6-pico-F_Cu.gtl",
+    "output/esp32-c6-pico-F_Mask.gts",
+    "output/esp32-c6-pico-F_Paste.gtp",
+    "output/esp32-c6-pico-In1_Cu.g1",
+    "output/esp32-c6-pico-In2_Cu.g2",
+    "output/esp32-c6-pico-NPTH.drl",
+    "output/esp32-c6-pico-PTH.drl",
+    "output/esp32-c6-pico-job.gbrjob"
+  ],
+  "manufacturing": {
+    "board_mm": [
+      18,
+      28,
+      1.6
+    ],
+    "layers": 4,
+    "finish": "Leaded HASL",
+    "stackup": "JLC04161H-2116",
+    "controlled_impedance": true,
+    "impedance_targets_ohm": {
+      "RF": 50,
+      "USB_differential": 90
+    },
+    "impedance_measured_on_hardware": false,
+    "drills": {
+      "0.15": 74,
+      "0.8": 24,
+      "0.6": 4,
+      "0.65": 2
+    },
+    "total_drilled_and_slotted_features": 104,
+    "via_land_flashes_per_layer": [
+      74,
+      74,
+      74,
+      74
+    ],
+    "vippo_positions": [
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.953553",
+        "y_mm": "117.28934",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.226346",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.892893",
+        "y_mm": "119.622792",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.246447",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.6",
+        "y_mm": "120.329899",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.014214",
+        "y_mm": "119.057107",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "110.094975",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.53934",
+        "y_mm": "118.703553",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "107.832233",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      }
+    ],
+    "ordinary_tented_vias": 65
+  },
+  "silkscreen_changes": {
+    "original_board_sha256": "a874037c8856c7566a9b43572b7482ac1e19a2312b94bfe56aa83716f884df6f",
+    "updated_board_sha256": "86694ab8b5c19eae50649f3b192992cb51b840895f8212a72ab883825ced4348",
+    "silkscreen_text_before": {
+      "front": 10,
+      "back": 58
+    },
+    "silkscreen_text_after": {
+      "front": 2,
+      "back": 27
+    },
+    "hidden_front_component_fields": [
+      "C2",
+      "C24",
+      "C4",
+      "C8",
+      "R10",
+      "R11",
+      "R18",
+      "R9"
+    ],
+    "removed_front_leader_segments": 6,
+    "removed_back_labels": [
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C14",
+      "C15",
+      "C19",
+      "C2",
+      "C20",
+      "C21",
+      "C22",
+      "C23",
+      "C24",
+      "C25",
+      "C26",
+      "C3",
+      "C4",
+      "C5",
+      "C8",
+      "C9",
+      "R/C TOP VIEW",
+      "R10",
+      "R11",
+      "R14",
+      "R15",
+      "R18",
+      "R19",
+      "R7",
+      "R8",
+      "R9",
+      "U1"
+    ],
+    "removed_back_leader_shapes": 14,
+    "back_component_locations_in_external_assembly_image": 29,
+    "only_selected_silk_objects_changed": true,
+    "retained_usb": "ef85e4b0-67b5-449a-a7f6-029361f1e283"
+  },
+  "gerber_legend_readback": {
+    "front": {
+      "visible_text": 2,
+      "matched_text_strokes": 84,
+      "gerber_drawn_objects": 556
+    },
+    "back": {
+      "visible_text": 27,
+      "matched_text_strokes": 572,
+      "gerber_drawn_objects": 572
+    }
+  },
+  "source_geometry": {
+    "refilled_copper_zones": 4,
+    "matching_filled_polygons_per_zone": [
+      9,
+      6,
+      1,
+      7
+    ],
+    "footprints": 45,
+    "routed_segments": 411,
+    "vias": 74,
+    "drilled_holes_and_slots": 104
+  },
+  "verification": {
+    "erc": 0,
+    "drc": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "independent_qa_passed": 49,
+    "independent_qa_total": 60,
+    "retained_qa_failures": [
+      "Every PCB copper pad matches the schematic netlist",
+      "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "USB TVS is on the back; both buttons are on the front",
+      "Header column center spacing is 15.5 mm",
+      "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "Each USB data net has two matched front/back transitions",
+      "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "Crystal and load capacitors are on the front beside the MCU",
+      "Crystal underside excludes routing and pads on the back and both inner layers",
+      "L2 is on the back with continuous filtered supply paths and C11 on the front"
+    ]
+  },
+  "final_images": {
+    "silkscreen-front-back.png": "3ec078d26bcfb4e7269a8020b1910c2e25615f1bab1b55e85ab178da1a18b2fc",
+    "silkscreen-back-comparison.png": "75388dd1c78b478dd91778c2674280ae6dbe9581d59f4d5e5930a06e66b00705",
+    "board-3d-top.png": "2c3e61cbd959794d178fad51175c7bd5b7e31305743e81fbe1d5ab42c20de778",
+    "board-3d-bottom.png": "612caccb027037873aa4c6cb76b2af49989a93efb25b378fcb879905702cfbff",
+    "hand-solder-rc-map.png": "0afca3634b5f186b81d8b77d1044cb9c7744945c5f6083af8db4ca71038bf534"
+  }
+}

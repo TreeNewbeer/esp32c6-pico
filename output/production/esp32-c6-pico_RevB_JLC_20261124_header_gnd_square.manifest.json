@@ -1,0 +1,762 @@
+{
+  "date": "2026-11-24",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "cc4bb8c8e9bd303744c825e34ef756814187b8036df9ceb3dae1fbdc02294cc4",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "2b04b1b46f30ff9a7351a1386f66ca5a2da8d4488609c806b31686cc8f6ebb72",
+    "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "09a6e70a764520cc7ebfc45a3c1793ef153e5211684fa028ab5cc5042fddf654",
+    "tools/verify_design.py": "f80d16c227fdd50a6d6392ee863035e9c3f429d9e6b49803ddbad71fe24b30aa",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "tools/project_footprints.py": "9352eeace5daf1a921c50f9e2c773930ebd2938a4dae586a54eecf7776e59464"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261124_u1_right_030.zip",
+    "zip_sha256": "bd15d55803d39fc16e6d645fd82d1840522e83f7b47b92f54694651acbe11794",
+    "board_sha256": "cc7ffbca3c066c137a77ce326fa9668cb4b1778029a33b615d5c7def42592199"
+  },
+  "zip_sha256": "bc9b541ca26d3188cf20674abf0ad9bd1c2ba9637bef0280555a970de1bea34b",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "d5bbeab36db05c3741bed4668d4f857d03e6cbe88f31b7f313c61d826f297a40",
+    "output/esp32-c6-pico-B_Cu.gbl": "7e7c843e89747322b5e778171780d450bf8f20c05c92c33ab8f25cb884965685",
+    "output/esp32-c6-pico-B_Mask.gbs": "c9fc8ea1246054ab84859285016496805710dcdffabf700a7c9ab7014d0e1fd7",
+    "output/esp32-c6-pico-B_Paste.gbp": "4ec08d98310f0487f3655b2c949edc4f17a4f48c5d62506e17cd4d4d1b7ffcb9",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "ad3d707ac101426cd31d8e3befa320d56c9fdd746302904ca7684ca30b14f21f",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "7a1235b8fa00f83822f0cf3f8208800599627db8760e2075e3e543519fe34aa7",
+    "output/esp32-c6-pico-F_Cu.gtl": "51296cf028c49882bf5b3a45f3232af9f95204e2d4753033c4b1a177bfc00272",
+    "output/esp32-c6-pico-F_Mask.gts": "f1c82255a5ea8641733997d477f77f5af8b68c3b19c87ddeec40e5a95ed320e5",
+    "output/esp32-c6-pico-F_Paste.gtp": "373c5b0220582d7c2b9e39251b9da82a2a187d0c57e6114328b5b87f5d2b6589",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "8d368d00fa1b12ce4a6beccd585723ce87f2115bdd6b1ea27f7c439568d0e40a",
+    "output/esp32-c6-pico-In1_Cu.g1": "168924edf4906a0b8d4e02250590c06b69edbcea97e04be19425930e43b1429c",
+    "output/esp32-c6-pico-In2_Cu.g2": "4d3cc7ba55a2122a1399394b68194129ab5ae5275dbc5978407b466a78610620",
+    "output/esp32-c6-pico-NPTH.drl": "d4f6fdcb0a810c2d325f1607cc3c2d7922130a2a13f70847dcc77d4e3f1641c0",
+    "output/esp32-c6-pico-PTH.drl": "648b9ab1e9ea2c772235f08fab859b1a560146f99d53666cf96ad7ebfcb446f6",
+    "output/esp32-c6-pico-job.gbrjob": "7632d92d92c35b3f39eadc75df599437c7ab600de1b4105891bd64e06b2fc734"
+  },
+  "byte_identical_to_previous": [
+    "output/esp32-c6-pico-B_Paste.gbp",
+    "output/esp32-c6-pico-Edge_Cuts.gm1",
+    "output/esp32-c6-pico-F_Paste.gtp",
+    "output/esp32-c6-pico-NPTH.drl",
+    "output/esp32-c6-pico-PTH.drl",
+    "output/esp32-c6-pico-job.gbrjob"
+  ],
+  "changed_since_previous": [
+    "FABRICATION_NOTES.txt",
+    "output/esp32-c6-pico-B_Cu.gbl",
+    "output/esp32-c6-pico-B_Mask.gbs",
+    "output/esp32-c6-pico-B_Silkscreen.gbo",
+    "output/esp32-c6-pico-F_Cu.gtl",
+    "output/esp32-c6-pico-F_Mask.gts",
+    "output/esp32-c6-pico-F_Silkscreen.gto",
+    "output/esp32-c6-pico-In1_Cu.g1",
+    "output/esp32-c6-pico-In2_Cu.g2"
+  ],
+  "changes": {
+    "original_sha256": "cc7ffbca3c066c137a77ce326fa9668cb4b1778029a33b615d5c7def42592199",
+    "board_sha256": "cc4bb8c8e9bd303744c825e34ef756814187b8036df9ceb3dae1fbdc02294cc4",
+    "changed_pads": [
+      {
+        "reference": "J2",
+        "pin": 1,
+        "net": "GPIO1",
+        "center_mm": [
+          102.15,
+          114.0
+        ],
+        "previous_shape": "rect",
+        "shape": "circle"
+      },
+      {
+        "reference": "J2",
+        "pin": 12,
+        "net": "GND",
+        "center_mm": [
+          102.15,
+          136.0
+        ],
+        "previous_shape": "circle",
+        "shape": "rect"
+      },
+      {
+        "reference": "J3",
+        "pin": 1,
+        "net": "GPIO0",
+        "center_mm": [
+          117.85,
+          114.0
+        ],
+        "previous_shape": "rect",
+        "shape": "circle"
+      },
+      {
+        "reference": "J3",
+        "pin": 12,
+        "net": "GND",
+        "center_mm": [
+          117.85,
+          136.0
+        ],
+        "previous_shape": "circle",
+        "shape": "rect"
+      }
+    ],
+    "pads_checked": 24,
+    "diameter_or_square_side_mm": 1.35,
+    "all_other_board_nodes_match": true,
+    "tracks": 426,
+    "vias": 75,
+    "footprints": 45,
+    "zone_refill_sha256": {
+      "GND_F.Cu": "977ae35a4e8f2f6e0afaf7ce2083a93659aaba962e99b46f3571a9b081e0fad1",
+      "GND_B.Cu": "aa6d76648960341e1c5753956fe66875c45d9750bdc173f18df96c9b2c20b955",
+      "GND_In1.Cu": "64ad442d2c3d847cef57440063fab5124185ff4dfe87eacbf46c47e1de0d2cce",
+      "GND_In2.Cu": "e688966687e7d5e413248c084ca08807175ce22ccda60456879154c8066fb737"
+    },
+    "nominal_drill_mm": 0.8
+  },
+  "header_gerber_and_mask": {
+    "stages": {
+      "before": {
+        "copper_flashes": {
+          "F.Cu": {
+            "rect": 2,
+            "circle": 22
+          },
+          "In1.Cu": {
+            "rect": 2,
+            "circle": 22
+          },
+          "In2.Cu": {
+            "rect": 2,
+            "circle": 22
+          },
+          "B.Cu": {
+            "rect": 2,
+            "circle": 22
+          }
+        },
+        "mask_end_pads": {
+          "front J2.1": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "front J2.12": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "front J3.1": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "front J3.12": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "back J2.1": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "back J2.12": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "back J3.1": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "back J3.12": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          }
+        },
+        "all_24_mask_openings_checked_on_both_faces": true,
+        "J2_1_to_3V3_tracks": {
+          "F.Cu": {
+            "copper_edge_gap_mm": 0.115,
+            "nearest_ends_gerber_mm": [
+              [
+                102.825,
+                -114.39
+              ],
+              [
+                102.94000000000001,
+                -114.39
+              ]
+            ]
+          },
+          "In2.Cu": {
+            "copper_edge_gap_mm": 15.457193,
+            "nearest_ends_gerber_mm": [
+              [
+                102.825,
+                -114.675
+              ],
+              [
+                110.55,
+                -128.06339745962157
+              ]
+            ]
+          },
+          "B.Cu": {
+            "copper_edge_gap_mm": 1.705831,
+            "nearest_ends_gerber_mm": [
+              [
+                102.825,
+                -113.325
+              ],
+              [
+                104.52528097772912,
+                -113.18749110121016
+              ]
+            ]
+          }
+        },
+        "GND_pad_to_other_nets": {
+          "J2": {
+            "F.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "In1.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "In2.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "B.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            }
+          },
+          "J3": {
+            "F.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "In1.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "In2.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "B.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            }
+          }
+        }
+      },
+      "after": {
+        "copper_flashes": {
+          "F.Cu": {
+            "circle": 22,
+            "rect": 2
+          },
+          "In1.Cu": {
+            "circle": 22,
+            "rect": 2
+          },
+          "In2.Cu": {
+            "circle": 22,
+            "rect": 2
+          },
+          "B.Cu": {
+            "circle": 22,
+            "rect": 2
+          }
+        },
+        "mask_end_pads": {
+          "front J2.1": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "front J2.12": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "front J3.1": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "front J3.12": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "back J2.1": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "back J2.12": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          },
+          "back J3.1": {
+            "shape": "circle",
+            "area_mm2": 1.422209
+          },
+          "back J3.12": {
+            "shape": "rect",
+            "area_mm2": 1.8225
+          }
+        },
+        "all_24_mask_openings_checked_on_both_faces": true,
+        "J2_1_to_3V3_tracks": {
+          "F.Cu": {
+            "copper_edge_gap_mm": 0.1967,
+            "nearest_ends_gerber_mm": [
+              [
+                102.76817871647373,
+                -114.27106490651227
+              ],
+              [
+                102.94825055035525,
+                -114.3502251525473
+              ]
+            ]
+          },
+          "In2.Cu": {
+            "copper_edge_gap_mm": 15.70605,
+            "nearest_ends_gerber_mm": [
+              [
+                102.49701935233043,
+                -114.57896681175018
+              ],
+              [
+                110.54858972558067,
+                -128.06422713899997
+              ]
+            ]
+          },
+          "B.Cu": {
+            "copper_edge_gap_mm": 1.832302,
+            "nearest_ends_gerber_mm": [
+              [
+                102.7909315219003,
+                -113.78826482523075
+              ],
+              [
+                104.53008962097896,
+                -113.21149634826584
+              ]
+            ]
+          }
+        },
+        "GND_pad_to_other_nets": {
+          "J2": {
+            "F.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "In1.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "In2.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            },
+            "B.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+3V3"
+            }
+          },
+          "J3": {
+            "F.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "In1.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "In2.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            },
+            "B.Cu": {
+              "minimum_foreign_copper_mm": 0.65,
+              "net": "+5V"
+            }
+          }
+        }
+      }
+    },
+    "through_hole_drill_mm": 0.8,
+    "all_pin_coordinates_identical": true,
+    "unchanged_drill_paste_outline_geometry": true
+  },
+  "rule_files_unchanged": true,
+  "domestic_order": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "board_mm": [
+      18,
+      28
+    ],
+    "quantity": 5,
+    "single_piece": true,
+    "soldermask": "green",
+    "legend": "white",
+    "finish": "OSP",
+    "outer_copper_oz": 1,
+    "inner_copper_oz": 0.5,
+    "impedance_controlled": false,
+    "stackup": "factory standard",
+    "via_process": "solder-mask ink, both faces tented",
+    "resin_filled_and_copper_capped_vias": 0
+  },
+  "rules_sources": {
+    "coupon": {
+      "url": "https://www.jlc.com/portal/server_guide_65083.html",
+      "resolved_url": "https://www.jlc.com/portal/server_guide_65083.html",
+      "sha256": "cd4602202d315f70093f2daef1cd89cc2997c75d3ccae688d8256825c054c79f",
+      "bytes": 287297,
+      "verified_in_html": true
+    },
+    "coupon_use": {
+      "url": "https://www.jlc.com/portal/server_guide_37595.html",
+      "resolved_url": "https://www.jlc.com/portal/server_guide_37595.html",
+      "sha256": "74975e5d837fe27dc96ff0f0025cb67eaf8e767992b8f4953d042ea8ffa5b8af",
+      "bytes": 178226,
+      "verified_in_html": true
+    },
+    "process_limits": {
+      "url": "https://www.jlc.com/portal/vtechnology.html",
+      "resolved_url": "https://www.jlc.com/portal/vtechnology.html",
+      "sha256": "c16985f66ecd04b40a6d8a381d73e4ec47ae2a8cf14a53ca3a2b05d0c112e262",
+      "bytes": 158729,
+      "verified_in_html": true
+    },
+    "four_layer_ink": {
+      "url": "https://www.jlc.com/portal/t7i42137.html",
+      "resolved_url": "https://www.jlc.com/portal/t7i42137.html",
+      "sha256": "ab8acbb27682b8ceac23c83162668803febf0ad1292634800cecc6cec1abd902",
+      "bytes": 181793,
+      "verified_in_html": true
+    },
+    "free_hole": {
+      "url": "https://m.jlc.com/portal/q1i61984.html",
+      "resolved_url": "https://m.jlc.com/portal/q1i61984.html",
+      "sha256": "b69b13cc01a8e0831213b1bedb112327319f033b1c21f905fd37dab9a43f3060",
+      "bytes": 17900,
+      "verified_in_html": true
+    },
+    "thermal": {
+      "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html",
+      "resolved_url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/pcb-layout-design.html",
+      "sha256": "ea43f4491a7e45b8e9fb5d4eedd2a25f9f3304b0c731df2da58e5ea5ec0af235",
+      "bytes": 45013,
+      "verified_in_html": true
+    }
+  },
+  "fabrication": {
+    "via_drills": 75,
+    "via_pad_flashes_per_layer": [
+      75,
+      75,
+      75,
+      75
+    ],
+    "via_hole_diameter_mm": 0.3,
+    "via_land_diameter_mm": 0.4,
+    "minimum_via_hole_to_hole_mm": 0.25,
+    "hole_to_foreign_copper_mm_and_position": {
+      "F_Cu.gtl": [
+        0.2,
+        113.7,
+        -130.1
+      ],
+      "In1_Cu.g1": [
+        0.200005,
+        111.65,
+        -121.22
+      ],
+      "In2_Cu.g2": [
+        0.200005,
+        111.65,
+        -121.22
+      ],
+      "B_Cu.gbl": [
+        0.200005,
+        111.65,
+        -121.22
+      ]
+    },
+    "minimum_all_via_to_front_mask_mm": 0.104199,
+    "minimum_all_via_to_back_mask_mm": 0.331461,
+    "thermal_count": 9,
+    "thermal_pitch_mm": 0.55,
+    "thermal_hole_to_front_mask_mm": 0.419871,
+    "thermal_land_to_front_mask_mm": 0.369871,
+    "thermal_hole_to_paste_mm": 0.449871,
+    "thermal_pad_copper_mm2": 12.96,
+    "thermal_exposed_copper_mm2": 7.94412,
+    "thermal_paste_windows": 6,
+    "thermal_paste_mm2": 6.7952,
+    "thermal_paste_fraction": 0.524321
+  },
+  "printed_silkscreen": {
+    "printed_texts": 29,
+    "strokes": 656,
+    "minimum_text_to_exposed_pad_mm": 0.167266,
+    "texts": [
+      {
+        "side": "front",
+        "text": "BOOT",
+        "gap_mm": 0.167266,
+        "segments": 52
+      },
+      {
+        "side": "front",
+        "text": "RST",
+        "gap_mm": 0.360181,
+        "segments": 32
+      },
+      {
+        "side": "back",
+        "text": "REV B",
+        "gap_mm": 3.603964,
+        "segments": 35
+      },
+      {
+        "side": "back",
+        "text": "C6 PICO",
+        "gap_mm": 3.650372,
+        "segments": 78
+      },
+      {
+        "side": "back",
+        "text": "23",
+        "gap_mm": 0.679668,
+        "segments": 23
+      },
+      {
+        "side": "back",
+        "text": "USB",
+        "gap_mm": 2.806428,
+        "segments": 46
+      },
+      {
+        "side": "back",
+        "text": "TX",
+        "gap_mm": 0.679675,
+        "segments": 4
+      },
+      {
+        "side": "back",
+        "text": "1",
+        "gap_mm": 0.679675,
+        "segments": 5
+      },
+      {
+        "side": "back",
+        "text": "2",
+        "gap_mm": 0.627885,
+        "segments": 10
+      },
+      {
+        "side": "back",
+        "text": "3",
+        "gap_mm": 0.61825,
+        "segments": 13
+      },
+      {
+        "side": "back",
+        "text": "5",
+        "gap_mm": 0.61825,
+        "segments": 15
+      },
+      {
+        "side": "back",
+        "text": "6",
+        "gap_mm": 0.61825,
+        "segments": 21
+      },
+      {
+        "side": "back",
+        "text": "8",
+        "gap_mm": 0.619135,
+        "segments": 31
+      },
+      {
+        "side": "back",
+        "text": "9",
+        "gap_mm": 0.61825,
+        "segments": 21
+      },
+      {
+        "side": "back",
+        "text": "G",
+        "gap_mm": 0.615,
+        "segments": 16
+      },
+      {
+        "side": "back",
+        "text": "4",
+        "gap_mm": 0.624832,
+        "segments": 3
+      },
+      {
+        "side": "back",
+        "text": "7",
+        "gap_mm": 0.679675,
+        "segments": 2
+      },
+      {
+        "side": "back",
+        "text": "14",
+        "gap_mm": 0.307718,
+        "segments": 8
+      },
+      {
+        "side": "back",
+        "text": "3V3",
+        "gap_mm": 0.404281,
+        "segments": 28
+      },
+      {
+        "side": "back",
+        "text": "22",
+        "gap_mm": 0.679667,
+        "segments": 20
+      },
+      {
+        "side": "back",
+        "text": "21",
+        "gap_mm": 0.679667,
+        "segments": 15
+      },
+      {
+        "side": "back",
+        "text": "20",
+        "gap_mm": 0.679667,
+        "segments": 30
+      },
+      {
+        "side": "back",
+        "text": "RX",
+        "gap_mm": 0.456747,
+        "segments": 13
+      },
+      {
+        "side": "back",
+        "text": "19",
+        "gap_mm": 0.627892,
+        "segments": 26
+      },
+      {
+        "side": "back",
+        "text": "18",
+        "gap_mm": 0.627892,
+        "segments": 36
+      },
+      {
+        "side": "back",
+        "text": "15",
+        "gap_mm": 0.346571,
+        "segments": 20
+      },
+      {
+        "side": "back",
+        "text": "5V",
+        "gap_mm": 0.61825,
+        "segments": 17
+      },
+      {
+        "side": "back",
+        "text": "G",
+        "gap_mm": 0.615,
+        "segments": 16
+      },
+      {
+        "side": "back",
+        "text": "0",
+        "gap_mm": 0.61825,
+        "segments": 20
+      }
+    ]
+  },
+  "drill_feature_counts": {
+    "0.3": 75,
+    "0.8": 24,
+    "0.6": 4,
+    "0.65": 2
+  },
+  "total_holes_and_slots": 105,
+  "verified_against_source": true,
+  "drill_to_drill_mm": {
+    "via to via": 0.25,
+    "component to via": 0.604123,
+    "component to component": 0.805
+  },
+  "saved_zone_refill_sha256": {
+    "GND_F.Cu": "977ae35a4e8f2f6e0afaf7ce2083a93659aaba962e99b46f3571a9b081e0fad1",
+    "GND_B.Cu": "aa6d76648960341e1c5753956fe66875c45d9750bdc173f18df96c9b2c20b955",
+    "GND_In1.Cu": "64ad442d2c3d847cef57440063fab5124185ff4dfe87eacbf46c47e1de0d2cce",
+    "GND_In2.Cu": "e688966687e7d5e413248c084ca08807175ce22ccda60456879154c8066fb737"
+  },
+  "native_checks": {
+    "erc": 0,
+    "drc": 0,
+    "unconnected": 0,
+    "schematic_parity": 0
+  },
+  "independent_qa": {
+    "passed": 52,
+    "total": 63,
+    "previous_passed": 51,
+    "previous_count": 62,
+    "same_failed_checks": [
+      "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "Crystal and load capacitors are on the front beside the MCU",
+      "Crystal underside excludes routing and pads on the back and both inner layers",
+      "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "Each USB data net has two matched front/back transitions",
+      "Every PCB copper pad matches the schematic netlist",
+      "Header column center spacing is 15.5 mm",
+      "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "L2 is on the back with continuous filtered supply paths and C11 on the front",
+      "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "USB TVS is on the back; both buttons are on the front"
+    ],
+    "old_board_failures_for_new_pad_check": [
+      "J2.1",
+      "J2.12",
+      "J3.1",
+      "J3.12"
+    ]
+  },
+  "final_images": {
+    "header-pad-clearance.png": "91dd46dd0fdc48e7090a49f0db351fe1faebd347e02565fb06e0f073b7678421",
+    "header-pad-copper.png": "38533b7678e0599827f88b4d0d6d5f68c2e61ae61f4a38ef1d5d41b8aa5a3be7",
+    "silkscreen-front-back.png": "5db8f2e307145402f77a8ecf12ba9274d39a07f2cbb767307ae6517f688ab828",
+    "board-3d-top.png": "1fb99e93e299c19b308bb7130891b6f422db7d4e3db2e4fbe7cc1bc6fd020129",
+    "board-3d-bottom.png": "b9305b46ada0e065b00aa1be57f14f7dbc076efb7d457d895275bb68579ed781",
+    "hand-solder-rc-map.png": "ebda5ed2938927bb8672289a496568cb55e1944566d929c19b8a1564995f5900",
+    "assembly-back.png": "d355a1b645935d63943407bc0e8d279c20537cc8b90f85bbc4a9b59190d05f47"
+  },
+  "reports": {
+    "qa.json": "2a2916ea166540315546bc880a6f3782e08e6c4835e73982ecdec1f9eb2d37a1",
+    "drc-final.json": "b8a82ec4b547a6b33bea9829d522f17d28faa6bc8f47eee052ee80f8ac4d0dfe",
+    "erc.json": "8ea08e33be267a8a197742fcf85dd0f468ee612850209635f9245e576ffa90a3",
+    "via-in-pad.csv": "9c5a9a7c90ec43dafeef35555769c1694613393587abf754aa6aa4ab078f8146"
+  },
+  "printed_silk_geometry_comparison": {
+    "F_Silkscreen.gto": {
+      "previous_ink_mm2": 17.785848,
+      "new_ink_mm2": 17.785848,
+      "difference_mm2": 0.0
+    },
+    "B_Silkscreen.gbo": {
+      "previous_ink_mm2": 14.959199,
+      "new_ink_mm2": 14.959199,
+      "difference_mm2": 0.0
+    }
+  }
+}

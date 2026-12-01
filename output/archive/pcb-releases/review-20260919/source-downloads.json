@@ -1,0 +1,38 @@
+[
+  {
+    "name": "esp32-c6-datasheet.pdf",
+    "url": "https://www.espressif.com/sites/default/files/documentation/esp32-c6_datasheet_en.pdf",
+    "bytes": 975625,
+    "sha256": "372a5b42b2900c83ef4309149c8835e9ae2d1be19244995bf2fb83af4dc5edf1"
+  },
+  {
+    "name": "esp32-c6-qfn32-reference.png",
+    "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32c6/_images/esp32c6-sche-core-qfn32.png",
+    "bytes": 220823,
+    "sha256": "c643cd79d35053fd000b5c76f12eb5486dd5cba62c0c7ee33c5f1325a596ac2a"
+  },
+  {
+    "name": "AP2112.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/AP2112.pdf",
+    "bytes": 755270,
+    "sha256": "ef8d376f2ec356e29172eb9e053819a0ebdcc576dba7fc9ab0505c568427920f"
+  },
+  {
+    "name": "1N4148WS.pdf",
+    "url": "https://www.diodes.com/assets/Datasheets/1N4148WS_BAV16WS.pdf",
+    "bytes": 256314,
+    "sha256": "9672da2861729979e9c3970c381aa361b55dfc12ab2c166bf96f430f84a077f2"
+  },
+  {
+    "name": "WS2812B-2020-V13.pdf",
+    "url": "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf",
+    "bytes": 569517,
+    "sha256": "4af8693e601ffee4a361e4a6f5f6815efba0b580541a1321bbf83ed7fb090e3f"
+  },
+  {
+    "name": "USBLC6-2.pdf",
+    "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "bytes": 575521,
+    "sha256": "bc30154f310cd631043214ed52571daefe04270587ec55072d49a23bd18b9068"
+  }
+]

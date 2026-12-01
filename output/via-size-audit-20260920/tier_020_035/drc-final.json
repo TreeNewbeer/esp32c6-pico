@@ -1,0 +1,452 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-09-20T00:31:22",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.4",
+    "schematic_parity": [],
+    "source": "esp32-c6-pico.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区 'GND_F.Cu' [GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 113.3
+                    },
+                    "uuid": "bd224934-f5af-4e1d-8cf8-8c505c8c17ae"
+                },
+                {
+                    "description": "填充区 'GND_F.Cu' [GND]在 F.Cu 上, 优先级 0",
+                    "pos": {
+                        "x": 101.25,
+                        "y": 113.3
+                    },
+                    "uuid": "bd224934-f5af-4e1d-8cf8-8c505c8c17ae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "间距违规 ( 间距 0.1000 mm; 实际 0.0972 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1722 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.1000 mm; 实际 0.0972 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1722 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.1000 mm; 实际 0.0972 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1722 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "间距违规 ( 间距 0.1000 mm; 实际 0.0972 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1722 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GPIO20] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 120.25
+                    },
+                    "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1786 mm)",
+            "items": [
+                {
+                    "description": "走线 [CHIP_EN] (In2.Cu), 长度: 0.7354 mm",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 115.9
+                    },
+                    "uuid": "b58db222-d9d8-4f94-8acc-bbdb7ef322a9"
+                },
+                {
+                    "description": "过孔 [+3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 108.75,
+                        "y": 115.4
+                    },
+                    "uuid": "15793462-5e40-44e3-b84a-9ac5edd67901"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1786 mm)",
+            "items": [
+                {
+                    "description": "走线 [LED_DATA_5V] (In2.Cu), 长度: 1.4651 mm",
+                    "pos": {
+                        "x": 111.3,
+                        "y": 120.4
+                    },
+                    "uuid": "a793bd73-db1c-49ff-ae27-b135ddadc73f"
+                },
+                {
+                    "description": "过孔 [GPIO21] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.35,
+                        "y": 119.85
+                    },
+                    "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1783 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 114.53,
+                        "y": 118.73
+                    },
+                    "uuid": "f0414777-b99d-4a8d-8243-0c11e60baf30"
+                },
+                {
+                    "description": "过孔 [LED_DATA_5V] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 114.898989,
+                        "y": 119.25
+                    },
+                    "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1750 mm)",
+            "items": [
+                {
+                    "description": "走线 [GPIO18] (In2.Cu), 长度: 3.4500 mm",
+                    "pos": {
+                        "x": 110.95,
+                        "y": 122.55
+                    },
+                    "uuid": "b784b09f-2eba-4ec4-b118-16fade82759e"
+                },
+                {
+                    "description": "过孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.585,
+                        "y": 122.9
+                    },
+                    "uuid": "b40a189f-34e7-426b-bf27-97efa4263de7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1783 mm)",
+            "items": [
+                {
+                    "description": "走线 [+3V3] (B.Cu), 长度: 4.3664 mm",
+                    "pos": {
+                        "x": 109.1875,
+                        "y": 121.1525
+                    },
+                    "uuid": "3ed2a9c0-49d4-4bf9-b5ea-358e0a95d2e0"
+                },
+                {
+                    "description": "过孔 [GPIO23] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 112.15,
+                        "y": 118.725
+                    },
+                    "uuid": "0cf6d9d7-d329-40a5-a2fa-239a19611447"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1750 mm)",
+            "items": [
+                {
+                    "description": "走线 [GPIO4] (In2.Cu), 长度: 0.8000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 117.25
+                    },
+                    "uuid": "faf0580f-8371-4c52-8cb3-a504a5791e05"
+                },
+                {
+                    "description": "过孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 105.35,
+                        "y": 117.6
+                    },
+                    "uuid": "e852304b-890a-4e02-a548-67579a0a7cb7"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.1800 mm; 实际 0.1783 mm)",
+            "items": [
+                {
+                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 114.53,
+                        "y": 118.73
+                    },
+                    "uuid": "f0414777-b99d-4a8d-8243-0c11e60baf30"
+                },
+                {
+                    "description": "过孔 [LED_DATA_5V] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 114.898989,
+                        "y": 119.25
+                    },
+                    "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (规则 'Keep via holes outside SMD lands' 间距 0.1000 mm; 实际 0.0900 mm)",
+            "items": [
+                {
+                    "description": "过孔 [GND] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 105.35,
+                        "y": 117.6
+                    },
+                    "uuid": "e852304b-890a-4e02-a548-67579a0a7cb7"
+                },
+                {
+                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 104.88,
+                        "y": 117.55
+                    },
+                    "uuid": "c9739bdd-beda-45fe-87d2-47a9e2bbb6a3"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        },
+        {
+            "description": "孔间距违规 (规则 'Keep via holes outside SMD lands' 间距 0.1000 mm; 实际 0.0934 mm)",
+            "items": [
+                {
+                    "description": "过孔 [LED_DATA_5V] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 114.898989,
+                        "y": 119.25
+                    },
+                    "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98"
+                },
+                {
+                    "description": "F.Cu 上 R19 的焊盘 2 [LED_DATA_5V]",
+                    "pos": {
+                        "x": 114.57,
+                        "y": 119.7
+                    },
+                    "uuid": "017eb3a4-049b-4f44-98e1-e50147e4aed8"
+                }
+            ],
+            "severity": "error",
+            "type": "hole_clearance"
+        }
+    ]
+}

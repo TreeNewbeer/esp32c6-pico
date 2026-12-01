@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-23",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "2bfec92b423a678fafff5a572bad5aabe49cd3fb21ebc0b750f6e072fb1462e0",
+    "esp32-c6-pico.kicad_pro": "1ec45e357b8e5c1bdf6024219ae61c1bfb86cf1965dc08e2150a3c2432eff296",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce"
+  },
+  "zip_sha256": "93076d15922a5869eb8f42f793636efce697c131894dab3bb2e1428f23130fd3",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "1698fe3aa303b8cfbb84c21ac2788df13432bca74aefa8c259831410531b4436",
+    "VIPPO_MAP.png": "cf7670a3816c93763902e9f4a955b0d3640ccf29d6b3660536c65ffc1e97ec8e",
+    "output/esp32-c6-pico-B_Cu.gbl": "1c99c6ded021989774e6cfcd2eb83960588e8a39026375ad0b82870ffad8a2eb",
+    "output/esp32-c6-pico-B_Mask.gbs": "c11035734c11db1efd7510f99958b4b89227bf6a43963dbc6e51753d4e8657d0",
+    "output/esp32-c6-pico-B_Paste.gbp": "45ae380d284db67e145ef0d5ca4f98f1b6800583b0e12fb48fd73b8da36ae784",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "91a516df2448111301780879e81283679abd43c417b7c86c72b0726708abaa35",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "129415800e039964e60db8d6b0892d8eb0158ed2e140cfc94de9f438d7111f2c",
+    "output/esp32-c6-pico-F_Cu.gtl": "1c80b0f4507bd5f8a839d464835c3c076e746cbfa650fc333f10a5e647dd9941",
+    "output/esp32-c6-pico-F_Mask.gts": "00e39bcd2f5b332c38bc344f66d5bded9debf409124cd8c190399391541c04f2",
+    "output/esp32-c6-pico-F_Paste.gtp": "6cb1ba83f8765515ca779561e6ffbf08d28d459f867d0d29f4913989078ac447",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "5a70297c377687a4e5f9f093fbdbb7896049947d0ba5d2521dd587d8d572202c",
+    "output/esp32-c6-pico-In1_Cu.g1": "93523faf5b605e3d9b230c0ccf0e4a57f6fcd1de800fb0a5541a8ccddc6d565b",
+    "output/esp32-c6-pico-In2_Cu.g2": "7a84f2701249bcdda64b89c02596e163950a3ae108cdca51549452f924a25efa",
+    "output/esp32-c6-pico-NPTH.drl": "5059638286ea842ea37b369a2c318048d4f298957249df2269b31cd3ed21c60d",
+    "output/esp32-c6-pico-PTH.drl": "b10e8ce0ab4f404e7dd6ceeb401683909e321cb91c86e968968b4cf5d204a26d",
+    "output/esp32-c6-pico-job.gbrjob": "338ac419a85634c4f9dffa82b4cf32e93ca09c56c9bdcc955b9d4e91a21863f0"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261123_45deg.zip",
+    "zip_sha256": "a36c27923d9bdd6a5ce18343bdf5ad0c28c82b5c7d6187c0f7d50f7e285d3072",
+    "board_sha256": "81991ac299b12b65c4aeabe2562a7f4ef19206c00f059057ccf1746917593aa4",
+    "manifest": "esp32-c6-pico_RevB_JLC_20261123_45deg.manifest.json"
+  },
+  "artwork": {
+    "before": {
+      "codex_bounds_mm": [
+        102.073743,
+        110.404623,
+        103.943188,
+        112.275353
+      ],
+      "ultraman_bounds_mm": [
+        101.139866,
+        110.120007,
+        103.489055,
+        113.065497
+      ],
+      "overlapping_pairs": 157,
+      "pairs_below_0p10_mm": 174,
+      "horizontal_edge_gap_mm": -1.415312
+    },
+    "after": {
+      "codex_bounds_mm": [
+        104.873743,
+        110.654623,
+        106.743188,
+        112.525353
+      ],
+      "ultraman_bounds_mm": [
+        101.139866,
+        110.120007,
+        103.489055,
+        113.065497
+      ],
+      "overlapping_pairs": 0,
+      "pairs_below_0p10_mm": 0,
+      "horizontal_edge_gap_mm": 1.384688
+    },
+    "codex_uuid": "a9941408-65ef-43d1-b1f6-46596ffcbefb",
+    "move_mm": [
+      2.8,
+      0.25
+    ],
+    "layer": "F.Silkscreen"
+  },
+  "native_PCB_bytes_outside_the_Codex_polygon_identical": true,
+  "CAM": {
+    "changed_plots": [
+      "esp32-c6-pico-F_Silkscreen.gto"
+    ],
+    "front_silk_objects": 716,
+    "translated_regions": 1,
+    "all_other_Gerber_and_drill_geometry_identical": true,
+    "drill_count": 97
+  },
+  "manufacturing": {
+    "board_mm": [
+      18,
+      28,
+      1.6
+    ],
+    "layers": 4,
+    "finish": "Leaded HASL",
+    "controlled_impedance": false,
+    "drills": {
+      "0.15": 67,
+      "0.8": 24,
+      "0.6": 4,
+      "0.65": 2
+    },
+    "all_97_drill_slot_features_match_source_within_mm": 0.00051,
+    "via_land_flashes_per_layer": [
+      67,
+      67,
+      67,
+      67
+    ],
+    "vippo_positions": [
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.953553",
+        "y_mm": "117.28934",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "107.832233",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.246447",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "110.094975",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.226346",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.53934",
+        "y_mm": "118.703553",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.014214",
+        "y_mm": "119.057107",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.892893",
+        "y_mm": "119.622792",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.6",
+        "y_mm": "120.329899",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      }
+    ],
+    "native_erc_violations": 0,
+    "native_drc_violations": 0,
+    "unconnected": 0,
+    "schematic_parity": 0,
+    "supplemental_hole_clearance_mm": 0.2,
+    "supplemental_unique_interfaces": 2,
+    "usb_npth_to_pad_mm": 0.1944,
+    "cam_confirmation": [
+      "Nine U1.33 epoxy-filled and copper-capped holes",
+      "Two USB NPTH-to-GND-pad clearances"
+    ]
+  },
+  "verification": {
+    "erc": 0,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "parity": 0,
+    "qa_before": 39,
+    "qa_after": 40,
+    "qa_total": 55,
+    "new_failures": []
+  }
+}

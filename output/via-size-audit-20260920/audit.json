@@ -1,0 +1,2934 @@
+{
+  "source_sha256": "49e80da9bb63761bb72459a16cdcd4d7e22c338e6e865a073966d4cdeb440b91",
+  "source_files_sha256": {
+    "esp32-c6-pico.kicad_pcb": "49e80da9bb63761bb72459a16cdcd4d7e22c338e6e865a073966d4cdeb440b91",
+    "esp32-c6-pico.kicad_pro": "5c880dab4da0ece03765467ea11c528f81dcb35b92c0dde2cd7a65c53cc66ee7",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606"
+  },
+  "inventory": [
+    {
+      "uuid": "15793462-5e40-44e3-b84a-9ac5edd67901",
+      "net": "+3V3",
+      "position_mm": [
+        108.75,
+        115.4
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "419c907c-24ca-46d9-9e81-fb26695161b6",
+      "net": "+3V3",
+      "position_mm": [
+        108.75,
+        121.575
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "4265b142-0523-4cd4-a9c6-4b10bf260390",
+      "net": "+3V3",
+      "position_mm": [
+        111.525,
+        116.4
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "4b0823d2-86a1-4c36-93c6-542c4f292f69",
+      "net": "+3V3",
+      "position_mm": [
+        110.6,
+        128.15
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "67e06ed9-8f9f-4a96-bbda-75b393be7047",
+      "net": "+3V3",
+      "position_mm": [
+        105.1,
+        113.9
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "7ae612f7-2277-4679-a373-c3e0acf52d45",
+      "net": "+3V3",
+      "position_mm": [
+        113.325,
+        116.775
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "8563b70e-6042-40fc-b1d6-9c681c3cd343",
+      "net": "+3V3",
+      "position_mm": [
+        106.375,
+        113.875
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "987ceac6-fdd7-48a3-adac-65863fa58c3b",
+      "net": "+3V3",
+      "position_mm": [
+        113.586107,
+        118.1
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "db626788-ae2e-4ff8-b3d2-4d2ca8da029d",
+      "net": "+3V3",
+      "position_mm": [
+        115.458736,
+        127.613894
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b",
+      "net": "+3V3",
+      "position_mm": [
+        111.5,
+        121.6
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "118cd8db-5ec9-4802-90a3-c1e93192f094",
+      "net": "GND",
+      "position_mm": [
+        109.95,
+        126.175
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "12537dad-8c1b-4c82-b91c-f1a457ada4a4",
+      "net": "GND",
+      "position_mm": [
+        106.77,
+        126.22
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "200957bd-6efb-4d38-84e9-a0158ae86e8e",
+      "net": "GND",
+      "position_mm": [
+        110.0,
+        118.0
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "5738d179-5f40-4a4e-9abd-514a30263804",
+      "net": "GND",
+      "position_mm": [
+        116.3,
+        113.925
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "7b82023c-e868-43f3-8851-f0116a2346cb",
+      "net": "GND",
+      "position_mm": [
+        110.3,
+        119.5
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "80bb863d-439a-4dc1-962c-4b490d232334",
+      "net": "GND",
+      "position_mm": [
+        105.55,
+        127.7
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "8621fefc-c536-48b2-a879-381e5b6f64fc",
+      "net": "GND",
+      "position_mm": [
+        107.6,
+        118.9
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "8f45e1cc-64c0-414b-886f-729c0abc10fb",
+      "net": "GND",
+      "position_mm": [
+        113.7,
+        130.1
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "9117eda4-7af8-499a-9faf-6e10d96e0cc0",
+      "net": "GND",
+      "position_mm": [
+        111.45,
+        115.6
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "91e3192c-39f2-407a-a4ed-f96c629160b9",
+      "net": "GND",
+      "position_mm": [
+        115.115,
+        116.35
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "a6adb458-f14a-4c43-864c-f39f9de0a464",
+      "net": "GND",
+      "position_mm": [
+        109.0,
+        118.0
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "af17ca53-6975-4d40-b81c-323dd1c0b9cd",
+      "net": "GND",
+      "position_mm": [
+        107.6,
+        119.9
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "b34b5a62-b2ed-48c9-87b2-886ac2c7463d",
+      "net": "GND",
+      "position_mm": [
+        109.5,
+        120.0
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "b40a189f-34e7-426b-bf27-97efa4263de7",
+      "net": "GND",
+      "position_mm": [
+        112.585,
+        122.9
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62",
+      "net": "GND",
+      "position_mm": [
+        109.5,
+        118.7
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "b6b689de-3047-4979-a3c0-2973db090e45",
+      "net": "GND",
+      "position_mm": [
+        108.0,
+        118.0
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c",
+      "net": "GND",
+      "position_mm": [
+        115.86,
+        118.075
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "ce616791-8f32-4492-a136-2ea332380016",
+      "net": "GND",
+      "position_mm": [
+        108.0,
+        117.0
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": true,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "e1cb6b3a-56e2-4012-81f8-774192eccd68",
+      "net": "GND",
+      "position_mm": [
+        114.55,
+        118.2
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "e852304b-890a-4e02-a548-67579a0a7cb7",
+      "net": "GND",
+      "position_mm": [
+        105.35,
+        117.6
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5",
+      "net": "GND",
+      "position_mm": [
+        109.75,
+        132.65
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "2ce5d8c0-f624-4614-ad0f-381dcc5531c6",
+      "net": "VBUS_USB",
+      "position_mm": [
+        110.1,
+        126.75
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d",
+      "net": "VBUS_USB",
+      "position_mm": [
+        107.6,
+        130.05
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "7262827d-fc20-43c2-8521-3b18d7fa0cc0",
+      "net": "VBUS_USB",
+      "position_mm": [
+        111.7,
+        123.98
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "8b6ba85e-7333-4948-a081-caa27b2f3e58",
+      "net": "VBUS_USB",
+      "position_mm": [
+        112.410001,
+        129.960001
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "dc6c03bd-df76-4f56-8098-032c2636ce90",
+      "net": "VBUS_USB",
+      "position_mm": [
+        106.1625,
+        128.2125
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "013ecb42-33f5-4c40-ab6b-c8c37f849892",
+      "net": "+5V",
+      "position_mm": [
+        112.6,
+        129.1
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "cc799b9e-a40e-4b66-bd83-9516fece0939",
+      "net": "+5V",
+      "position_mm": [
+        110.05,
+        129.1
+      ],
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "1bf16cf5-3a5a-4d4f-a095-2ef181639147",
+      "net": "CHIP_EN",
+      "position_mm": [
+        105.95,
+        115.6
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "59c1e14c-6685-428c-b213-85c1c6d5effc",
+      "net": "CHIP_EN",
+      "position_mm": [
+        108.45,
+        124.15
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "9318070b-3699-425d-b783-c2dee25fef49",
+      "net": "CHIP_EN",
+      "position_mm": [
+        109.27,
+        115.38
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "c791e98b-ad38-4cc8-b9f3-da647c581654",
+      "net": "CHIP_EN",
+      "position_mm": [
+        104.655,
+        122.8
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "76898399-dae4-487d-b58a-3db952dd978d",
+      "net": "GPIO9_BOOT",
+      "position_mm": [
+        106.9,
+        122.9
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9",
+      "net": "GPIO9_BOOT",
+      "position_mm": [
+        105.575,
+        120.075
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "7d62c542-945f-4685-b67d-f21d0fa2fa05",
+      "net": "GPIO8",
+      "position_mm": [
+        105.95,
+        119.3
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "aadea9d0-dfe0-4cbc-aec8-5678518813e7",
+      "net": "LED_DATA_5V",
+      "position_mm": [
+        106.05,
+        121.0
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98",
+      "net": "LED_DATA_5V",
+      "position_mm": [
+        114.898989,
+        119.25
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "1d225da5-edb1-4781-a193-99b4183c565e",
+      "net": "U0TXD",
+      "position_mm": [
+        110.05,
+        122.75
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "58430fc0-d03b-4c0f-adda-d4159663210f",
+      "net": "GPIO0",
+      "position_mm": [
+        108.23,
+        115.42
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "6aab8f91-09f8-44ec-9840-bd55121da270",
+      "net": "GPIO1",
+      "position_mm": [
+        107.75,
+        115.4
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba",
+      "net": "GPIO2",
+      "position_mm": [
+        106.5,
+        116.05
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "15d2cb41-4fe1-485b-8908-b9560312b3cc",
+      "net": "GPIO3",
+      "position_mm": [
+        105.8,
+        116.7
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "2b8e7a5b-c782-4530-b674-3edfc24a36bc",
+      "net": "GPIO4",
+      "position_mm": [
+        105.8,
+        117.25
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc",
+      "net": "GPIO5",
+      "position_mm": [
+        105.85,
+        117.75
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "591c01a9-dff7-437e-99ac-6f17fec6ef95",
+      "net": "GPIO6",
+      "position_mm": [
+        105.9,
+        118.25
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "9a9735c5-79a4-468f-bce1-ae6c059cad2f",
+      "net": "GPIO7",
+      "position_mm": [
+        105.95,
+        118.75
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "1583d52b-2819-4e9d-9c34-40448d43e85f",
+      "net": "GPIO14",
+      "position_mm": [
+        107.75,
+        121.8
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "ce620eb5-8e29-4fc7-9e47-87b274f67a01",
+      "net": "GPIO15",
+      "position_mm": [
+        108.25,
+        121.575
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "cfe8e2a0-1e8d-4599-a457-1212a859346b",
+      "net": "U0RXD",
+      "position_mm": [
+        109.75,
+        121.575
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "96ec48ce-4641-4fe2-88a2-8c131198488d",
+      "net": "GPIO18",
+      "position_mm": [
+        110.25,
+        121.575
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "71e523a9-e1c0-4a24-bc09-ecc8c3d75736",
+      "net": "GPIO19",
+      "position_mm": [
+        111.12,
+        120.93
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "4c4d2e06-567f-43b1-9d47-f6da0452a12f",
+      "net": "GPIO20",
+      "position_mm": [
+        112.15,
+        120.25
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "d44fbf0b-f1c7-40fc-be60-30095e484684",
+      "net": "GPIO21",
+      "position_mm": [
+        112.35,
+        119.85
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d",
+      "net": "GPIO22",
+      "position_mm": [
+        112.975,
+        119.915
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    },
+    {
+      "uuid": "0cf6d9d7-d329-40a5-a2fa-239a19611447",
+      "net": "GPIO23",
+      "position_mm": [
+        112.15,
+        118.725
+      ],
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal_vippo": false,
+      "top_layer": "F.Cu",
+      "bottom_layer": "B.Cu"
+    }
+  ],
+  "component_holes": [
+    {
+      "reference": "J1",
+      "pad": "",
+      "center_mm": [
+        107.11,
+        132.12
+      ],
+      "drill_mm": [
+        0.65,
+        0.65
+      ],
+      "plated": false
+    },
+    {
+      "reference": "J1",
+      "pad": "",
+      "center_mm": [
+        112.89,
+        132.12
+      ],
+      "drill_mm": [
+        0.65,
+        0.65
+      ],
+      "plated": false
+    },
+    {
+      "reference": "J1",
+      "pad": "SH",
+      "center_mm": [
+        105.68,
+        131.62
+      ],
+      "drill_mm": [
+        0.6,
+        1.7
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pad": "SH",
+      "center_mm": [
+        105.68,
+        135.8
+      ],
+      "drill_mm": [
+        0.6,
+        1.4
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pad": "SH",
+      "center_mm": [
+        114.32,
+        131.62
+      ],
+      "drill_mm": [
+        0.6,
+        1.7
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J1",
+      "pad": "SH",
+      "center_mm": [
+        114.32,
+        135.8
+      ],
+      "drill_mm": [
+        0.6,
+        1.4
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "1",
+      "center_mm": [
+        102.15,
+        114.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "2",
+      "center_mm": [
+        102.15,
+        116.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "3",
+      "center_mm": [
+        102.15,
+        118.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "4",
+      "center_mm": [
+        102.15,
+        120.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "5",
+      "center_mm": [
+        102.15,
+        122.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "6",
+      "center_mm": [
+        102.15,
+        124.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "7",
+      "center_mm": [
+        102.15,
+        126.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "8",
+      "center_mm": [
+        102.15,
+        128.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "9",
+      "center_mm": [
+        102.15,
+        130.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "10",
+      "center_mm": [
+        102.15,
+        132.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "11",
+      "center_mm": [
+        102.15,
+        134.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J2",
+      "pad": "12",
+      "center_mm": [
+        102.15,
+        136.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "1",
+      "center_mm": [
+        117.85,
+        114.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "2",
+      "center_mm": [
+        117.85,
+        116.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "3",
+      "center_mm": [
+        117.85,
+        118.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "4",
+      "center_mm": [
+        117.85,
+        120.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "5",
+      "center_mm": [
+        117.85,
+        122.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "6",
+      "center_mm": [
+        117.85,
+        124.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "7",
+      "center_mm": [
+        117.85,
+        126.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "8",
+      "center_mm": [
+        117.85,
+        128.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "9",
+      "center_mm": [
+        117.85,
+        130.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "10",
+      "center_mm": [
+        117.85,
+        132.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "11",
+      "center_mm": [
+        117.85,
+        134.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    },
+    {
+      "reference": "J3",
+      "pad": "12",
+      "center_mm": [
+        117.85,
+        136.0
+      ],
+      "drill_mm": [
+        0.8,
+        0.8
+      ],
+      "plated": true
+    }
+  ],
+  "via_groups": [
+    {
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal": false,
+      "count": 44
+    },
+    {
+      "drill_mm": 0.15,
+      "pad_mm": 0.3,
+      "thermal": true,
+      "count": 5
+    },
+    {
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal": false,
+      "count": 12
+    },
+    {
+      "drill_mm": 0.2,
+      "pad_mm": 0.45,
+      "thermal": true,
+      "count": 4
+    }
+  ],
+  "min_via_annular_width_mm": 0.075,
+  "experiments": {
+    "baseline": {
+      "minimum_drill_mm": null,
+      "minimum_pad_mm": null,
+      "errors": 0,
+      "warnings": 0,
+      "types": {},
+      "unconnected": 0,
+      "parity": 0,
+      "qa_passed": 37,
+      "qa_total": 54,
+      "vias_in_drc": 0,
+      "thermal_vias_in_drc": 0,
+      "per_via_violation_indices": {
+        "15793462-5e40-44e3-b84a-9ac5edd67901": [],
+        "419c907c-24ca-46d9-9e81-fb26695161b6": [],
+        "4265b142-0523-4cd4-a9c6-4b10bf260390": [],
+        "4b0823d2-86a1-4c36-93c6-542c4f292f69": [],
+        "67e06ed9-8f9f-4a96-bbda-75b393be7047": [],
+        "7ae612f7-2277-4679-a373-c3e0acf52d45": [],
+        "8563b70e-6042-40fc-b1d6-9c681c3cd343": [],
+        "987ceac6-fdd7-48a3-adac-65863fa58c3b": [],
+        "db626788-ae2e-4ff8-b3d2-4d2ca8da029d": [],
+        "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b": [],
+        "118cd8db-5ec9-4802-90a3-c1e93192f094": [],
+        "12537dad-8c1b-4c82-b91c-f1a457ada4a4": [],
+        "200957bd-6efb-4d38-84e9-a0158ae86e8e": [],
+        "5738d179-5f40-4a4e-9abd-514a30263804": [],
+        "7b82023c-e868-43f3-8851-f0116a2346cb": [],
+        "80bb863d-439a-4dc1-962c-4b490d232334": [],
+        "8621fefc-c536-48b2-a879-381e5b6f64fc": [],
+        "8f45e1cc-64c0-414b-886f-729c0abc10fb": [],
+        "9117eda4-7af8-499a-9faf-6e10d96e0cc0": [],
+        "91e3192c-39f2-407a-a4ed-f96c629160b9": [],
+        "a6adb458-f14a-4c43-864c-f39f9de0a464": [],
+        "af17ca53-6975-4d40-b81c-323dd1c0b9cd": [],
+        "b34b5a62-b2ed-48c9-87b2-886ac2c7463d": [],
+        "b40a189f-34e7-426b-bf27-97efa4263de7": [],
+        "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62": [],
+        "b6b689de-3047-4979-a3c0-2973db090e45": [],
+        "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c": [],
+        "ce616791-8f32-4492-a136-2ea332380016": [],
+        "e1cb6b3a-56e2-4012-81f8-774192eccd68": [],
+        "e852304b-890a-4e02-a548-67579a0a7cb7": [],
+        "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5": [],
+        "2ce5d8c0-f624-4614-ad0f-381dcc5531c6": [],
+        "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d": [],
+        "7262827d-fc20-43c2-8521-3b18d7fa0cc0": [],
+        "8b6ba85e-7333-4948-a081-caa27b2f3e58": [],
+        "dc6c03bd-df76-4f56-8098-032c2636ce90": [],
+        "013ecb42-33f5-4c40-ab6b-c8c37f849892": [],
+        "cc799b9e-a40e-4b66-bd83-9516fece0939": [],
+        "1bf16cf5-3a5a-4d4f-a095-2ef181639147": [],
+        "59c1e14c-6685-428c-b213-85c1c6d5effc": [],
+        "9318070b-3699-425d-b783-c2dee25fef49": [],
+        "c791e98b-ad38-4cc8-b9f3-da647c581654": [],
+        "76898399-dae4-487d-b58a-3db952dd978d": [],
+        "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9": [],
+        "7d62c542-945f-4685-b67d-f21d0fa2fa05": [],
+        "aadea9d0-dfe0-4cbc-aec8-5678518813e7": [],
+        "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98": [],
+        "1d225da5-edb1-4781-a193-99b4183c565e": [],
+        "58430fc0-d03b-4c0f-adda-d4159663210f": [],
+        "6aab8f91-09f8-44ec-9840-bd55121da270": [],
+        "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba": [],
+        "15d2cb41-4fe1-485b-8908-b9560312b3cc": [],
+        "2b8e7a5b-c782-4530-b674-3edfc24a36bc": [],
+        "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc": [],
+        "591c01a9-dff7-437e-99ac-6f17fec6ef95": [],
+        "9a9735c5-79a4-468f-bce1-ae6c059cad2f": [],
+        "1583d52b-2819-4e9d-9c34-40448d43e85f": [],
+        "ce620eb5-8e29-4fc7-9e47-87b274f67a01": [],
+        "cfe8e2a0-1e8d-4599-a457-1212a859346b": [],
+        "96ec48ce-4641-4fe2-88a2-8c131198488d": [],
+        "71e523a9-e1c0-4a24-bc09-ecc8c3d75736": [],
+        "4c4d2e06-567f-43b1-9d47-f6da0452a12f": [],
+        "d44fbf0b-f1c7-40fc-be60-30095e484684": [],
+        "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d": [],
+        "0cf6d9d7-d329-40a5-a2fa-239a19611447": []
+      },
+      "qa_new_failures": []
+    },
+    "free_030_045": {
+      "minimum_drill_mm": 0.3,
+      "minimum_pad_mm": 0.45,
+      "errors": 193,
+      "warnings": 2,
+      "types": {
+        "shorting_items": 4,
+        "clearance": 71,
+        "hole_clearance": 118,
+        "hole_to_hole": 2
+      },
+      "unconnected": 1,
+      "parity": 0,
+      "qa_passed": 34,
+      "qa_total": 54,
+      "vias_in_drc": 40,
+      "thermal_vias_in_drc": 2,
+      "per_via_violation_indices": {
+        "15793462-5e40-44e3-b84a-9ac5edd67901": [
+          130,
+          132,
+          135,
+          139,
+          141,
+          143,
+          148,
+          149,
+          150,
+          151,
+          154,
+          155,
+          156,
+          157,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165,
+          170
+        ],
+        "419c907c-24ca-46d9-9e81-fb26695161b6": [
+          134,
+          137,
+          144,
+          146,
+          152,
+          153,
+          158,
+          159,
+          174
+        ],
+        "4265b142-0523-4cd4-a9c6-4b10bf260390": [
+          175
+        ],
+        "4b0823d2-86a1-4c36-93c6-542c4f292f69": [],
+        "67e06ed9-8f9f-4a96-bbda-75b393be7047": [
+          128
+        ],
+        "7ae612f7-2277-4679-a373-c3e0acf52d45": [],
+        "8563b70e-6042-40fc-b1d6-9c681c3cd343": [
+          176,
+          177
+        ],
+        "987ceac6-fdd7-48a3-adac-65863fa58c3b": [],
+        "db626788-ae2e-4ff8-b3d2-4d2ca8da029d": [
+          178
+        ],
+        "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b": [],
+        "118cd8db-5ec9-4802-90a3-c1e93192f094": [],
+        "12537dad-8c1b-4c82-b91c-f1a457ada4a4": [],
+        "200957bd-6efb-4d38-84e9-a0158ae86e8e": [],
+        "5738d179-5f40-4a4e-9abd-514a30263804": [],
+        "7b82023c-e868-43f3-8851-f0116a2346cb": [
+          136,
+          138
+        ],
+        "80bb863d-439a-4dc1-962c-4b490d232334": [
+          105,
+          171,
+          179
+        ],
+        "8621fefc-c536-48b2-a879-381e5b6f64fc": [],
+        "8f45e1cc-64c0-414b-886f-729c0abc10fb": [],
+        "9117eda4-7af8-499a-9faf-6e10d96e0cc0": [],
+        "91e3192c-39f2-407a-a4ed-f96c629160b9": [
+          106,
+          108,
+          166,
+          180
+        ],
+        "a6adb458-f14a-4c43-864c-f39f9de0a464": [],
+        "af17ca53-6975-4d40-b81c-323dd1c0b9cd": [],
+        "b34b5a62-b2ed-48c9-87b2-886ac2c7463d": [
+          126
+        ],
+        "b40a189f-34e7-426b-bf27-97efa4263de7": [
+          119,
+          120
+        ],
+        "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62": [],
+        "b6b689de-3047-4979-a3c0-2973db090e45": [],
+        "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c": [
+          181
+        ],
+        "ce616791-8f32-4492-a136-2ea332380016": [],
+        "e1cb6b3a-56e2-4012-81f8-774192eccd68": [
+          182
+        ],
+        "e852304b-890a-4e02-a548-67579a0a7cb7": [
+          102,
+          103,
+          123,
+          125,
+          127,
+          129,
+          131,
+          133,
+          140,
+          142,
+          145,
+          147,
+          183
+        ],
+        "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5": [],
+        "2ce5d8c0-f624-4614-ad0f-381dcc5531c6": [],
+        "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d": [],
+        "7262827d-fc20-43c2-8521-3b18d7fa0cc0": [
+          104,
+          107,
+          109,
+          110
+        ],
+        "8b6ba85e-7333-4948-a081-caa27b2f3e58": [],
+        "dc6c03bd-df76-4f56-8098-032c2636ce90": [
+          184
+        ],
+        "013ecb42-33f5-4c40-ab6b-c8c37f849892": [],
+        "cc799b9e-a40e-4b66-bd83-9516fece0939": [],
+        "1bf16cf5-3a5a-4d4f-a095-2ef181639147": [
+          97
+        ],
+        "59c1e14c-6685-428c-b213-85c1c6d5effc": [],
+        "9318070b-3699-425d-b783-c2dee25fef49": [
+          86,
+          89,
+          117,
+          122,
+          141,
+          143,
+          148,
+          149,
+          154,
+          155,
+          162,
+          163,
+          173
+        ],
+        "c791e98b-ad38-4cc8-b9f3-da647c581654": [
+          80,
+          81,
+          83,
+          84,
+          85,
+          87,
+          90,
+          91,
+          98,
+          99
+        ],
+        "76898399-dae4-487d-b58a-3db952dd978d": [
+          101
+        ],
+        "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9": [
+          69,
+          74,
+          93,
+          94
+        ],
+        "7d62c542-945f-4685-b67d-f21d0fa2fa05": [
+          63,
+          88,
+          92,
+          100,
+          185
+        ],
+        "aadea9d0-dfe0-4cbc-aec8-5678518813e7": [],
+        "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98": [
+          61,
+          62,
+          172,
+          186
+        ],
+        "1d225da5-edb1-4781-a193-99b4183c565e": [
+          49,
+          52,
+          71,
+          73,
+          75,
+          169
+        ],
+        "58430fc0-d03b-4c0f-adda-d4159663210f": [
+          53,
+          55,
+          65,
+          66,
+          70,
+          72,
+          79,
+          82,
+          111,
+          112,
+          135,
+          139,
+          150,
+          151,
+          156,
+          157,
+          160,
+          161,
+          187,
+          193
+        ],
+        "6aab8f91-09f8-44ec-9840-bd55121da270": [
+          33,
+          35,
+          53,
+          55,
+          65,
+          66,
+          70,
+          72,
+          79,
+          82,
+          167,
+          193
+        ],
+        "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba": [],
+        "15d2cb41-4fe1-485b-8908-b9560312b3cc": [
+          26,
+          54,
+          64,
+          78
+        ],
+        "2b8e7a5b-c782-4530-b674-3edfc24a36bc": [
+          26,
+          47,
+          50,
+          54,
+          64,
+          67,
+          68,
+          76,
+          77,
+          78,
+          95,
+          96
+        ],
+        "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc": [
+          17,
+          18,
+          27,
+          28,
+          40,
+          44,
+          47,
+          50,
+          51,
+          56,
+          67,
+          68,
+          76,
+          77,
+          95,
+          96,
+          102,
+          103,
+          123,
+          125,
+          127,
+          129,
+          131,
+          133
+        ],
+        "591c01a9-dff7-437e-99ac-6f17fec6ef95": [
+          12,
+          13,
+          17,
+          18,
+          21,
+          23,
+          27,
+          28,
+          31,
+          36,
+          40,
+          43,
+          44,
+          45,
+          51,
+          56
+        ],
+        "9a9735c5-79a4-468f-bce1-ae6c059cad2f": [
+          12,
+          13,
+          16,
+          21,
+          23,
+          31,
+          36,
+          43,
+          45,
+          63,
+          88,
+          92,
+          100,
+          188
+        ],
+        "1583d52b-2819-4e9d-9c34-40448d43e85f": [
+          11,
+          14,
+          24,
+          25,
+          29,
+          30,
+          38,
+          39
+        ],
+        "ce620eb5-8e29-4fc7-9e47-87b274f67a01": [
+          11,
+          14,
+          24,
+          25,
+          29,
+          30,
+          38,
+          39,
+          134,
+          137,
+          144,
+          146,
+          152,
+          153,
+          158,
+          159,
+          189
+        ],
+        "cfe8e2a0-1e8d-4599-a457-1212a859346b": [
+          9,
+          10,
+          19,
+          20,
+          34,
+          37,
+          46,
+          48,
+          113,
+          190
+        ],
+        "96ec48ce-4641-4fe2-88a2-8c131198488d": [
+          9,
+          10,
+          19,
+          20,
+          34,
+          37,
+          46,
+          48,
+          191
+        ],
+        "71e523a9-e1c0-4a24-bc09-ecc8c3d75736": [
+          114,
+          115,
+          116,
+          118,
+          192
+        ],
+        "4c4d2e06-567f-43b1-9d47-f6da0452a12f": [
+          0,
+          4,
+          22,
+          32,
+          41,
+          42,
+          57,
+          58,
+          194
+        ],
+        "d44fbf0b-f1c7-40fc-be60-30095e484684": [
+          0,
+          3,
+          4,
+          7,
+          22,
+          32,
+          41,
+          42,
+          57,
+          58,
+          59,
+          60,
+          194
+        ],
+        "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d": [
+          1,
+          2,
+          5,
+          6,
+          8,
+          15,
+          168
+        ],
+        "0cf6d9d7-d329-40a5-a2fa-239a19611447": [
+          121,
+          124
+        ]
+      },
+      "qa_new_failures": [
+        {
+          "check": "Non-thermal via holes clear all SMD mask openings by at least 0.10 mm",
+          "passed": false,
+          "detail": [
+            {
+              "reference": "U1",
+              "pad": "20",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                108.75,
+                121.575
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "32",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                111.525,
+                116.4
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "L2",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                106.375,
+                113.875
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C8",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                106.375,
+                113.875
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "R8",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                115.458736,
+                127.613894
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "D4",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                105.55,
+                127.7
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "Y1",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                115.115,
+                116.35
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "Y1",
+              "pad": "4",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                115.86,
+                118.075
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C14",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                114.55,
+                118.2
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C9",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                105.35,
+                117.6
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "D4",
+              "pad": "5",
+              "pad_net": "VBUS_USB",
+              "via_net": "VBUS_USB",
+              "position_mm": [
+                106.1625,
+                128.2125
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "14",
+              "pad_net": "GPIO8",
+              "via_net": "GPIO8",
+              "position_mm": [
+                105.95,
+                119.3
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "R19",
+              "pad": "2",
+              "pad_net": "LED_DATA_5V",
+              "via_net": "LED_DATA_5V",
+              "position_mm": [
+                114.898989,
+                119.25
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "6",
+              "pad_net": "GPIO0",
+              "via_net": "GPIO0",
+              "position_mm": [
+                108.23,
+                115.42
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "13",
+              "pad_net": "GPIO7",
+              "via_net": "GPIO7",
+              "position_mm": [
+                105.95,
+                118.75
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "19",
+              "pad_net": "GPIO15",
+              "via_net": "GPIO15",
+              "position_mm": [
+                108.25,
+                121.575
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "22",
+              "pad_net": "U0RXD",
+              "via_net": "U0RXD",
+              "position_mm": [
+                109.75,
+                121.575
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "23",
+              "pad_net": "GPIO18",
+              "via_net": "GPIO18",
+              "position_mm": [
+                110.25,
+                121.575
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "24",
+              "pad_net": "GPIO19",
+              "via_net": "GPIO19",
+              "position_mm": [
+                111.12,
+                120.93
+              ],
+              "layer": "F.Cu"
+            }
+          ]
+        },
+        {
+          "check": "KiCad DRC has no violations",
+          "passed": false,
+          "detail": 195
+        },
+        {
+          "check": "KiCad PCB has no unconnected items",
+          "passed": false,
+          "detail": 1
+        }
+      ]
+    },
+    "tier_025_040": {
+      "minimum_drill_mm": 0.25,
+      "minimum_pad_mm": 0.4,
+      "errors": 93,
+      "warnings": 1,
+      "types": {
+        "clearance": 29,
+        "hole_clearance": 64,
+        "hole_to_hole": 1
+      },
+      "unconnected": 1,
+      "parity": 0,
+      "qa_passed": 34,
+      "qa_total": 54,
+      "vias_in_drc": 31,
+      "thermal_vias_in_drc": 1,
+      "per_via_violation_indices": {
+        "15793462-5e40-44e3-b84a-9ac5edd67901": [
+          68,
+          69,
+          75,
+          76,
+          79
+        ],
+        "419c907c-24ca-46d9-9e81-fb26695161b6": [
+          70,
+          71,
+          74,
+          77
+        ],
+        "4265b142-0523-4cd4-a9c6-4b10bf260390": [],
+        "4b0823d2-86a1-4c36-93c6-542c4f292f69": [],
+        "67e06ed9-8f9f-4a96-bbda-75b393be7047": [],
+        "7ae612f7-2277-4679-a373-c3e0acf52d45": [],
+        "8563b70e-6042-40fc-b1d6-9c681c3cd343": [
+          83,
+          84
+        ],
+        "987ceac6-fdd7-48a3-adac-65863fa58c3b": [],
+        "db626788-ae2e-4ff8-b3d2-4d2ca8da029d": [
+          85
+        ],
+        "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b": [],
+        "118cd8db-5ec9-4802-90a3-c1e93192f094": [],
+        "12537dad-8c1b-4c82-b91c-f1a457ada4a4": [],
+        "200957bd-6efb-4d38-84e9-a0158ae86e8e": [],
+        "5738d179-5f40-4a4e-9abd-514a30263804": [],
+        "7b82023c-e868-43f3-8851-f0116a2346cb": [
+          62,
+          65
+        ],
+        "80bb863d-439a-4dc1-962c-4b490d232334": [
+          86
+        ],
+        "8621fefc-c536-48b2-a879-381e5b6f64fc": [],
+        "8f45e1cc-64c0-414b-886f-729c0abc10fb": [],
+        "9117eda4-7af8-499a-9faf-6e10d96e0cc0": [],
+        "91e3192c-39f2-407a-a4ed-f96c629160b9": [
+          52,
+          53,
+          78,
+          87
+        ],
+        "a6adb458-f14a-4c43-864c-f39f9de0a464": [],
+        "af17ca53-6975-4d40-b81c-323dd1c0b9cd": [],
+        "b34b5a62-b2ed-48c9-87b2-886ac2c7463d": [],
+        "b40a189f-34e7-426b-bf27-97efa4263de7": [
+          54,
+          55
+        ],
+        "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62": [],
+        "b6b689de-3047-4979-a3c0-2973db090e45": [],
+        "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c": [],
+        "ce616791-8f32-4492-a136-2ea332380016": [],
+        "e1cb6b3a-56e2-4012-81f8-774192eccd68": [
+          88
+        ],
+        "e852304b-890a-4e02-a548-67579a0a7cb7": [
+          72,
+          73,
+          89
+        ],
+        "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5": [],
+        "2ce5d8c0-f624-4614-ad0f-381dcc5531c6": [],
+        "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d": [],
+        "7262827d-fc20-43c2-8521-3b18d7fa0cc0": [
+          48,
+          49,
+          50,
+          51
+        ],
+        "8b6ba85e-7333-4948-a081-caa27b2f3e58": [],
+        "dc6c03bd-df76-4f56-8098-032c2636ce90": [],
+        "013ecb42-33f5-4c40-ab6b-c8c37f849892": [],
+        "cc799b9e-a40e-4b66-bd83-9516fece0939": [],
+        "1bf16cf5-3a5a-4d4f-a095-2ef181639147": [],
+        "59c1e14c-6685-428c-b213-85c1c6d5effc": [],
+        "9318070b-3699-425d-b783-c2dee25fef49": [
+          61,
+          63
+        ],
+        "c791e98b-ad38-4cc8-b9f3-da647c581654": [
+          42,
+          43
+        ],
+        "76898399-dae4-487d-b58a-3db952dd978d": [],
+        "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9": [
+          44,
+          45,
+          46,
+          47
+        ],
+        "7d62c542-945f-4685-b67d-f21d0fa2fa05": [
+          90
+        ],
+        "aadea9d0-dfe0-4cbc-aec8-5678518813e7": [],
+        "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98": [
+          28,
+          29,
+          82,
+          91
+        ],
+        "1d225da5-edb1-4781-a193-99b4183c565e": [
+          25,
+          26,
+          81
+        ],
+        "58430fc0-d03b-4c0f-adda-d4159663210f": [
+          16,
+          18,
+          30,
+          32,
+          36,
+          37,
+          40,
+          41,
+          56,
+          57
+        ],
+        "6aab8f91-09f8-44ec-9840-bd55121da270": [
+          15,
+          16,
+          17,
+          18,
+          30,
+          32,
+          36,
+          37,
+          40,
+          41,
+          80
+        ],
+        "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba": [],
+        "15d2cb41-4fe1-485b-8908-b9560312b3cc": [],
+        "2b8e7a5b-c782-4530-b674-3edfc24a36bc": [
+          9,
+          31,
+          34,
+          38
+        ],
+        "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc": [
+          9,
+          20,
+          31,
+          33,
+          34,
+          35,
+          38,
+          39
+        ],
+        "591c01a9-dff7-437e-99ac-6f17fec6ef95": [
+          11,
+          14,
+          19,
+          20,
+          27,
+          33,
+          35,
+          39
+        ],
+        "9a9735c5-79a4-468f-bce1-ae6c059cad2f": [
+          11,
+          14,
+          19,
+          27,
+          92
+        ],
+        "1583d52b-2819-4e9d-9c34-40448d43e85f": [],
+        "ce620eb5-8e29-4fc7-9e47-87b274f67a01": [
+          70,
+          71,
+          74,
+          77
+        ],
+        "cfe8e2a0-1e8d-4599-a457-1212a859346b": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "96ec48ce-4641-4fe2-88a2-8c131198488d": [
+          2,
+          3,
+          6,
+          7
+        ],
+        "71e523a9-e1c0-4a24-bc09-ecc8c3d75736": [
+          58,
+          59,
+          60,
+          64
+        ],
+        "4c4d2e06-567f-43b1-9d47-f6da0452a12f": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          12,
+          21,
+          22,
+          93
+        ],
+        "d44fbf0b-f1c7-40fc-be60-30095e484684": [
+          0,
+          1,
+          4,
+          5,
+          8,
+          12,
+          21,
+          22,
+          23,
+          24,
+          93
+        ],
+        "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d": [
+          10,
+          13
+        ],
+        "0cf6d9d7-d329-40a5-a2fa-239a19611447": [
+          66,
+          67
+        ]
+      },
+      "qa_new_failures": [
+        {
+          "check": "Non-thermal via holes clear all SMD mask openings by at least 0.10 mm",
+          "passed": false,
+          "detail": [
+            {
+              "reference": "L2",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                106.375,
+                113.875
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C8",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                106.375,
+                113.875
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "R8",
+              "pad": "1",
+              "pad_net": "+3V3",
+              "via_net": "+3V3",
+              "position_mm": [
+                115.458736,
+                127.613894
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "D4",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                105.55,
+                127.7
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "Y1",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                115.115,
+                116.35
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C14",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                114.55,
+                118.2
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "C9",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                105.35,
+                117.6
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "14",
+              "pad_net": "GPIO8",
+              "via_net": "GPIO8",
+              "position_mm": [
+                105.95,
+                119.3
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "R19",
+              "pad": "2",
+              "pad_net": "LED_DATA_5V",
+              "via_net": "LED_DATA_5V",
+              "position_mm": [
+                114.898989,
+                119.25
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "U1",
+              "pad": "13",
+              "pad_net": "GPIO7",
+              "via_net": "GPIO7",
+              "position_mm": [
+                105.95,
+                118.75
+              ],
+              "layer": "F.Cu"
+            }
+          ]
+        },
+        {
+          "check": "KiCad DRC has no violations",
+          "passed": false,
+          "detail": 94
+        },
+        {
+          "check": "KiCad PCB has no unconnected items",
+          "passed": false,
+          "detail": 1
+        }
+      ]
+    },
+    "tier_020_035": {
+      "minimum_drill_mm": 0.2,
+      "minimum_pad_mm": 0.35,
+      "errors": 17,
+      "warnings": 0,
+      "types": {
+        "clearance": 4,
+        "hole_clearance": 13
+      },
+      "unconnected": 1,
+      "parity": 0,
+      "qa_passed": 34,
+      "qa_total": 54,
+      "vias_in_drc": 7,
+      "thermal_vias_in_drc": 0,
+      "per_via_violation_indices": {
+        "15793462-5e40-44e3-b84a-9ac5edd67901": [
+          8
+        ],
+        "419c907c-24ca-46d9-9e81-fb26695161b6": [],
+        "4265b142-0523-4cd4-a9c6-4b10bf260390": [],
+        "4b0823d2-86a1-4c36-93c6-542c4f292f69": [],
+        "67e06ed9-8f9f-4a96-bbda-75b393be7047": [],
+        "7ae612f7-2277-4679-a373-c3e0acf52d45": [],
+        "8563b70e-6042-40fc-b1d6-9c681c3cd343": [],
+        "987ceac6-fdd7-48a3-adac-65863fa58c3b": [],
+        "db626788-ae2e-4ff8-b3d2-4d2ca8da029d": [],
+        "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b": [],
+        "118cd8db-5ec9-4802-90a3-c1e93192f094": [],
+        "12537dad-8c1b-4c82-b91c-f1a457ada4a4": [],
+        "200957bd-6efb-4d38-84e9-a0158ae86e8e": [],
+        "5738d179-5f40-4a4e-9abd-514a30263804": [],
+        "7b82023c-e868-43f3-8851-f0116a2346cb": [],
+        "80bb863d-439a-4dc1-962c-4b490d232334": [],
+        "8621fefc-c536-48b2-a879-381e5b6f64fc": [],
+        "8f45e1cc-64c0-414b-886f-729c0abc10fb": [],
+        "9117eda4-7af8-499a-9faf-6e10d96e0cc0": [],
+        "91e3192c-39f2-407a-a4ed-f96c629160b9": [],
+        "a6adb458-f14a-4c43-864c-f39f9de0a464": [],
+        "af17ca53-6975-4d40-b81c-323dd1c0b9cd": [],
+        "b34b5a62-b2ed-48c9-87b2-886ac2c7463d": [],
+        "b40a189f-34e7-426b-bf27-97efa4263de7": [
+          11
+        ],
+        "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62": [],
+        "b6b689de-3047-4979-a3c0-2973db090e45": [],
+        "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c": [],
+        "ce616791-8f32-4492-a136-2ea332380016": [],
+        "e1cb6b3a-56e2-4012-81f8-774192eccd68": [],
+        "e852304b-890a-4e02-a548-67579a0a7cb7": [
+          13,
+          15
+        ],
+        "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5": [],
+        "2ce5d8c0-f624-4614-ad0f-381dcc5531c6": [],
+        "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d": [],
+        "7262827d-fc20-43c2-8521-3b18d7fa0cc0": [],
+        "8b6ba85e-7333-4948-a081-caa27b2f3e58": [],
+        "dc6c03bd-df76-4f56-8098-032c2636ce90": [],
+        "013ecb42-33f5-4c40-ab6b-c8c37f849892": [],
+        "cc799b9e-a40e-4b66-bd83-9516fece0939": [],
+        "1bf16cf5-3a5a-4d4f-a095-2ef181639147": [],
+        "59c1e14c-6685-428c-b213-85c1c6d5effc": [],
+        "9318070b-3699-425d-b783-c2dee25fef49": [],
+        "c791e98b-ad38-4cc8-b9f3-da647c581654": [],
+        "76898399-dae4-487d-b58a-3db952dd978d": [],
+        "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9": [],
+        "7d62c542-945f-4685-b67d-f21d0fa2fa05": [],
+        "aadea9d0-dfe0-4cbc-aec8-5678518813e7": [],
+        "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98": [
+          10,
+          14,
+          16
+        ],
+        "1d225da5-edb1-4781-a193-99b4183c565e": [],
+        "58430fc0-d03b-4c0f-adda-d4159663210f": [],
+        "6aab8f91-09f8-44ec-9840-bd55121da270": [],
+        "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba": [],
+        "15d2cb41-4fe1-485b-8908-b9560312b3cc": [],
+        "2b8e7a5b-c782-4530-b674-3edfc24a36bc": [],
+        "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc": [],
+        "591c01a9-dff7-437e-99ac-6f17fec6ef95": [],
+        "9a9735c5-79a4-468f-bce1-ae6c059cad2f": [],
+        "1583d52b-2819-4e9d-9c34-40448d43e85f": [],
+        "ce620eb5-8e29-4fc7-9e47-87b274f67a01": [],
+        "cfe8e2a0-1e8d-4599-a457-1212a859346b": [],
+        "96ec48ce-4641-4fe2-88a2-8c131198488d": [],
+        "71e523a9-e1c0-4a24-bc09-ecc8c3d75736": [],
+        "4c4d2e06-567f-43b1-9d47-f6da0452a12f": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "d44fbf0b-f1c7-40fc-be60-30095e484684": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d": [],
+        "0cf6d9d7-d329-40a5-a2fa-239a19611447": [
+          12
+        ]
+      },
+      "qa_new_failures": [
+        {
+          "check": "Non-thermal via holes clear all SMD mask openings by at least 0.10 mm",
+          "passed": false,
+          "detail": [
+            {
+              "reference": "C9",
+              "pad": "2",
+              "pad_net": "GND",
+              "via_net": "GND",
+              "position_mm": [
+                105.35,
+                117.6
+              ],
+              "layer": "F.Cu"
+            },
+            {
+              "reference": "R19",
+              "pad": "2",
+              "pad_net": "LED_DATA_5V",
+              "via_net": "LED_DATA_5V",
+              "position_mm": [
+                114.898989,
+                119.25
+              ],
+              "layer": "F.Cu"
+            }
+          ]
+        },
+        {
+          "check": "KiCad DRC has no violations",
+          "passed": false,
+          "detail": 17
+        },
+        {
+          "check": "KiCad PCB has no unconnected items",
+          "passed": false,
+          "detail": 1
+        }
+      ]
+    },
+    "free_030_040": {
+      "minimum_drill_mm": 0.3,
+      "minimum_pad_mm": 0.4,
+      "errors": 200,
+      "warnings": 2,
+      "types": {
+        "annular_width": 65,
+        "clearance": 29,
+        "hole_clearance": 106,
+        "hole_to_hole": 2
+      },
+      "unconnected": 1,
+      "parity": 0,
+      "qa_passed": 34,
+      "qa_total": 54,
+      "per_via_violation_indices": {
+        "15793462-5e40-44e3-b84a-9ac5edd67901": [
+          0,
+          77,
+          79,
+          80,
+          95,
+          117,
+          122,
+          128,
+          129,
+          132,
+          136,
+          137,
+          138,
+          178
+        ],
+        "419c907c-24ca-46d9-9e81-fb26695161b6": [
+          1,
+          68,
+          84,
+          87,
+          101,
+          181
+        ],
+        "4265b142-0523-4cd4-a9c6-4b10bf260390": [
+          2,
+          182
+        ],
+        "4b0823d2-86a1-4c36-93c6-542c4f292f69": [
+          3
+        ],
+        "67e06ed9-8f9f-4a96-bbda-75b393be7047": [
+          4,
+          171
+        ],
+        "7ae612f7-2277-4679-a373-c3e0acf52d45": [
+          5
+        ],
+        "8563b70e-6042-40fc-b1d6-9c681c3cd343": [
+          6,
+          183,
+          184
+        ],
+        "987ceac6-fdd7-48a3-adac-65863fa58c3b": [
+          7
+        ],
+        "db626788-ae2e-4ff8-b3d2-4d2ca8da029d": [
+          8,
+          185
+        ],
+        "e067e9c7-4aa9-48af-a5e7-6ee46849fd9b": [
+          9
+        ],
+        "118cd8db-5ec9-4802-90a3-c1e93192f094": [
+          10
+        ],
+        "12537dad-8c1b-4c82-b91c-f1a457ada4a4": [
+          11
+        ],
+        "200957bd-6efb-4d38-84e9-a0158ae86e8e": [
+          12
+        ],
+        "5738d179-5f40-4a4e-9abd-514a30263804": [
+          13
+        ],
+        "7b82023c-e868-43f3-8851-f0116a2346cb": [
+          14,
+          152,
+          156
+        ],
+        "80bb863d-439a-4dc1-962c-4b490d232334": [
+          15,
+          168,
+          174,
+          186
+        ],
+        "8621fefc-c536-48b2-a879-381e5b6f64fc": [
+          16
+        ],
+        "8f45e1cc-64c0-414b-886f-729c0abc10fb": [
+          17
+        ],
+        "9117eda4-7af8-499a-9faf-6e10d96e0cc0": [
+          18
+        ],
+        "91e3192c-39f2-407a-a4ed-f96c629160b9": [
+          19,
+          170,
+          172,
+          173,
+          187
+        ],
+        "a6adb458-f14a-4c43-864c-f39f9de0a464": [
+          20
+        ],
+        "af17ca53-6975-4d40-b81c-323dd1c0b9cd": [
+          21
+        ],
+        "b34b5a62-b2ed-48c9-87b2-886ac2c7463d": [
+          22,
+          143
+        ],
+        "b40a189f-34e7-426b-bf27-97efa4263de7": [
+          23,
+          164,
+          166
+        ],
+        "b6724d8d-afc0-4561-b5b7-5d0bd5d75c62": [
+          24
+        ],
+        "b6b689de-3047-4979-a3c0-2973db090e45": [
+          25
+        ],
+        "c2ba58db-ac2c-43bf-b2a5-911b20c7a37c": [
+          26,
+          188
+        ],
+        "ce616791-8f32-4492-a136-2ea332380016": [
+          27
+        ],
+        "e1cb6b3a-56e2-4012-81f8-774192eccd68": [
+          28,
+          189
+        ],
+        "e852304b-890a-4e02-a548-67579a0a7cb7": [
+          29,
+          142,
+          144,
+          151,
+          163,
+          165,
+          167,
+          169,
+          190
+        ],
+        "f4d53099-c4d6-4707-8d5c-75d09ff4a8a5": [
+          30
+        ],
+        "2ce5d8c0-f624-4614-ad0f-381dcc5531c6": [
+          31
+        ],
+        "5073e7c1-0c69-4ef7-86c0-c9c0c9c3b85d": [
+          32
+        ],
+        "7262827d-fc20-43c2-8521-3b18d7fa0cc0": [
+          33,
+          147,
+          150,
+          154,
+          158
+        ],
+        "8b6ba85e-7333-4948-a081-caa27b2f3e58": [
+          34
+        ],
+        "dc6c03bd-df76-4f56-8098-032c2636ce90": [
+          35,
+          191
+        ],
+        "013ecb42-33f5-4c40-ab6b-c8c37f849892": [
+          36
+        ],
+        "cc799b9e-a40e-4b66-bd83-9516fece0939": [
+          37
+        ],
+        "1bf16cf5-3a5a-4d4f-a095-2ef181639147": [
+          38,
+          134
+        ],
+        "59c1e14c-6685-428c-b213-85c1c6d5effc": [
+          39
+        ],
+        "9318070b-3699-425d-b783-c2dee25fef49": [
+          40,
+          95,
+          122,
+          123,
+          128,
+          136,
+          153,
+          157,
+          180
+        ],
+        "c791e98b-ad38-4cc8-b9f3-da647c581654": [
+          41,
+          126,
+          127,
+          130,
+          131,
+          133,
+          139
+        ],
+        "76898399-dae4-487d-b58a-3db952dd978d": [
+          42,
+          135
+        ],
+        "ab0ae71f-e66e-47b1-bb21-3ff366c3d1c9": [
+          43,
+          124,
+          125,
+          140,
+          141
+        ],
+        "7d62c542-945f-4685-b67d-f21d0fa2fa05": [
+          44,
+          192
+        ],
+        "aadea9d0-dfe0-4cbc-aec8-5678518813e7": [
+          45
+        ],
+        "d79e2b4b-5dd7-4f33-9801-f6a2a0a45d98": [
+          46,
+          103,
+          110,
+          179,
+          193
+        ],
+        "1d225da5-edb1-4781-a193-99b4183c565e": [
+          47,
+          96,
+          104,
+          106,
+          109,
+          176
+        ],
+        "58430fc0-d03b-4c0f-adda-d4159663210f": [
+          48,
+          77,
+          89,
+          90,
+          98,
+          100,
+          105,
+          107,
+          117,
+          118,
+          121,
+          129,
+          132,
+          145,
+          149,
+          194,
+          200
+        ],
+        "6aab8f91-09f8-44ec-9840-bd55121da270": [
+          49,
+          85,
+          86,
+          89,
+          90,
+          98,
+          100,
+          105,
+          107,
+          118,
+          121,
+          175,
+          200
+        ],
+        "c9030a0a-3b3c-4ef5-8d05-1685b54e72ba": [
+          50
+        ],
+        "15d2cb41-4fe1-485b-8908-b9560312b3cc": [
+          51
+        ],
+        "2b8e7a5b-c782-4530-b674-3edfc24a36bc": [
+          52,
+          82,
+          97,
+          99,
+          115
+        ],
+        "179d0d64-81c3-4a0a-95b8-f1da81c3e5bc": [
+          53,
+          82,
+          94,
+          97,
+          99,
+          102,
+          108,
+          112,
+          115,
+          142,
+          144,
+          151,
+          163
+        ],
+        "591c01a9-dff7-437e-99ac-6f17fec6ef95": [
+          54,
+          76,
+          83,
+          88,
+          93,
+          94,
+          102,
+          108,
+          112
+        ],
+        "9a9735c5-79a4-468f-bce1-ae6c059cad2f": [
+          55,
+          76,
+          78,
+          83,
+          88,
+          93,
+          195
+        ],
+        "1583d52b-2819-4e9d-9c34-40448d43e85f": [
+          56
+        ],
+        "ce620eb5-8e29-4fc7-9e47-87b274f67a01": [
+          57,
+          68,
+          84,
+          87,
+          101,
+          196
+        ],
+        "cfe8e2a0-1e8d-4599-a457-1212a859346b": [
+          58,
+          69,
+          72,
+          75,
+          81,
+          162,
+          197
+        ],
+        "96ec48ce-4641-4fe2-88a2-8c131198488d": [
+          59,
+          69,
+          72,
+          75,
+          81,
+          198
+        ],
+        "71e523a9-e1c0-4a24-bc09-ecc8c3d75736": [
+          60,
+          146,
+          148,
+          155,
+          159,
+          199
+        ],
+        "4c4d2e06-567f-43b1-9d47-f6da0452a12f": [
+          61,
+          65,
+          73,
+          91,
+          92,
+          111,
+          114,
+          119,
+          120,
+          201
+        ],
+        "d44fbf0b-f1c7-40fc-be60-30095e484684": [
+          62,
+          65,
+          67,
+          73,
+          91,
+          92,
+          111,
+          113,
+          114,
+          116,
+          119,
+          120,
+          201
+        ],
+        "4f71dda5-8a30-48dc-b6c5-97c8bf9be42d": [
+          63,
+          66,
+          70,
+          71,
+          74,
+          177
+        ],
+        "0cf6d9d7-d329-40a5-a2fa-239a19611447": [
+          64,
+          160,
+          161
+        ]
+      },
+      "note": "Sensitivity test using the factory screenshot smaller 0.40 mm copper pad. All rings 0.05 mm; project minimum remains 0.075 mm, not relaxed. Report ring violations separately from other geometry failures."
+    }
+  }
+}

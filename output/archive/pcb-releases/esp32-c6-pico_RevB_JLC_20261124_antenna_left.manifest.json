@@ -1,0 +1,956 @@
+{
+  "date": "2026-11-24",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "a874037c8856c7566a9b43572b7482ac1e19a2312b94bfe56aa83716f884df6f",
+    "esp32-c6-pico.kicad_pro": "f617b74aeb2145b47855c49228c8457c4d9687937dbbda2b626d47fbeaf3c976",
+    "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "design-spec.json": "d721e8714fa66dbc9ff4a1474e47b0449b4ef784b9f3d1483bf9f21d63a37608",
+    "libs/Pico_Design.kicad_sym": "5985bcd0bf53e83b504002eeb5468ca7d3ec7f197b1744d8ba20c43f4330c9e3",
+    "libs/Walsin_Antenna.pretty/RFANT5220110A0T.kicad_mod": "4081d7b6070a8037b0421175338ec9d2ca3bf56e6766fd05709bc3b4870f81d1",
+    "libs/Pico.pretty/USB_C_GCT_USB4105_GroundCorner.kicad_mod": "fb8b95c746f7098f6d9285170ab6a4cc6b27559118c86e4b20404fbcdb11f01a"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261124_silk_review.zip",
+    "board_sha256": "40be644dd64079c7b3c1d2d21662df929d0d095aed61da7ffd9b522d95e50135",
+    "zip_sha256": "4c63afd1906b3f824c661e5cb08a6d9dc6f22c816b87b8b6ded5bf974e502750"
+  },
+  "zip_sha256": "3f51d82f608dab77efb56931858340b322791291d1c927ae380b7efa06e0f9c1",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "c3cdf8b723172a273442ed2ff45e186d8d53e3c9b7750d7227522949e96c39c0",
+    "VIPPO_MAP.png": "cf7670a3816c93763902e9f4a955b0d3640ccf29d6b3660536c65ffc1e97ec8e",
+    "output/esp32-c6-pico-B_Cu.gbl": "b746e6d34fb34037fcf07dde6d501c231c80968bbc802ab45dbc90890e00287e",
+    "output/esp32-c6-pico-B_Mask.gbs": "a9d9b1c4568fa1bb391d338c627895763b068fd752567d08041708a31cb986d6",
+    "output/esp32-c6-pico-B_Paste.gbp": "a437782d61892717e3cb652b9fc859eff7e529fcff327078e918b371d1941128",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "370f853e93e1f9b9c3952c1f77a7c68312ed728b5767459a7ff8866e92eb7f92",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "88e18e06dab2761efcb5ebecc6c5714258b3ba60ed67fba39855b987c3c07bdb",
+    "output/esp32-c6-pico-F_Cu.gtl": "1681b355ae054ef77750360a6a8228b9d39e462bd7a843ba928eb21e0629f33f",
+    "output/esp32-c6-pico-F_Mask.gts": "e62cb6ef8e550991dd9d72f3cbe0d99c44b25942fd01dfc4d2a89ba73df1b927",
+    "output/esp32-c6-pico-F_Paste.gtp": "2dfe497d2b58029517a17ce1ad1912a68e6fcbba40505dba691b74ad39665926",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "05fdba16e04393845d618736da7e062da07732d38baba3e0890aabdfb2382dee",
+    "output/esp32-c6-pico-In1_Cu.g1": "4c8f185426de94c856f356fee36f014998214281dfbe41e3aff2bd46eefafd09",
+    "output/esp32-c6-pico-In2_Cu.g2": "c20c0fbd408f8d154784ab0b25fa3eb404deca9b6fb4378c867391872744333f",
+    "output/esp32-c6-pico-NPTH.drl": "0990ace38ac81550bb81d3815d5a524e915937492b505846c83b9c5c6c9a3f2c",
+    "output/esp32-c6-pico-PTH.drl": "a1cf7442638ab489a3c20298012e0b4b1018594eb9044910a60e829ab1418599",
+    "output/esp32-c6-pico-job.gbrjob": "616c667ca1ad212a623780a11918520a81402748147822fd6e930ea7aac0a7a9"
+  },
+  "manufacturing": {
+    "board_mm": [
+      18,
+      28,
+      1.6
+    ],
+    "layers": 4,
+    "finish": "Leaded HASL",
+    "stackup": "JLC04161H-2116",
+    "controlled_impedance": true,
+    "impedance_targets_ohm": {
+      "RF": 50,
+      "USB_differential": 90
+    },
+    "impedance_measured_on_hardware": false,
+    "drills": {
+      "0.15": 74,
+      "0.8": 24,
+      "0.6": 4,
+      "0.65": 2
+    },
+    "total_drilled_and_slotted_features": 104,
+    "via_land_flashes_per_layer": [
+      74,
+      74,
+      74,
+      74
+    ],
+    "vippo_positions": [
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.953553",
+        "y_mm": "117.28934",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.226346",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.892893",
+        "y_mm": "119.622792",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.246447",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "109.6",
+        "y_mm": "120.329899",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "111.014214",
+        "y_mm": "119.057107",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "110.094975",
+        "y_mm": "118.137868",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "108.53934",
+        "y_mm": "118.703553",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      },
+      {
+        "reference": "U1",
+        "pad": "33",
+        "net": "GND",
+        "x_mm": "107.832233",
+        "y_mm": "117.996447",
+        "drill_mm": "0.15",
+        "diameter_mm": "0.3"
+      }
+    ],
+    "ordinary_tented_vias": 65
+  },
+  "final_audit": {
+    "source": {
+      "esp32-c6-pico.kicad_pcb": "a874037c8856c7566a9b43572b7482ac1e19a2312b94bfe56aa83716f884df6f",
+      "esp32-c6-pico.kicad_pro": "f617b74aeb2145b47855c49228c8457c4d9687937dbbda2b626d47fbeaf3c976",
+      "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+      "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+      "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+      "design-spec.json": "d721e8714fa66dbc9ff4a1474e47b0449b4ef784b9f3d1483bf9f21d63a37608",
+      "libs/Pico_Design.kicad_sym": "5985bcd0bf53e83b504002eeb5468ca7d3ec7f197b1744d8ba20c43f4330c9e3",
+      "libs/Walsin_Antenna.pretty/RFANT5220110A0T.kicad_mod": "4081d7b6070a8037b0421175338ec9d2ca3bf56e6766fd05709bc3b4870f81d1",
+      "libs/Pico.pretty/USB_C_GCT_USB4105_GroundCorner.kicad_mod": "fb8b95c746f7098f6d9285170ab6a4cc6b27559118c86e4b20404fbcdb11f01a"
+    },
+    "source_before": {
+      "esp32-c6-pico.kicad_pcb": "40be644dd64079c7b3c1d2d21662df929d0d095aed61da7ffd9b522d95e50135",
+      "esp32-c6-pico.kicad_pro": "1ec45e357b8e5c1bdf6024219ae61c1bfb86cf1965dc08e2150a3c2432eff296",
+      "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+      "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606",
+      "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+      "design-spec.json": "3d3d516731ce106367a00f7744a75c056ea51413ba0582566d74c82f99ef0b65",
+      "libs/Pico_Design.kicad_sym": "c4e4cffea017e80bac5712432800c9ca6fe564b8e7038b936fb59b80ba756e10",
+      "libs/Walsin_Antenna.pretty/RFANT5220110A0T.kicad_mod": "298fcec8b4492acc4ea96bd444a4601a199641586e336c8d01fce9be9668e53e"
+    },
+    "remaining_QA": [
+      "Every PCB copper pad matches the schematic netlist",
+      "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "USB TVS is on the back; both buttons are on the front",
+      "Header column center spacing is 15.5 mm",
+      "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "Each USB data net has two matched front/back transitions",
+      "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
+      "Antenna-to-crystal body gap meets the 8.5 mm project target",
+      "Crystal and load capacitors are on the front beside the MCU",
+      "Crystal underside excludes routing and pads on the back and both inner layers",
+      "L2 is on the back with continuous filtered supply paths and C11 on the front"
+    ],
+    "QA_passed": 49,
+    "QA_total": 60,
+    "measured_logo_ink_bounds": {
+      "LOGO_CODEX": {
+        "layer": "F.Silkscreen",
+        "shapes": 1,
+        "bounds_mm": [
+          113.823743,
+          110.354623,
+          115.693188,
+          112.225353
+        ]
+      },
+      "LOGO_KZL": {
+        "layer": "F.Silkscreen",
+        "shapes": 358,
+        "bounds_mm": [
+          116.239866,
+          110.260007,
+          118.589055,
+          113.205497
+        ]
+      }
+    },
+    "logo_gap_mm": 0.546678,
+    "C4_to_Ultraman_ink_mm": 0.268329,
+    "original_logos_translated_without_scaling_or_mirroring": true,
+    "antenna_position_mm": [
+      107.95,
+      111.27
+    ],
+    "antenna_angle_deg": -90.0,
+    "original_RF_mm": 3.2902,
+    "RF": {
+      "main_copper_mm": 4.4528,
+      "mcu_to_inductor_mm": 1.3102,
+      "inductor_to_antenna_mm": 3.1426,
+      "inductor_to_C3_mm": 0.8657,
+      "inductor_to_C2_mm": 0.9527
+    },
+    "crystal": {
+      "antenna_body_bounds_mm": [
+        105.35000000000001,
+        110.27,
+        110.55,
+        112.27
+      ],
+      "crystal_body_bounds_mm": [
+        114.16,
+        116.10000000000001,
+        116.16,
+        117.7
+      ],
+      "body_clearance_mm": 5.263174,
+      "clock_pin_land_to_body_mm": 3.012575,
+      "reference_area_bounds_mm": [
+        113.967172,
+        115.85,
+        116.367172,
+        117.95
+      ],
+      "nearest_ground_via_distances_mm": {
+        "Y1.2": 0.65,
+        "Y1.4": 0.66,
+        "C4.2": 0.825,
+        "C5.2": 0.738241
+      },
+      "l2_uncovered_reference_mm2": 0.0,
+      "l2_uncovered_crystal_mm2": 0.0,
+      "clock_copper_total_mm": 14.264823,
+      "body_clearance_target_mm": 8.5,
+      "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
+    },
+    "original_body_gap_mm": 3.65,
+    "reference_plane": {
+      "original": {
+        "U1.1 to L1.1": {
+          "total": 1.31015,
+          "over_In1": 1.31015,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        },
+        "L1.2 to AE1.1": {
+          "total": 1.98,
+          "over_In1": 0.12993,
+          "bare_unsupported": 0.84957,
+          "unbacked_inside_pad": 1.00049
+        },
+        "USB_D+": {
+          "total": 19.60612,
+          "over_In1": 19.60612,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        },
+        "USB_D-": {
+          "total": 20.5821,
+          "over_In1": 20.5821,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        }
+      },
+      "final": {
+        "U1.1 to L1.1": {
+          "total": 1.31015,
+          "over_In1": 1.31015,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        },
+        "L1.2 to AE1.1": {
+          "total": 3.14262,
+          "over_In1": 1.47564,
+          "bare_unsupported": 0.66681,
+          "unbacked_inside_pad": 1.00017
+        },
+        "USB_D+": {
+          "total": 19.60403,
+          "over_In1": 19.60403,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        },
+        "USB_D-": {
+          "total": 20.5821,
+          "over_In1": 20.5821,
+          "bare_unsupported": 0,
+          "unbacked_inside_pad": 0
+        }
+      }
+    },
+    "modeled_uniform_sections_ohm": {
+      "3313": {
+        "RF": [
+          47.915,
+          48.06,
+          48.106
+        ],
+        "USB_pair": [
+          78.078,
+          78.388,
+          78.486
+        ]
+      },
+      "7628": {
+        "RF": [
+          60.828,
+          61.004,
+          61.061
+        ],
+        "USB_pair": [
+          87.904,
+          88.255,
+          88.368
+        ]
+      },
+      "2116": {
+        "RF": [
+          51.123,
+          51.273,
+          51.322
+        ],
+        "USB_pair": [
+          81.177,
+          81.495,
+          81.599
+        ]
+      },
+      "3313_USB_gap_sweep": {
+        "0.14": 84.52,
+        "0.16": 86.65,
+        "0.18": 88.37,
+        "0.2": 89.76,
+        "0.22": 90.92,
+        "0.25": 92.29
+      },
+      "7628_RF_gap_sweep": {
+        "0.1": 54.24,
+        "0.11": 55.93,
+        "0.12": 57.43
+      },
+      "2116_selected": {
+        "RF": [
+          51.123,
+          51.273,
+          51.322
+        ],
+        "USB_gap_0p15": [
+          89.521,
+          89.816,
+          89.913
+        ]
+      }
+    },
+    "protected_supply_capacitance_typical_uF": {
+      "GRM155R61A106ME11D": {
+        "3.3": 2.8859,
+        "3.37": 2.8207,
+        "5.0": 1.7923,
+        "5.25": 1.6923
+      },
+      "GRM158R61A226ME15D": {
+        "3.3": 5.4859,
+        "3.37": 5.3544,
+        "5.0": 3.3041,
+        "5.25": 3.1072
+      }
+    },
+    "new_Gerber_USB_peg_to_land_mm": {
+      "106.8": 0.234017,
+      "113.2": 0.234017
+    },
+    "Gerber_USB_peg_to_pours_mm": {
+      "F_Cu.gtl": [
+        0.222352,
+        0.222352
+      ],
+      "In1_Cu.g1": [
+        0.222352,
+        0.222352
+      ],
+      "In2_Cu.g2": [
+        0.222351,
+        0.222352
+      ],
+      "B_Cu.gbl": [
+        0.222352,
+        0.222352
+      ]
+    },
+    "footprint_string": "Pico:USB_C_GCT_USB4105_GroundCorner",
+    "drills": {
+      "0.15": 74,
+      "0.8": 24,
+      "0.6": 4,
+      "0.65": 2
+    },
+    "total_drills_slots": 104,
+    "via_count": 74,
+    "vippo_count": 9,
+    "copper_segments": 411,
+    "USB_orientations": {
+      "A": {
+        "D+_mm": 17.609,
+        "D-_mm": 20.5821,
+        "skew_mm": 2.9731
+      },
+      "B": {
+        "D+_mm": 18.609,
+        "D-_mm": 18.0529,
+        "skew_mm": 0.5561
+      }
+    },
+    "ERC": 0,
+    "DRC": 0,
+    "unconnected": 0,
+    "parity": 0,
+    "supplemental_DFM": 0,
+    "schematic": {
+      "date": "2026-11-24",
+      "checks": [
+        {
+          "check": "All 33 FH4 pins match the QFN32 pin assignment",
+          "passed": true
+        },
+        {
+          "check": "U1 uses the official FH4 symbol with identical pins and graphics",
+          "passed": true
+        },
+        {
+          "check": "Removed external flash circuit stays absent",
+          "passed": true
+        },
+        {
+          "check": "EN RC and reset switch are connected correctly",
+          "passed": true
+        },
+        {
+          "check": "BOOT and GPIO8 strap pullups are present",
+          "passed": true
+        },
+        {
+          "check": "USB polarity, both orientations and TVS channels match",
+          "passed": true
+        },
+        {
+          "check": "USB CC pulldowns are separate 5.1 kohm resistors",
+          "passed": true
+        },
+        {
+          "check": "LDO and USB blocking diode have the expected polarity",
+          "passed": true
+        },
+        {
+          "check": "UART RX and 499 ohm TX series resistor are connected",
+          "passed": true
+        },
+        {
+          "check": "Crystal 40 MHz, 12 pF pair, ground pins and XTAL_P series branch match",
+          "passed": true
+        },
+        {
+          "check": "RF uses only the requested three-component CLC match",
+          "passed": true
+        },
+        {
+          "check": "RGB push-pull input, output, bypass, LED and protected supply",
+          "passed": true
+        },
+        {
+          "check": "QFN32 V3A and VDDA1/2 component map",
+          "passed": true
+        },
+        {
+          "check": "Protected header and USB modes supply the same RGB rail",
+          "passed": true
+        },
+        {
+          "check": "Both 12-pin headers match the current FH4 mapping",
+          "passed": true
+        },
+        {
+          "check": "Only expected unused pins are unconnected",
+          "passed": true
+        },
+        {
+          "check": "Main peripheral connections use visible wires",
+          "passed": true
+        },
+        {
+          "check": "KiCad schematic ERC",
+          "passed": true
+        }
+      ],
+      "all_passed": true,
+      "components": 45,
+      "pin_net_pairs": 170,
+      "headers": {
+        "J2": [
+          "GPIO1",
+          "GPIO2",
+          "GPIO3",
+          "GPIO4",
+          "GPIO5",
+          "GPIO6",
+          "GPIO7",
+          "GPIO8",
+          "GPIO9_BOOT",
+          "GPIO14",
+          "+3V3",
+          "GND"
+        ],
+        "J3": [
+          "GPIO0",
+          "GPIO23",
+          "GPIO22",
+          "GPIO21",
+          "GPIO20",
+          "GPIO19",
+          "GPIO18",
+          "U0TXD",
+          "U0RXD",
+          "GPIO15",
+          "+5V",
+          "GND"
+        ]
+      },
+      "expected_no_connects": [
+        "AE1.2",
+        "D2.1",
+        "J1.A8",
+        "J1.B8",
+        "U2.4",
+        "U5.1"
+      ],
+      "official_pin_and_graphics_identical": true,
+      "schematic_wiring": {
+        "all_passed": true,
+        "connections": [
+          {
+            "from_pin": "C19.1",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "C20.1",
+            "to_pin": "U1.3",
+            "connected": true
+          },
+          {
+            "from_pin": "C11.1",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "L2.2",
+            "to_pin": "U1.2",
+            "connected": true
+          },
+          {
+            "from_pin": "C12.1",
+            "to_pin": "U1.5",
+            "connected": true
+          },
+          {
+            "from_pin": "C13.1",
+            "to_pin": "U1.20",
+            "connected": true
+          },
+          {
+            "from_pin": "C14.1",
+            "to_pin": "U1.29",
+            "connected": true
+          },
+          {
+            "from_pin": "C15.1",
+            "to_pin": "U1.32",
+            "connected": true
+          },
+          {
+            "from_pin": "R7.2",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "C21.1",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "SW1.1",
+            "to_pin": "U1.4",
+            "connected": true
+          },
+          {
+            "from_pin": "R8.2",
+            "to_pin": "U1.15",
+            "connected": true
+          },
+          {
+            "from_pin": "SW2.1",
+            "to_pin": "U1.15",
+            "connected": true
+          },
+          {
+            "from_pin": "R9.2",
+            "to_pin": "U1.14",
+            "connected": true
+          },
+          {
+            "from_pin": "Y1.1",
+            "to_pin": "R18.2",
+            "connected": true
+          },
+          {
+            "from_pin": "Y1.3",
+            "to_pin": "U1.30",
+            "connected": true
+          },
+          {
+            "from_pin": "R18.1",
+            "to_pin": "U1.31",
+            "connected": true
+          },
+          {
+            "from_pin": "C5.1",
+            "to_pin": "U1.30",
+            "connected": true
+          },
+          {
+            "from_pin": "R14.1",
+            "to_pin": "U1.21",
+            "connected": true
+          },
+          {
+            "from_pin": "U5.2",
+            "to_pin": "U1.14",
+            "connected": true
+          },
+          {
+            "from_pin": "R19.2",
+            "to_pin": "U5.4",
+            "connected": true
+          },
+          {
+            "from_pin": "R15.1",
+            "to_pin": "U5.4",
+            "connected": true
+          },
+          {
+            "from_pin": "R15.2",
+            "to_pin": "D2.3",
+            "connected": true
+          },
+          {
+            "from_pin": "U5.5",
+            "to_pin": "C26.1",
+            "connected": true
+          },
+          {
+            "from_pin": "U5.5",
+            "to_pin": "D2.4",
+            "connected": true
+          },
+          {
+            "from_pin": "C3.1",
+            "to_pin": "U1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.1",
+            "to_pin": "U1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.2",
+            "to_pin": "C2.1",
+            "connected": true
+          },
+          {
+            "from_pin": "L1.2",
+            "to_pin": "AE1.1",
+            "connected": true
+          },
+          {
+            "from_pin": "U1.16",
+            "to_label": "USB_D-",
+            "connected": true
+          },
+          {
+            "from_pin": "U1.17",
+            "to_label": "USB_D+",
+            "connected": true
+          }
+        ],
+        "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+      },
+      "u1_pin_audit": [
+        {
+          "pin": 1,
+          "net": "RF_CHIP",
+          "expected": "RF_CHIP",
+          "passed": true
+        },
+        {
+          "pin": 2,
+          "net": "V3A",
+          "expected": "V3A",
+          "passed": true
+        },
+        {
+          "pin": 3,
+          "net": "V3A",
+          "expected": "V3A",
+          "passed": true
+        },
+        {
+          "pin": 4,
+          "net": "CHIP_EN",
+          "expected": "CHIP_EN",
+          "passed": true
+        },
+        {
+          "pin": 5,
+          "net": "+3V3",
+          "expected": "+3V3",
+          "passed": true
+        },
+        {
+          "pin": 6,
+          "net": "GPIO0",
+          "expected": "GPIO0",
+          "passed": true
+        },
+        {
+          "pin": 7,
+          "net": "GPIO1",
+          "expected": "GPIO1",
+          "passed": true
+        },
+        {
+          "pin": 8,
+          "net": "GPIO2",
+          "expected": "GPIO2",
+          "passed": true
+        },
+        {
+          "pin": 9,
+          "net": "GPIO3",
+          "expected": "GPIO3",
+          "passed": true
+        },
+        {
+          "pin": 10,
+          "net": "GPIO4",
+          "expected": "GPIO4",
+          "passed": true
+        },
+        {
+          "pin": 11,
+          "net": "GPIO5",
+          "expected": "GPIO5",
+          "passed": true
+        },
+        {
+          "pin": 12,
+          "net": "GPIO6",
+          "expected": "GPIO6",
+          "passed": true
+        },
+        {
+          "pin": 13,
+          "net": "GPIO7",
+          "expected": "GPIO7",
+          "passed": true
+        },
+        {
+          "pin": 14,
+          "net": "GPIO8",
+          "expected": "GPIO8",
+          "passed": true
+        },
+        {
+          "pin": 15,
+          "net": "GPIO9_BOOT",
+          "expected": "GPIO9_BOOT",
+          "passed": true
+        },
+        {
+          "pin": 16,
+          "net": "USB_D-",
+          "expected": "USB_D-",
+          "passed": true
+        },
+        {
+          "pin": 17,
+          "net": "USB_D+",
+          "expected": "USB_D+",
+          "passed": true
+        },
+        {
+          "pin": 18,
+          "net": "GPIO14",
+          "expected": "GPIO14",
+          "passed": true
+        },
+        {
+          "pin": 19,
+          "net": "GPIO15",
+          "expected": "GPIO15",
+          "passed": true
+        },
+        {
+          "pin": 20,
+          "net": "+3V3",
+          "expected": "+3V3",
+          "passed": true
+        },
+        {
+          "pin": 21,
+          "net": "U0TXD_MCU",
+          "expected": "U0TXD_MCU",
+          "passed": true
+        },
+        {
+          "pin": 22,
+          "net": "U0RXD",
+          "expected": "U0RXD",
+          "passed": true
+        },
+        {
+          "pin": 23,
+          "net": "GPIO18",
+          "expected": "GPIO18",
+          "passed": true
+        },
+        {
+          "pin": 24,
+          "net": "GPIO19",
+          "expected": "GPIO19",
+          "passed": true
+        },
+        {
+          "pin": 25,
+          "net": "GPIO20",
+          "expected": "GPIO20",
+          "passed": true
+        },
+        {
+          "pin": 26,
+          "net": "GPIO21",
+          "expected": "GPIO21",
+          "passed": true
+        },
+        {
+          "pin": 27,
+          "net": "GPIO22",
+          "expected": "GPIO22",
+          "passed": true
+        },
+        {
+          "pin": 28,
+          "net": "GPIO23",
+          "expected": "GPIO23",
+          "passed": true
+        },
+        {
+          "pin": 29,
+          "net": "+3V3",
+          "expected": "+3V3",
+          "passed": true
+        },
+        {
+          "pin": 30,
+          "net": "XTAL_N",
+          "expected": "XTAL_N",
+          "passed": true
+        },
+        {
+          "pin": 31,
+          "net": "XTAL_P",
+          "expected": "XTAL_P",
+          "passed": true
+        },
+        {
+          "pin": 32,
+          "net": "+3V3",
+          "expected": "+3V3",
+          "passed": true
+        },
+        {
+          "pin": 33,
+          "net": "GND",
+          "expected": "GND",
+          "passed": true
+        }
+      ],
+      "schematic_sha256": {
+        "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+        "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa"
+      },
+      "netlist_sha256": "7eaaa563e5efece442ee94bb005c9cafc9541da5d7a20f771b6059d222d9a135"
+    },
+    "Gerber_legend_count": 68,
+    "Gerber_strokes_checked": 1939,
+    "minimum_letter_gap_mm": 0.151728,
+    "thickness_mm": 1.6
+  },
+  "changed_plots": [
+    "esp32-c6-pico-B_Cu.gbl",
+    "esp32-c6-pico-B_Silkscreen.gbo",
+    "esp32-c6-pico-F_Cu.gtl",
+    "esp32-c6-pico-F_Mask.gts",
+    "esp32-c6-pico-F_Paste.gtp",
+    "esp32-c6-pico-F_Silkscreen.gto",
+    "esp32-c6-pico-In1_Cu.g1",
+    "esp32-c6-pico-In2_Cu.g2",
+    "esp32-c6-pico-PTH.drl"
+  ],
+  "unchanged_plots_and_drills": [
+    "esp32-c6-pico-B_Mask.gbs",
+    "esp32-c6-pico-B_Paste.gbp",
+    "esp32-c6-pico-Edge_Cuts.gm1",
+    "esp32-c6-pico-NPTH.drl"
+  ],
+  "final_images": {
+    "board-3d-top.png": "a3fb497f91fbc65e0218ab28039cbef59beeaebaabb58b156a5408fe401a427a",
+    "board-3d-bottom.png": "1e6fe0d8d5ccaed1a7d0bf64ef10ccbc1e8275fa2937f637cc5a14409ec5f291",
+    "silkscreen-front-back.png": "421254f64f20d74234daecedd79861ebe8da99d7cc00f22a0ef3120f050c11b6",
+    "hand-solder-rc-map.png": "4bf9cfad742e34dff964f6f9ef299bf808ea5ab4089f7f9a565688df07b4c179",
+    "antenna-left-comparison.png": "4cea65b4b611b6d506fa91002d82f69e3712fdc652fea390409d9dca7489c1f4",
+    "usb-peg-ground-review.png": "810e83b29e44f9de7870f29f9e791f0aa12661b9d6a34b4bbc4ab832b245ca36"
+  }
+}

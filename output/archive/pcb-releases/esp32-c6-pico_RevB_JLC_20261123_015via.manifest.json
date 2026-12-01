@@ -1,0 +1,132 @@
+{
+  "date": "2026-11-23",
+  "project": "esp32-c6-pico",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "35f2ff0925ce3dc048839038292b6594e517c69243e9c6d0ade85dfb7f8a8240",
+    "esp32-c6-pico.kicad_pro": "1ec45e357b8e5c1bdf6024219ae61c1bfb86cf1965dc08e2150a3c2432eff296",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606"
+  },
+  "zip_sha256": "7d2c609e9a7709c5ac5aed96f1839dde611d1b02d83ae99fbcd54d676facb536",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "5cc57c01564a8c1b6d07efe9ac73e7a77dac6905b348b936d03f11d57c4af82c",
+    "VIPPO_MAP.png": "dcd5cc912578844e291e601dc1c66b467e9a6616e8bc5ce24d8b282f12fb7e8b",
+    "output/esp32-c6-pico-B_Cu.gbl": "e5aa0c41a3ba6f2ca4c5c9bbf57f279102a8b4ffb5cc5aba95855c1719284fe1",
+    "output/esp32-c6-pico-B_Mask.gbs": "ca3a8e45cec7e61f78966bae06917dc51988b1edec9f5035079f3c32f4378488",
+    "output/esp32-c6-pico-B_Paste.gbp": "d8de0bc98a2ee1082bc304dfa3131ded9e09298ae1acf2577e78dd61f8b4b5d6",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "cd4acefc36bb135ad06703d664a9021b8e13ae1b3d362b6957424e0d0cb367ce",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "dda29f55598a076b52007495d4c7c25dffb5222c8171dea04b90f2e7f4fd0da3",
+    "output/esp32-c6-pico-F_Cu.gtl": "7d39fb248c981bde9b191d59967d2525f0f549dfea97c683b1ff62e0beecb177",
+    "output/esp32-c6-pico-F_Mask.gts": "eeed625480863b562944aabd2ea5e2cccca2d6d82e5e2a8a48510aca8a72be5d",
+    "output/esp32-c6-pico-F_Paste.gtp": "24fa8feb893558e14f55cf0493e7af3ba25b8de4a16d452ab7945c7ce6eef979",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "0dd64018e0854d674a5657f477206d7dafc50fa6070d1c971a5b16a6b4527481",
+    "output/esp32-c6-pico-In1_Cu.g1": "65fef283d223b49d67b2464efbf12f234652aa4eec174f5c9a7a26fe30dc9f31",
+    "output/esp32-c6-pico-In2_Cu.g2": "7a84d30427d67fa1071f87efbc3a06b2e7d769182a433281e582b50addd95b9f",
+    "output/esp32-c6-pico-NPTH.drl": "3b4f30306a9a22c1d4efbdf008051bbcb9f9a7c0190394b291fab31606bb8929",
+    "output/esp32-c6-pico-PTH.drl": "6c23804f00311f0edda57a3dea0ba47262277f3cca55945f70554de329866b00",
+    "output/esp32-c6-pico-job.gbrjob": "9f3c3989d53d91cf66762f64bf7d65826b1bf872c0b93fc17bacb85c389a6e02"
+  },
+  "pcb_changes": {
+    "original_sha256": "3bccc1c69d95e5defb2bd67485e7edd6de3d6657a570fba2bd0909afba012f9f",
+    "board_sha256": "35f2ff0925ce3dc048839038292b6594e517c69243e9c6d0ade85dfb7f8a8240",
+    "unchanged_footprints": 44,
+    "unchanged_existing_segments": 402,
+    "existing_vias_with_geometry_other_than_diameters_unchanged": 61,
+    "resized_existing_vias": 34,
+    "via_sizes_mm": {
+      "before": {
+        "0.15/0.30": 27,
+        "0.20/0.45": 13,
+        "0.30/0.40": 21
+      },
+      "after": {
+        "0.15/0.30": 63
+      }
+    },
+    "added_ground_vias_xy_mm": [
+      [
+        104.5,
+        117.1
+      ],
+      [
+        109.45,
+        114.0
+      ]
+    ],
+    "added_track": {
+      "net": "V3A",
+      "layer": "F.Cu",
+      "start_mm": [
+        108.95,
+        114.56
+      ],
+      "end_mm": [
+        109.95,
+        114.56
+      ],
+      "length_mm": 1.0,
+      "width_mm": 0.2
+    },
+    "filled_capped_mcu_vias": 9,
+    "ordinary_tented_vias": 54,
+    "copper_zones_refilled": 4,
+    "total_tracks": 403,
+    "total_vias": 63,
+    "drc_violations": 0,
+    "unconnected": 0,
+    "parity": 0,
+    "erc_violations": 0,
+    "qa": {
+      "passed_before": 34,
+      "passed_after": 36,
+      "total": 54,
+      "new_failures": []
+    },
+    "v3a_paths_mm": {
+      "U1.2": 4.6163,
+      "U1.3": 5.0739,
+      "C11.1": 3.0021,
+      "C19.1": 1.0021,
+      "C20.1": 2.0021
+    }
+  },
+  "board_thickness_mm": 1.6,
+  "surface_finish": "Leaded HASL",
+  "factory_standard_stackup": true,
+  "cam_readback": {
+    "copper_layers": [
+      "F.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "B.Cu"
+    ],
+    "outline_mm": [
+      18,
+      28
+    ],
+    "via_copper_flashes_per_layer": [
+      63,
+      63,
+      63,
+      63
+    ],
+    "via_drill_mm": 0.15,
+    "via_land_mm": 0.3,
+    "round_plated_holes": 87,
+    "plated_slots": 4,
+    "round_npth_holes": 2,
+    "all_93_features_match_source_within_mm": 0.00051
+  },
+  "supplemental_clearance_check": {
+    "hole_clearance_mm": 0.2,
+    "pad_to_pad_clearance_mm": 0.15,
+    "report_entries": 4,
+    "physical_j1_locating_holes": 2,
+    "measured_mm": 0.1944
+  },
+  "fab_confirmations": [
+    "Nine U1.33 vias require epoxy filling and copper capping",
+    "Two J1 NPTH-to-pad clearances of 0.1944 mm require CAM confirmation"
+  ]
+}

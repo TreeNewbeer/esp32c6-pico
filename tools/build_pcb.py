@@ -18,7 +18,7 @@ FPLIB = Path('C:/Program Files/KiCad/10.0/share/kicad/footprints')
 OUTPUT = ROOT/'output'
 BOARD_FILE = ROOT/'esp32-c6-pico.kicad_pcb'
 MM = pcb.FromMM
-POWER_NETS = frozenset(['+3V3', '+5V', 'V3A', 'VBUS_USB', 'VDD_SPI'])
+POWER_NETS = frozenset(['+3V3', '+5V', 'V3A', 'VBUS_USB'])
 
 
 def xy(x, y):
@@ -308,4 +308,7 @@ def main():
 
 
 if __name__=='__main__':
+    if any(c.get('ref')=='U1' and c.get('value')=='ESP32-C6FH4'
+           for c in json.loads((ROOT/'design-spec.json').read_text(encoding='utf-8'))):
+        raise SystemExit('The historical QFN40 builder cannot reconstruct Rev B. Edit the current PCB; see docs/ESP32_C6FH4_MIGRATION.md.')
     main()

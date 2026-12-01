@@ -1,0 +1,536 @@
+{
+  "date": "2026-09-13",
+  "scope": "Schematic review after a manual PCB layout move; no schematic edits, no copper fill, no PCB DRC or QA",
+  "schematic_sha256": {
+    "esp32-c6-pico.kicad_sch": "a708f96552f9291322fef15ee190d2a9f4e637cb2d8695a1d9216f919636506e",
+    "power-io.kicad_sch": "6dab190292601b5076234dbbd58ef3d6b3d64492131040846acec2e4d743d05f"
+  },
+  "evidence_sha256": {
+    "netlist.xml": "84bca62773d5fe31561c1b1d2d8aa8b586f8d77b11ff88a58b9da13169d01aa0",
+    "erc.json": "4468806b033522b6ba05698a618bab6dec7f5dba4146c1103e904110619d14c3"
+  },
+  "components": 44,
+  "pin_net_pairs": 165,
+  "u1_pin_audit": [
+    {
+      "pin": 1,
+      "net": "RF_CHIP",
+      "expected": "RF_CHIP",
+      "passed": true
+    },
+    {
+      "pin": 2,
+      "net": "V3A",
+      "expected": "V3A",
+      "passed": true
+    },
+    {
+      "pin": 3,
+      "net": "V3A",
+      "expected": "V3A",
+      "passed": true
+    },
+    {
+      "pin": 4,
+      "net": "CHIP_EN",
+      "expected": "CHIP_EN",
+      "passed": true
+    },
+    {
+      "pin": 5,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 6,
+      "net": "GPIO0",
+      "expected": "GPIO0",
+      "passed": true
+    },
+    {
+      "pin": 7,
+      "net": "GPIO1",
+      "expected": "GPIO1",
+      "passed": true
+    },
+    {
+      "pin": 8,
+      "net": "GPIO2",
+      "expected": "GPIO2",
+      "passed": true
+    },
+    {
+      "pin": 9,
+      "net": "GPIO3",
+      "expected": "GPIO3",
+      "passed": true
+    },
+    {
+      "pin": 10,
+      "net": "GPIO4",
+      "expected": "GPIO4",
+      "passed": true
+    },
+    {
+      "pin": 11,
+      "net": "GPIO5",
+      "expected": "GPIO5",
+      "passed": true
+    },
+    {
+      "pin": 12,
+      "net": "GPIO6",
+      "expected": "GPIO6",
+      "passed": true
+    },
+    {
+      "pin": 13,
+      "net": "GPIO7",
+      "expected": "GPIO7",
+      "passed": true
+    },
+    {
+      "pin": 14,
+      "net": "GPIO8",
+      "expected": "GPIO8",
+      "passed": true
+    },
+    {
+      "pin": 15,
+      "net": "GPIO9_BOOT",
+      "expected": "GPIO9_BOOT",
+      "passed": true
+    },
+    {
+      "pin": 16,
+      "net": "USB_D-",
+      "expected": "USB_D-",
+      "passed": true
+    },
+    {
+      "pin": 17,
+      "net": "USB_D+",
+      "expected": "USB_D+",
+      "passed": true
+    },
+    {
+      "pin": 18,
+      "net": "GPIO14",
+      "expected": "GPIO14",
+      "passed": true
+    },
+    {
+      "pin": 19,
+      "net": "GPIO15",
+      "expected": "GPIO15",
+      "passed": true
+    },
+    {
+      "pin": 20,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 21,
+      "net": "U0TXD_MCU",
+      "expected": "U0TXD_MCU",
+      "passed": true
+    },
+    {
+      "pin": 22,
+      "net": "U0RXD",
+      "expected": "U0RXD",
+      "passed": true
+    },
+    {
+      "pin": 23,
+      "net": "GPIO18",
+      "expected": "GPIO18",
+      "passed": true
+    },
+    {
+      "pin": 24,
+      "net": "GPIO19",
+      "expected": "GPIO19",
+      "passed": true
+    },
+    {
+      "pin": 25,
+      "net": "GPIO20",
+      "expected": "GPIO20",
+      "passed": true
+    },
+    {
+      "pin": 26,
+      "net": "GPIO21",
+      "expected": "GPIO21",
+      "passed": true
+    },
+    {
+      "pin": 27,
+      "net": "GPIO22",
+      "expected": "GPIO22",
+      "passed": true
+    },
+    {
+      "pin": 28,
+      "net": "GPIO23",
+      "expected": "GPIO23",
+      "passed": true
+    },
+    {
+      "pin": 29,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 30,
+      "net": "XTAL_N",
+      "expected": "XTAL_N",
+      "passed": true
+    },
+    {
+      "pin": 31,
+      "net": "XTAL_P",
+      "expected": "XTAL_P",
+      "passed": true
+    },
+    {
+      "pin": 32,
+      "net": "+3V3",
+      "expected": "+3V3",
+      "passed": true
+    },
+    {
+      "pin": 33,
+      "net": "GND",
+      "expected": "GND",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "All 33 FH4 pins match the QFN32 pin assignment",
+      "passed": true
+    },
+    {
+      "check": "U1 uses the unmodified official FH4 symbol",
+      "passed": true
+    },
+    {
+      "check": "Removed external flash circuit stays absent",
+      "passed": true
+    },
+    {
+      "check": "EN RC and reset switch are connected correctly",
+      "passed": true
+    },
+    {
+      "check": "BOOT and GPIO8 strap pullups are present",
+      "passed": true
+    },
+    {
+      "check": "USB polarity, both orientations and TVS channels match",
+      "passed": true
+    },
+    {
+      "check": "USB CC pulldowns are separate 5.1 kohm resistors",
+      "passed": true
+    },
+    {
+      "check": "LDO and USB blocking diode have the expected polarity",
+      "passed": true
+    },
+    {
+      "check": "UART RX and 499 ohm TX series resistor are connected",
+      "passed": true
+    },
+    {
+      "check": "Crystal 40 MHz, 12 pF pair, ground pins and XTAL_P series branch match",
+      "passed": true
+    },
+    {
+      "check": "RF uses only the requested three-component CLC match",
+      "passed": true
+    },
+    {
+      "check": "RGB diode direction and DIN routing match the selected circuit",
+      "passed": true
+    },
+    {
+      "check": "Both 12-pin headers match the current FH4 mapping",
+      "passed": true
+    },
+    {
+      "check": "Only expected unused pins are unconnected",
+      "passed": true
+    },
+    {
+      "check": "Main peripheral connections use visible wires",
+      "passed": true
+    },
+    {
+      "check": "KiCad schematic ERC",
+      "passed": true
+    }
+  ],
+  "core_connectivity_passed": true,
+  "erc_violations": 0,
+  "erc_existing_ignored_checks": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "schematic_wiring": {
+    "all_passed": true,
+    "connections": [
+      {
+        "from_pin": "C19.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C20.1",
+        "to_pin": "U1.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C11.1",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "L2.2",
+        "to_pin": "U1.2",
+        "connected": true
+      },
+      {
+        "from_pin": "C12.1",
+        "to_pin": "U1.5",
+        "connected": true
+      },
+      {
+        "from_pin": "C13.1",
+        "to_pin": "U1.20",
+        "connected": true
+      },
+      {
+        "from_pin": "C14.1",
+        "to_pin": "U1.29",
+        "connected": true
+      },
+      {
+        "from_pin": "C15.1",
+        "to_pin": "U1.32",
+        "connected": true
+      },
+      {
+        "from_pin": "R7.2",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "C21.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "SW1.1",
+        "to_pin": "U1.4",
+        "connected": true
+      },
+      {
+        "from_pin": "R8.2",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "SW2.1",
+        "to_pin": "U1.15",
+        "connected": true
+      },
+      {
+        "from_pin": "R9.2",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.1",
+        "to_pin": "R18.2",
+        "connected": true
+      },
+      {
+        "from_pin": "Y1.3",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R18.1",
+        "to_pin": "U1.31",
+        "connected": true
+      },
+      {
+        "from_pin": "C5.1",
+        "to_pin": "U1.30",
+        "connected": true
+      },
+      {
+        "from_pin": "R14.1",
+        "to_pin": "U1.21",
+        "connected": true
+      },
+      {
+        "from_pin": "D6.1",
+        "to_pin": "U1.14",
+        "connected": true
+      },
+      {
+        "from_pin": "R19.2",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.1",
+        "to_pin": "D6.2",
+        "connected": true
+      },
+      {
+        "from_pin": "R15.2",
+        "to_pin": "D2.3",
+        "connected": true
+      },
+      {
+        "from_pin": "C3.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.1",
+        "to_pin": "U1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "C2.1",
+        "connected": true
+      },
+      {
+        "from_pin": "L1.2",
+        "to_pin": "AE1.1",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.16",
+        "to_label": "USB_D-",
+        "connected": true
+      },
+      {
+        "from_pin": "U1.17",
+        "to_label": "USB_D+",
+        "connected": true
+      }
+    ],
+    "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
+  },
+  "expected_no_connects": [
+    "AE1.2",
+    "D2.1",
+    "J1.A8",
+    "J1.B8",
+    "U2.4"
+  ],
+  "findings": [
+    {
+      "id": "S1",
+      "category": "decoupling_reference_difference",
+      "refs": [
+        "C11",
+        "C19",
+        "C20",
+        "L2"
+      ],
+      "observation": "V3A has 1 uF + 10 uF + 10 uF but no local 100 nF after L2; both official QFN32 and Seeed reference show 100 nF after the filter",
+      "suggestion": "Evaluate changing C11 to 100 nF while retaining bulk capacitance; place close to U1 pins 2/3"
+    },
+    {
+      "id": "S2",
+      "category": "decoupling_reference_difference",
+      "refs": [
+        "C14",
+        "C15"
+      ],
+      "observation": "VDDA1/VDDA2 local decoupling is 100 nF + 100 nF, versus reference 1 uF + 10 nF",
+      "suggestion": "Evaluate C14=1 uF and C15=10 nF, placed near U1 pins 29/32"
+    },
+    {
+      "id": "S3",
+      "category": "rgb_low_level_margin_not_guaranteed",
+      "refs": [
+        "D2",
+        "D6",
+        "R19"
+      ],
+      "observation": "D2 referenced V1.3 datasheet specifies VIL max 0.7 V and VIH min 2.7 V at VDD=5 V. Diode driver DIN low is approximately GPIO VOL + diode VF",
+      "suggestion": "Confirm the exact purchased LED revision and low-level/waveform margins; the DevKit reference alone does not guarantee this LED input specification"
+    },
+    {
+      "id": "S4",
+      "category": "external_supply_function_limit",
+      "refs": [
+        "D2",
+        "D5",
+        "J3",
+        "R19"
+      ],
+      "observation": "External +5V on J3.11 powers U2, but D5 blocks it from the VBUS_USB rail used by D2 and its pullup",
+      "suggestion": "If RGB must work without USB VBUS, evaluate supplying D2, C25 and R19 from protected +5V"
+    },
+    {
+      "id": "S5",
+      "category": "bom_and_power_validation_pending",
+      "refs": [
+        "C8",
+        "C19",
+        "C20",
+        "C22",
+        "C23",
+        "L2",
+        "U2"
+      ],
+      "observation": "Bulk capacitors and L2 still have generic MPN placeholders; effective capacitance, inductor current rating and LDO heat budget remain unverified",
+      "suggestion": "Finalize manufacturer part numbers and DC-bias curves; calculate actual load and heat budget before fabrication"
+    },
+    {
+      "id": "S6",
+      "category": "rf_and_crystal_tuning_pending",
+      "refs": [
+        "C2",
+        "C3",
+        "L1",
+        "C4",
+        "C5",
+        "R18",
+        "Y1"
+      ],
+      "observation": "Three-part RF values are Seeed antenna-branch starting values. Crystal 12 pF pair assumes about 2 pF stray capacitance for CL=8 pF",
+      "suggestion": "Retain requested starting values for layout; verify RF tuning, crystal start and frequency after assembly"
+    }
+  ],
+  "note": "Connectivity checks do not certify analog margins, RF performance, or the unfinished PCB"
+}

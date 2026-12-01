@@ -1,5 +1,14 @@
 # 设计过程脚本
 
+当前 `verify_design.py` 核对 0.30 mm 钻孔、0.40 mm 铜盘、主控 3 × 3 接地孔、实际阻焊开窗和六个钢网开窗。双面盖油及常规塞油是本版工艺，历史盘中孔清单保留在旧版生产包里。[国内四层工艺与复核](../docs/JLC_FREE_4L_20261124.md)
+
+2026-09-20：`verify_design.py` 的 `nominal_thickness_mm` 改为读取实际 PCB 板厚，避免用户改成 1.6 mm 后报告仍写死 0.8；没有改变任何通过阈值。当前最新默认工艺、生产包及孔径试算结果见[过孔费用与板厚报告](../docs/VIA_SIZE_COST_REVIEW_20260920.md)。历史生成脚本的 0.8 mm 设定不可用于覆盖当前板。
+
+2026-09-19：`verify_design.py` 已按当前 U1.33 实际边界统计 MCU 地孔，并使用随 U1 平移的九个明确位置核对填孔盖铜；九孔数量和其他焊盘的孔边/阻焊要求保持严格。当前 layout 第一版 DRC 错误 0、警告 21、未连接 2，QA 44/54，交接 GPIO2 / GPIO8。见[本版说明](../docs/LAYOUT_V1_20260919.md)。本轮受控操作和日志在 `tmp/layout-v1-20260919/`，不是可覆盖用户后续编辑的一键生成流程。
+
+2026-09-12：`verify_design.py` 的 FH4 检查同时要求 U1 使用 `espressif-kicad-addon:ESP32-C6FH4`，并逐项比较原理图缓存与官方符号参考文件（仅忽略缓存名称的库前缀）。因此引脚位置、图形或定义被重画后会检查失败。见[官方符号核对记录](../output/official-fh4-symbol.json)。
+
+2026-09-11 当前 Rev B：`verify_design.py` 与 `verify_schematic_wiring.py` 已切换到 ESP32-C6FH4 的完整 QFN32 引脚、内置 Flash、三件 RF 匹配和 GPIO8/14 排针方案；电源网络中移除 VDD_SPI，孔距规则的中心焊盘例外改为 U1.33。当前 ERC 0、DRC 错误 0 / 丝印警告 1、未连接 0、一致性问题 0，QA 45/54。`build_pcb.py` 和 `redraw_schematic.py` 的历史 QFN40 主入口会拒绝重建 Rev B，避免恢复旧 Flash 或错误焊盘；辅助函数仍可用于受控操作。当前工程以根目录 KiCad 文件为准，见 [迁移说明](../docs/ESP32_C6FH4_MIGRATION.md)；以下轮次属于历史记录。
 2026-09-10 最新（仅原理图）：RGB 控制改为 GPIO8 / U1.14，与 J2.7 共用；U1.34 / GPIO21 标记不连接。实线检查与 RGB 拓扑检查同步到 GPIO8，重画模板也替换已删除的 U4 / C26 / R16 逻辑，保留二极管两侧的 R9 / R19。已按用户确认将 R9 改为 3.3 kΩ、R15 改为 0 Ω，R19 保持 10 kΩ；RGB 拓扑检查同时要求这三个官方阻值、R9 接 +3V3、J2.7 共用 GPIO8 及 GPIO21 已空置。新网表 ERC 0、实线检查全部通过；PCB 未改动，本轮未运行 PCB DRC / QA，旧报告不能作为新网表的一致性结论。设计清单和 BOM 按实际输入原理图修正已有的 J3 脚序、D2 封装字段偏差；没有重画或更改这些电路。见 [GPIO8 原理图记录](../output/rgb-gpio8-schematic.json)。
 
 最终可编辑工程是上一级目录中的 KiCad 文件；`output/` 仅保留最终交付和检查结果。

@@ -1,0 +1,310 @@
+{
+  "date": "2026-09-11",
+  "revision": "B",
+  "input_revision": "793966d Complete first PCB revision",
+  "input_backup": "tmp/c6fh4-migration/input",
+  "input_board_sha256": "130c5bdfc78dd4dcb882b9c648242febe346cbd86d418a7a3c781292cfcd896f",
+  "board_sha256": "0b7840d3401f3a6295c10645132239619f3613f3cefa85a347a956d78206409e",
+  "reference_pdf": "docs/XIAO-ESP32-C6_v1.0_SCH_PDF_24028.pdf",
+  "reference_url": "https://files.seeedstudio.com/wiki/SeeedStudio-XIAO-ESP32C6/XIAO-ESP32-C6_v1.0_SCH_PDF_24028.pdf",
+  "reference_pdf_sha256": "952f40eb92b722346d32faf1f93748004775fcc88b52694420cb185d9c89d7b4",
+  "mcu": {
+    "value": "ESP32-C6FH4",
+    "flash": "4 MB integrated",
+    "symbol": "espressif-kicad-addon:ESP32-C6FH4",
+    "footprint": "Pico:QFN32_ESP32_C6FH4",
+    "symbol_source": "Installed official Espressif KiCad add-on, exact unmodified ESP32-C6FH4 definition",
+    "footprint_source": "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.6x3.6mm",
+    "physical_footprint_geometry": "Standard KiCad QFN32 land pattern retained; pin-1 silk moved to Fab",
+    "preview_model": "libs/preview_models/ESP32-C6FH4-preview.wrl"
+  },
+  "rf_matching_chip_to_antenna": {
+    "C3": "2.2pF shunt to GND",
+    "L1": "3.0nH series",
+    "C2": "2.4pF shunt to GND"
+  },
+  "removed_refs": [
+    "C16",
+    "C17",
+    "C18",
+    "C6",
+    "C7",
+    "D1",
+    "L3",
+    "R1",
+    "R17",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "U3"
+  ],
+  "components_before": 59,
+  "components_after": 44,
+  "populated_after": 44,
+  "external_flash_removed": [
+    "U3",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R17",
+    "C6",
+    "C7"
+  ],
+  "extra_rf_positions_removed": [
+    "C16",
+    "L3",
+    "C17",
+    "R6",
+    "C18",
+    "D1"
+  ],
+  "header_changes": {
+    "J2.9": "GPIO10 -> GPIO8 (shared with RGB)",
+    "J2.10": "GPIO11 -> GPIO14"
+  },
+  "header_silkscreen": [
+    {
+      "ref": "J2",
+      "pin": "1",
+      "net": "GPIO1",
+      "before": "2",
+      "after": "1"
+    },
+    {
+      "ref": "J2",
+      "pin": "2",
+      "net": "GPIO2",
+      "before": "3",
+      "after": "2"
+    },
+    {
+      "ref": "J2",
+      "pin": "3",
+      "net": "GPIO3",
+      "before": "4",
+      "after": "3"
+    },
+    {
+      "ref": "J2",
+      "pin": "4",
+      "net": "GPIO4",
+      "before": "5",
+      "after": "4"
+    },
+    {
+      "ref": "J2",
+      "pin": "5",
+      "net": "GPIO5",
+      "before": "6",
+      "after": "5"
+    },
+    {
+      "ref": "J2",
+      "pin": "6",
+      "net": "GPIO6",
+      "before": "7",
+      "after": "6"
+    },
+    {
+      "ref": "J2",
+      "pin": "7",
+      "net": "GPIO7",
+      "before": "8",
+      "after": "7"
+    },
+    {
+      "ref": "J2",
+      "pin": "8",
+      "net": "GPIO9_BOOT",
+      "before": "9",
+      "after": "9"
+    },
+    {
+      "ref": "J2",
+      "pin": "9",
+      "net": "GPIO8",
+      "before": "8",
+      "after": "8"
+    },
+    {
+      "ref": "J2",
+      "pin": "10",
+      "net": "GPIO14",
+      "before": "14",
+      "after": "14"
+    },
+    {
+      "ref": "J2",
+      "pin": "11",
+      "net": "+3V3",
+      "before": "3V3",
+      "after": "3V3"
+    },
+    {
+      "ref": "J2",
+      "pin": "12",
+      "net": "GND",
+      "before": "G",
+      "after": "G"
+    },
+    {
+      "ref": "J3",
+      "pin": "1",
+      "net": "GPIO0",
+      "before": "1",
+      "after": "0"
+    },
+    {
+      "ref": "J3",
+      "pin": "2",
+      "net": "GPIO23",
+      "before": "0",
+      "after": "23"
+    },
+    {
+      "ref": "J3",
+      "pin": "3",
+      "net": "GPIO22",
+      "before": "15",
+      "after": "22"
+    },
+    {
+      "ref": "J3",
+      "pin": "4",
+      "net": "GPIO21",
+      "before": "TX",
+      "after": "21"
+    },
+    {
+      "ref": "J3",
+      "pin": "5",
+      "net": "GPIO20",
+      "before": "RX",
+      "after": "20"
+    },
+    {
+      "ref": "J3",
+      "pin": "6",
+      "net": "GPIO19",
+      "before": "18",
+      "after": "19"
+    },
+    {
+      "ref": "J3",
+      "pin": "7",
+      "net": "GPIO18",
+      "before": "19",
+      "after": "18"
+    },
+    {
+      "ref": "J3",
+      "pin": "8",
+      "net": "U0TXD",
+      "before": "20",
+      "after": "TX"
+    },
+    {
+      "ref": "J3",
+      "pin": "9",
+      "net": "U0RXD",
+      "before": "22",
+      "after": "RX"
+    },
+    {
+      "ref": "J3",
+      "pin": "10",
+      "net": "GPIO15",
+      "before": "23",
+      "after": "15"
+    },
+    {
+      "ref": "J3",
+      "pin": "11",
+      "net": "+5V",
+      "before": "5V",
+      "after": "5V"
+    },
+    {
+      "ref": "J3",
+      "pin": "12",
+      "net": "GND",
+      "before": "G",
+      "after": "G"
+    }
+  ],
+  "board_dimensions_mm": [
+    18,
+    29
+  ],
+  "all_retained_component_positions_unchanged": true,
+  "ground_reference": "In1.Cu remains GND; RF and crystal stay on F.Cu; USB uses F.Cu/B.Cu with two transitions per net",
+  "ground_fix": "Added a 0.30/0.15 mm tented ground stitch near C11; ordinary vias explicitly tented on both sides",
+  "erc_violations": 0,
+  "drc_errors": 0,
+  "drc_warnings": 1,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "qa_passed": 45,
+  "qa_total": 54,
+  "qa_failed_checks": [
+    "At least nine ground vias under the MCU EPAD",
+    "Codex and personal logos are native graphics on front and back silkscreen respectively",
+    "Both logos keep at least 0.25 mm from the board edge",
+    "Antenna-to-crystal body gap meets the 8.5 mm project target",
+    "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
+    "Crystal underside excludes routing and pads on the back and both inner layers",
+    "Crystal and load-capacitor ground pads have a ground via within 1 mm",
+    "Only the nine MCU filled/capped thermal vias remain in SMD pads",
+    "KiCad DRC has no violations"
+  ],
+  "new_failed_checks": [],
+  "usb_path_lengths": {
+    "A": {
+      "D+_mm": 24.0607,
+      "D-_mm": 25.0987,
+      "skew_mm": 1.038
+    },
+    "B": {
+      "D+_mm": 23.2247,
+      "D-_mm": 22.1673,
+      "skew_mm": 1.0574
+    }
+  },
+  "vias_after": 85,
+  "limitations": [
+    "RF values are reference starting values; this board uses a different antenna/layout and needs physical RF tuning.",
+    "Nine historical QA failures remain; only seven of nine required thermal vias are present.",
+    "No physical, radio, power or manufacturing validation was performed."
+  ],
+  "historical_outputs": "Rev A comparison and synchronization reports remain historical. The top/bottom 3D previews now show Rev B.",
+  "evidence_sha256": {
+    "netlist.xml": "7aad2a8d9048a8c1d17bb64a5790f3b45f4b672f64f7261361c223f3e3498f06",
+    "erc.json": "904803c40925213fdc4e999896cb3592195c074d5fd4b9931892d7bf13cb8b88",
+    "drc-final.json": "bda3ce575183e362947291e8b7e4f3d899766a62294b54f49a76373a8b2ceaf6",
+    "qa.json": "eab9272d5ef559b6bf0ebc787c9bf6ec749633fc3eda3ca7c673673084fb761a",
+    "placement.csv": "58ed5821624aa81b78e9ca83f9a04884839ca7c6210813c87e2e79f1f5abab8d",
+    "bom.csv": "b862da950a8a12554a1e710e458402d54be298e1be7085d62e695ec73ecb072a"
+  },
+  "standard_footprint_pad_geometry_verified": true,
+  "reference_symbol_pin_types_verified": true,
+  "preview_3d": {
+    "board_sha256": "0b7840d3401f3a6295c10645132239619f3613f3cefa85a347a956d78206409e",
+    "model_kind": "Nominal package illustrations, not exact manufacturing/optical models",
+    "source_geometry_unchanged": true,
+    "all_44_model_files_resolve": true,
+    "files_sha256": {
+      "board-3d-top.png": "159305fb5902054760152b5eab5562cf2160302978f545265609d3489dbe5e2d",
+      "board-3d-bottom.png": "6b84bccbe3cea1cbaa544d69f65cc926be454fd808ef1a32b63c9261f96422ac"
+    },
+    "model_files_sha256": {
+      "libs/preview_models/ESP32-C6FH4-preview.wrl": "a978b6d1ec6c7b0b0af3a6479f6dc63d8860c130dff6db97b144c697a7a0f163",
+      "libs/preview_models/WS2812B-2020-preview.wrl": "34203079ffbf8fcab2cd2c042b2688a0bcbb407abf9b8181aa2f605a6dce53f6"
+    },
+    "source_notes": "libs/preview_models/README.md"
+  },
+  "official_symbol_update": "output/official-fh4-symbol.json"
+}

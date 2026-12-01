@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-20",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "57b9e4af1a0bc16ef15461600ab0bbed13079ff4dcc3899046e04a296230ddb8",
+    "esp32-c6-pico.kicad_pro": "5c880dab4da0ece03765467ea11c528f81dcb35b92c0dde2cd7a65c53cc66ee7",
+    "esp32-c6-pico.kicad_dru": "60ec40821b669d81f20921ec4a13e98766b9698aad04769afcf9bfd15fad83ce",
+    "esp32-c6-pico.kicad_sch": "ba287d4f6b0f573e83eb23d372ca187563359e8aec2dec6a9c366ab84197c101",
+    "power-io.kicad_sch": "75e9bc624c51fd422e624ac4e0ce8cde347a4bd411f1ca9d1e2a935bb974f606",
+    "design-spec.json": "3d3d516731ce106367a00f7744a75c056ea51413ba0582566d74c82f99ef0b65",
+    "fp-lib-table": "c453e6c87d74f2953b150cc6320d18c8f84fd7f7880b1450b3026583c3dddaa7",
+    "sym-lib-table": "27d5e70264295df35814fdb3ffd4b7c31b118eabf2e07b7121386c737c7d9864"
+  },
+  "zip_sha256": "39649eba53bbfaa536c552aafafd94475e9887c888ba7d451a7c580b597a8a32",
+  "zip_bytes": 255226,
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "3196274878bff5af281b8f91fe6eacd089521b5891a02deccb6a80d239da40cc",
+    "output/esp32-c6-pico-B_Cu.gbl": "2db2e9567a53f5651cb4b37388b8eed764d1741d4dd0639ee81f80acc8a9f8dc",
+    "output/esp32-c6-pico-B_Mask.gbs": "b0997ee928db8a0e41e5aaa61fe90df58bc1428a937c729690690d85fcf920e6",
+    "output/esp32-c6-pico-B_Paste.gbp": "b1e861787844bd14d6d9b64100edea4441557196ba04d179f13dbc5317c78d9b",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "8e2edca26935cd8624b05ed23911b6bdd203827aaf189e33dfcd3088a0271014",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "fd1d02016f9874406c6b32b5e700b0162920abb3ba04ad783d6f767ac153c3cd",
+    "output/esp32-c6-pico-F_Cu.gtl": "0a72a457d59fc257a57e1f315e8977be5ad2c6d0cffdf532622945532567aa98",
+    "output/esp32-c6-pico-F_Mask.gts": "d8fe89ea0c19aa4b995649b4c2707c3ccf9e6cb72216d5ccc2171f48e13ebea7",
+    "output/esp32-c6-pico-F_Paste.gtp": "932f5b455a5d462765b5b2afab82d5e27cb57f935c71093b1e14365f2688bb41",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "8f396d57898c8df3c8e529bd38eabd37a95a86bb803fe7e809e87f3cc21fb777",
+    "output/esp32-c6-pico-In1_Cu.g1": "a4a0980729418deaed97a47806f0cb4d918e2d53e0f58c586895b526d6c7e712",
+    "output/esp32-c6-pico-In2_Cu.g2": "a218c456b125f7586e8b0e5930b2375e77e139e4d11da373d9a90ed5f3a00a4f",
+    "output/esp32-c6-pico-job.gbrjob": "a2f1e5d2c08bf06f23e447c67f200614e3174e9577e9adf72b9b4dba727aed0a",
+    "output/esp32-c6-pico-NPTH.drl": "01f419df1ae0964045d5a88ee3a0e6ad0957ceb4742ab1b07c3a7ed668536786",
+    "output/esp32-c6-pico-PTH.drl": "3bae4e4f47b9111a467941a143e9630d107356c7f0342292a22e6a6191b6818c",
+    "VIPPO_MAP.png": "56442200035baabd11965121dfa0e0b48bb049ec5e6fa5bc0b4ad7146270872e"
+  },
+  "board_thickness_mm": 1.6,
+  "surface_finish": "Leaded HASL / 有铅喷锡",
+  "factory_standard_stackup": true,
+  "custom_impedance_control": false,
+  "job_metadata_adjustments": [
+    "Size corrected to 18 x 28 mm edge centerlines",
+    "ImpedanceControlled=false",
+    "Illustrative MaterialStackup omitted; use factory standard 1.6 mm stack-up"
+  ],
+  "all_13_gerber_drill_geometries_equal_to_previous_verified_release": true,
+  "minimum_via_drill_mm": 0.15,
+  "via_sizes_unchanged": true,
+  "native_erc_violations": 0,
+  "native_drc_violations": 0,
+  "unconnected": 0,
+  "schematic_parity": 0,
+  "legacy_qa": "37/54; original 17 failures retained",
+  "open_cam_items": [
+    "9 resin-filled/copper-capped MCU vias",
+    "2 USB NPTH-to-pad interfaces, about 0.1944 mm"
+  ]
+}

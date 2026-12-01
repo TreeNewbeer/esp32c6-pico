@@ -1,4 +1,47 @@
-# ESP32-C6 Pico · Rev A
+# ESP32-C6FH4 Pico · Rev B
+
+**当前排针的方焊盘位于 USB 端的两个 GND 脚。** 天线端 J2.1（GPIO1）与 J3.1（GPIO0）均为圆形。左上 J2.1 到相邻 +3V3 正面走线的最小铜边净距由 0.115 mm 增至 0.197 mm。根工程、项目封装和生产包已同步。[新版裸板 ZIP](output/production/esp32-c6-pico_RevB_JLC_20261124_header_gnd_square.zip) · [焊盘与间距放大图](output/header-pad-clearance.png) · [正反面实印预览](output/silkscreen-front-back.png)
+
+**U1 已向右移动 0.30 mm 至 (109.90, 118.35) mm。** C10 中心高度处到 U1 的水平庭院净距从 0.593 增至 0.893 mm，C10 焊盘铜边到最近过孔孔边从 0.230 增至 0.530 mm。共 75 个 0.30 mm 钻孔 / 0.40 mm 铜盘，采用嘉立创国内四层 1.6 mm、绿油白字、OSP 常规塞油工艺。[此前主控右移版 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_u1_right_030.zip) · [前后对比](output/u1-right-comparison.png) · [复核记录](docs/U1_RIGHT_030_20261124.md)
+
+**2026-11-24 简洁丝印版。** 背面顶部居中印有 C6 PICO REV B，两侧是 24 个排针功能标号，USB 标在底部接口旁。正面保留 RST、BOOT、两枚 Logo 和封装方向标记。焊接时可在独立定位图上查到全部 29 个阻容的位号、位置和值。[板名位置对比](output/silkscreen-title-comparison.png) · [正反面截图](output/silkscreen-front-back.png) · [高清焊接图](output/hand-solder-rc-map.png)
+
+板框为 18 × 28 mm，天线位于左侧，与晶振本体净距 5.26 mm。GPIO8 经 SN74LV1T34 驱动灯珠。此前制板包指定 JLC04161H-2116 四层、1.6 mm、有铅喷锡和 MCU 九孔填孔盖铜。ERC、DRC、未连接及原理图一致性均为 0，独立 QA 通过 49/60。四层铜图和钻孔与左置天线版逐字节一致。[可编辑工程](esp32-c6-pico.kicad_pro) · [电气及射频复核](docs/PREFLIGHT_ANTENNA_LEFT_20261124.md) · [本轮改孔前的裸板 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_back_title_top.zip) · [制板校验清单](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_back_title_top.manifest.json)
+
+同日此前的右置天线版将排针字高改为 0.85 mm，并按 0.20 mm 孔距补充复核。当时发现的去耦、RGB 和 USB 定位孔问题保留在原始记录中。[此前复核](docs/PROJECT_REVIEW_20261124.md) · [此前制板包](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261124_silk_review.zip)
+
+11 月 23 日的第一版焊接丝印将排针标号缩至 0.90 mm，并将 R10 移动 0.875 mm、手工接回 CC1 和 GND。[当时的截图](output/silkscreen-front-back-20261123.png) · [当时的制板包](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261123_header_RC.zip)
+
+**2026-11-23 手工旋转布局。** 从正面看，U1 逆时针转 45°，AE1 转 180°，馈电端现在朝左。U1 到 L1、L1 到 AE1 的顶层主线在同一条直线上。两段铜线分别由 1.1707、5.7326 mm 变为 1.3102、1.9800 mm，合计 **6.9033 → 3.2902 mm，缩短 52.34%**。长度按焊盘中心计，匹配电感本体和两条电容支路单列。[可编辑 PCB](esp32-c6-pico.kicad_pcb) · [前后对比图](output/rf-rotation-comparison.png) · [正面 3D](output/board-3d-top.png)
+
+板框仍为 18 × 28 mm。晶振、两颗负载电容和晶振禁布区保留原位，天线与晶振本体间距为 3.65 mm。晶振网络总铜线长度由 11.96 mm 增至 14.26 mm。67 个过孔均为 0.15 mm 钻孔、0.30 mm 铜盘。射频匹配及样板性能待实测。
+
+板头的奥特曼和 Codex 均印在正面。Codex 位于奥特曼右侧，两组图形外框水平净距为 1.385 mm。完成两枚图案避让时，独立 QA 通过 40/55 项。[图案修正前后截图](output/logo-spacing-comparison.png) · [当时的裸板 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261123_45deg_logo.zip)
+
+**2026-11-23 旋转前版本。** 当时的 63 个过孔均为 0.15 mm 钻孔、0.30 mm 铜盘。在当时布局上补了一段 1.00 mm 的 V3A 电源线和两个接地过孔。ERC、工程 DRC、未连接及原理图一致性问题均为 0，独立 QA 通过 36/54 项。[当时的裸板 ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20261123_015via.zip)
+
+2026-09-20 历史版本按用户要求改为 **1.6 mm＋有铅喷锡**。该次变更保留器件、铜图和钻孔几何，原生 ERC/DRC/未连接/一致性均 0，原始 QA 37/54。0.30 mm 免费孔径档在隔离副本中测试仍有大量间距错误，该版最小孔径为 0.15 mm。九孔填孔盖铜及 USB 孔距须经 CAM 确认。以下 0.8 mm 包为历史方案。[当时的 JLC ZIP](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260920_1p6_HASL.zip) · [过孔费用评估及 65 孔清单](docs/VIA_SIZE_COST_REVIEW_20260920.md)
+
+2026-09-19 下单选项更新：按控制成本的偏好提供 [0.8 mm 无铅喷锡版 ZIP（归档）](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260919_LFHASL.zip)。沉金为可选项；新包仅更新表面处理说明与 job 元数据，所有铜图/钻孔与审查版本相同，九孔填孔盖铜和 USB 孔距 CAM 确认要求保留。原沉金 ZIP 保留，最终费用以下单报价为准。
+
+2026-09-19 裸板生产前 review 已完成：[JLC 上传 ZIP（归档）](output/archive/pcb-releases/esp32-c6-pico_RevB_JLC_20260919.zip)、[审查与下单说明](docs/PREPRODUCTION_REVIEW_20260919.md)。当前 ERC / DRC 错误与警告 / 未连接 / 原理图一致性均为 0，旧 QA 为 37/54，差异已逐项解释。保留全部器件位置，仅过孔/短线最大 0.04 mm 避让，并修正 GPIO8/9 丝印、增大功能文字。**投产前须确认 MCU 九孔填孔盖铜及 USB 两处 0.1944 mm 孔到焊盘间距**；RF、RGB 电平和热等性能仍待实板验证。本包为 4 层、0.8 mm、18 × 28 mm 裸板，不包含代贴订单；以下为历史记录。
+
+2026-09-19 最新：已在用户完成的单面布局上微调解决 DRC，**ERC 0、DRC 错误 0 / 警告 0、未连接 0、原理图一致性问题 0**。仅 C23 / C25 / D4 分别移动 0.05 / 0.10 / 0.25 mm，其余器件位置保持，修整局部线路、过孔和丝印；原理图、规则及禁布区未改。独立 QA **37/54，无新增失败**，剩余输入已有检查差异详见[修复说明](docs/DRC_MICRO_FIX_20260919.md)和[记录](output/drc-micro-fix-20260919.json)。[当前正面](output/pcb-front.png) / [第三层](output/pcb-in2.png)与装配坐标已更新，旧 3D 图仍为历史状态。下方内容为此前轮次记录。
+
+2026-09-19 最新手动布局调整：在用户继续编辑的 PCB 上，顶边下移 0.50 mm 至 Y=110.00、底边扩展至 Y=138.00 mm，板框仍为 18 × 28 mm；USB J1 整体下移 0.50 mm 至 (110.00, 134.725) mm，并仅修整接口局部连接。其余器件、电路与天线禁布区保留用户状态，未覆铜、未运行 DRC / QA。见[修改记录](output/outline-usb-down-05.json)与[当前预览](output/outline-usb-down-05-front.png)。下方第一版的检查数字和图表为此前快照。
+
+2026-09-19：已完成保持主体布局的 **layout 第一版**，根目录 PCB 可继续编辑。仅微调 R14、C13、D2，排针信号优先第三层，主控及电源扇出、射频/晶振连接和地岛已处理。按用户约定保留 **GPIO2、GPIO8 两处断点**交接；**ERC 0、DRC 错误 0 / 警告 21、未连接 2、一致性 0，QA 44/54**。见[交接说明](docs/LAYOUT_V1_20260919.md)、[断点定位](output/layout-v1-pending.png)、[正面](output/pcb-front.png)和[第三层](output/pcb-in2.png)。当前 18 × 28 mm 板框及两列排针位置保持输入，二维图与坐标已更新，3D 图仍为历史预览。以下均为此前轮次记录。
+
+2026-09-13 最新板框为 **18 × 28 mm**，已按用户纠正改为从天线端收短：底边恢复 Y=137.50 mm，上边改为 Y=109.50 mm，AE1、天线铜箔、相关禁布区及板头图形下移 1 mm。底部排针铜环已恢复在板内，其余器件与走线未移动，未覆铜、未跑 DRC；新禁布区内的旧过孔/残线留待重布局。见[板框记录](output/outline-18x28.json)和[当前预览](output/outline-18x28-front.png)。下列 18 × 29 mm 及相关预览、生产坐标均为此前记录。
+
+2026-09-13：上方器件组再下移 1.00 mm，清理相关旧线并清空旧填铜，等待用户重新布局；未覆铜、未跑 PCB DRC / QA。两页原理图未改，新 ERC 0、16 项连接核对通过；模拟电源去耦、RGB 电平裕量及外部供电行为等问题见[本次复核](docs/ESP32_C6FH4_SCHEMATIC_REVIEW_20260913.md)。[布局预览](output/layout-down-1mm-front.png) / [移动记录](output/layout-down-1mm.json)。下列 PCB 检查、坐标与 3D 图均为此前状态。
+
+2026-09-12 手动布局调整：已解锁 7 个过孔，并将 U1 与上方阻容、电感整体下移 0.50 mm，便于用户继续布线。走线及过孔位置未移动，未运行 DRC / QA；下列检查结果、坐标及 PCB 预览为此次移动前记录。见[调整记录](output/manual-layout-adjustment.json)。
+
+2026-09-12：U1 已换成 **`espressif-kicad-addon:ESP32-C6FH4` 官方原始符号**，外围连线按官方引脚位置排版；电气网表、PCB 和第二页电路保持不变。ERC 0，PCB 一致性 0。见[原理图预览](output/schematic/esp32-c6-pico.png)与[核对记录](output/official-fh4-symbol.json)。
+
+Rev B [正面 3D](output/board-3d-top.png) 和 [背面 3D](output/board-3d-bottom.png) 已刷新，U1 / D2 的缺失模型已由[项目内标称尺寸示意模型](libs/preview_models/README.md)补齐；模型用于装配位置预览。以下旧版本段落中的“旧 3D 图”说明保留为历史描述。
+2026-09-11 当前版本：主控已改为 **ESP32-C6FH4 / QFN32，内置 4 MB Flash**；外置 Flash、相关串阻/去耦及多余 RF 器件已删除，器件位 **59 → 44**。匹配采用 Seeed XIAO 板载天线支路的芯片侧 2.2 pF / 串联 3.0 nH / 天线侧 2.4 pF，仍需在本板实测调谐。J2.9 / J2.10 改为 GPIO8（与 RGB 共用）/ GPIO14，背面功能丝印已按当前网表校正。板框保持 18 × 29 mm，其余器件位置、USB/按键居中和 D2 位号隐藏保持。**ERC 0、DRC 错误 0 / 既有丝印警告 1、未连接 0、一致性问题 0；QA 45/54，无新增失败项。** 详见 [Rev B 改造说明](docs/ESP32_C6FH4_MIGRATION.md)、[检查记录](output/c6fh4-migration.json) 和 [背面对比](output/c6fh4-back-comparison.png)。以下 Rev A 轮次及旧 3D 图均为历史记录，器件和引脚以 Rev B 说明、当前原理图和 BOM 为准。
 
 2026-09-11 第一版 PCB 提交快照：保留用户在居中后对 R19、R15、局部短线及图形的继续调整；R19 / R15 当前坐标为 (115.70, 120.40) / (115.70, 122.36) mm。已重新填铜并同步贴装坐标、二维预览和报告，**ERC 0、DRC 错误 0 / 丝印警告 1、未连接 0、一致性问题 0，QA 39/53**。见 [当前提交记录](output/first-pcb-revision.json)。以下居中对比及旧 3D 图保留为历史记录。
 

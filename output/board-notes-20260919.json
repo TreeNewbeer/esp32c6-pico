@@ -1,0 +1,74 @@
+{
+  "date": "2026-09-19T18:08:44+08:00",
+  "backup": "tmp/board-notes-20260919-180843/original/esp32-c6-pico.kicad_pcb",
+  "changes": [
+    {
+      "uuid": "57785fdf-7c47-4523-85b7-dee700798eb5",
+      "before": "RFANT5220110A0T: 18 x 28 mm board, antenna on right; 18 x 3.8 mm no-pour region; RF validation required.",
+      "after": "ANTENNA: RFANT5220110A0T; copper/keepouts per PCB.\nNo-pour rule: 18 x 3.30 mm total; 18 x 2.80 mm on board.\nRF matching and hardware validation pending.",
+      "position_mm": [
+        101,
+        106
+      ],
+      "size_mm": 0.5,
+      "bounds_mm": [
+        [
+          101.0,
+          105.87675
+        ],
+        [
+          124.601183,
+          108.334944
+        ]
+      ]
+    },
+    {
+      "uuid": "a3ece86b-7c13-4922-83dc-145e01bb2aee",
+      "before": "18 x 29 mm | 4 layers | 0.8 mm nominal | 0.20 mm drilled vias",
+      "after": "ESP32-C6FH4 PICO | REV B - PCB NOTES",
+      "position_mm": [
+        101,
+        140.5
+      ],
+      "size_mm": 0.65,
+      "bounds_mm": [
+        [
+          101.0,
+          140.3232
+        ],
+        [
+          122.926667,
+          141.54
+        ]
+      ]
+    },
+    {
+      "uuid": "ae61dbc5-e9eb-4a76-86c4-3cfd0be52312",
+      "before": "L1 signal / L2 solid GND / L3 power+GND / L4 signal+GND. Fab to confirm 50R RF / 90R USB.",
+      "after": "PCB: 18 x 28 mm; 4 layers; 0.80 mm nominal thickness.\nAssembly: SMT on F.Cu; J2/J3 headers fitted from B.Cu.\nF.Cu: signal/GND; In1.Cu: GND reference.\nIn2.Cu: header signals/power/GND; B.Cu: signal/GND.\nTracks: signal 0.15 mm; non-GND power 0.20 mm.\nVia drill/pad: 0.15/0.30 mm and 0.20/0.45 mm.\nU1 EP: 9 filled + copper-capped vias; others tented F+B.\nTargets: RF 50 ohm / USB 90 ohm diff; confirm fab stackup.\nRF tuning and hardware validation pending.",
+      "position_mm": [
+        101,
+        142
+      ],
+      "size_mm": 0.5,
+      "bounds_mm": [
+        [
+          101.0,
+          141.87675
+        ],
+        [
+          124.910706,
+          149.164776
+        ]
+      ]
+    }
+  ],
+  "layer": "User.Drawings",
+  "all_other_board_bytes_preserved": true,
+  "source_sha256": "3c7097683ae7b2b7c185d3e53d24d0eb3c3e4b25a3c4a688b23a3325ca2abdb0",
+  "board_sha256": "b38a79ebeaec1a253924935bb4b342e8b310427c7c1a1c6b709898ad1d79bb97",
+  "copper_refilled": false,
+  "drc_run": false,
+  "qa_run": false,
+  "validation": "Only the three non-fabrication drawing-note blocks changed; all copper, footprints, zones, board edges and fabrication data are unchanged."
+}

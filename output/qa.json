@@ -29,21 +29,25 @@
       "detail": []
     },
     {
-      "check": "Flash uses the 150 mil SOIC-8 pinout without an exposed pad",
+      "check": "ESP32-C6FH4 uses QFN32 with integrated 4 MB flash and no external flash circuit",
+      "passed": false,
+      "detail": {
+        "symbol": "espressif-kicad-addon:ESP32-C6FH4",
+        "unmodified_official_symbol": false
+      }
+    },
+    {
+      "check": "QFN32 header alternatives use GPIO8 and GPIO14; GPIO10/11 are absent",
       "passed": true,
       "detail": null
     },
     {
-      "check": "WS2812B data is level shifted by the diode and 5 V pull-up without the removed buffer",
-      "passed": false,
+      "check": "GPIO8 drives the WS2812B through a powered and bypassed TI push-pull translator",
+      "passed": true,
       "detail": {
-        "D6": "GPIO8",
-        "pull_up": "VBUS_USB",
+        "U5_input": "GPIO8",
+        "pull_up": "+5V",
         "data_node": [
-          [
-            "D6",
-            "2"
-          ],
           [
             "R15",
             "1"
@@ -51,6 +55,10 @@
           [
             "R19",
             "2"
+          ],
+          [
+            "U5",
+            "4"
           ]
         ]
       }
@@ -61,14 +69,42 @@
       "detail": null
     },
     {
+      "check": "USB locating holes retain the 0.65 mm drill and clear the four fixed ground contact numbers",
+      "passed": true,
+      "detail": {
+        "A1": 0.234016,
+        "A12": 0.234016,
+        "B1": 0.234016,
+        "B12": 0.234016
+      }
+    },
+    {
       "check": "PCB values and schematic instance fields match the netlist",
       "passed": true,
       "detail": []
     },
     {
-      "check": "Six RF resistors/capacitors remain 0201; all 34 non-RF resistors/capacitors are 0402",
+      "check": "Both RF capacitors remain 0201; all 27 non-RF resistors/capacitors are 0402",
       "passed": true,
       "detail": []
+    },
+    {
+      "check": "QFN32 analog decoupling and local reservoir capacitors match the selected values and rails",
+      "passed": true,
+      "detail": {
+        "C11": [
+          "100nF",
+          "V3A"
+        ],
+        "C14": [
+          "1uF",
+          "+3V3"
+        ],
+        "C15": [
+          "10nF",
+          "+3V3"
+        ]
+      }
     },
     {
       "check": "XTAL_P uses a populated 0R resistor matching the WROOM module reference",
@@ -108,17 +144,17 @@
           },
           {
             "from_pin": "C13.1",
-            "to_pin": "U1.28",
+            "to_pin": "U1.20",
             "connected": true
           },
           {
             "from_pin": "C14.1",
-            "to_pin": "U1.37",
+            "to_pin": "U1.29",
             "connected": true
           },
           {
             "from_pin": "C15.1",
-            "to_pin": "U1.40",
+            "to_pin": "U1.32",
             "connected": true
           },
           {
@@ -152,63 +188,58 @@
             "connected": true
           },
           {
-            "from_pin": "C7.1",
-            "to_pin": "U1.23",
-            "connected": true
-          },
-          {
-            "from_pin": "U3.8",
-            "to_pin": "U1.23",
-            "connected": true
-          },
-          {
-            "from_pin": "C6.1",
-            "to_pin": "U3.8",
-            "connected": true
-          },
-          {
             "from_pin": "Y1.1",
             "to_pin": "R18.2",
             "connected": true
           },
           {
             "from_pin": "Y1.3",
-            "to_pin": "U1.38",
+            "to_pin": "U1.30",
             "connected": true
           },
           {
             "from_pin": "R18.1",
-            "to_pin": "U1.39",
+            "to_pin": "U1.31",
             "connected": true
           },
           {
             "from_pin": "C5.1",
-            "to_pin": "U1.38",
+            "to_pin": "U1.30",
             "connected": true
           },
           {
             "from_pin": "R14.1",
-            "to_pin": "U1.29",
+            "to_pin": "U1.21",
             "connected": true
           },
           {
-            "from_pin": "D6.1",
+            "from_pin": "U5.2",
             "to_pin": "U1.14",
             "connected": true
           },
           {
             "from_pin": "R19.2",
-            "to_pin": "D6.2",
+            "to_pin": "U5.4",
             "connected": true
           },
           {
             "from_pin": "R15.1",
-            "to_pin": "D6.2",
+            "to_pin": "U5.4",
             "connected": true
           },
           {
             "from_pin": "R15.2",
             "to_pin": "D2.3",
+            "connected": true
+          },
+          {
+            "from_pin": "U5.5",
+            "to_pin": "C26.1",
+            "connected": true
+          },
+          {
+            "from_pin": "U5.5",
+            "to_pin": "D2.4",
             "connected": true
           },
           {
@@ -222,72 +253,22 @@
             "connected": true
           },
           {
-            "from_pin": "R17.1",
-            "to_pin": "U1.20",
+            "from_pin": "L1.2",
+            "to_pin": "C2.1",
             "connected": true
           },
           {
-            "from_pin": "R17.2",
-            "to_pin": "U3.1",
+            "from_pin": "L1.2",
+            "to_pin": "AE1.1",
             "connected": true
           },
           {
-            "from_pin": "R1.1",
-            "to_pin": "U1.21",
-            "connected": true
-          },
-          {
-            "from_pin": "R1.2",
-            "to_pin": "U3.2",
-            "connected": true
-          },
-          {
-            "from_pin": "R2.1",
-            "to_pin": "U1.22",
-            "connected": true
-          },
-          {
-            "from_pin": "R2.2",
-            "to_pin": "U3.3",
-            "connected": true
-          },
-          {
-            "from_pin": "R3.1",
-            "to_pin": "U1.24",
-            "connected": true
-          },
-          {
-            "from_pin": "R3.2",
-            "to_pin": "U3.7",
-            "connected": true
-          },
-          {
-            "from_pin": "R4.1",
-            "to_pin": "U1.25",
-            "connected": true
-          },
-          {
-            "from_pin": "R4.2",
-            "to_pin": "U3.6",
-            "connected": true
-          },
-          {
-            "from_pin": "R5.1",
-            "to_pin": "U1.26",
-            "connected": true
-          },
-          {
-            "from_pin": "R5.2",
-            "to_pin": "U3.5",
-            "connected": true
-          },
-          {
-            "from_pin": "U1.18",
+            "from_pin": "U1.16",
             "to_label": "USB_D-",
             "connected": true
           },
           {
-            "from_pin": "U1.19",
+            "from_pin": "U1.17",
             "to_label": "USB_D+",
             "connected": true
           }
@@ -297,304 +278,8 @@
     },
     {
       "check": "PCB symbol paths match the reorganized schematic sheets",
-      "passed": false,
-      "detail": [
-        [
-          "C10",
-          "/09362add-1a4b-46ac-ba69-1a06f856de30",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/09362add-1a4b-46ac-ba69-1a06f856de30"
-        ],
-        [
-          "L1",
-          "/b6c23b7f-0edd-4e17-8966-43735c804a0c",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/b6c23b7f-0edd-4e17-8966-43735c804a0c"
-        ],
-        [
-          "R11",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/3200b8bc-f450-5836-90ad-8129b5dd712a",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/3200b8bc-f450-5836-90ad-8129b5dd712a"
-        ],
-        [
-          "J1",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/02b232a8-807d-5357-be68-6944a72beadc",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/02b232a8-807d-5357-be68-6944a72beadc"
-        ],
-        [
-          "C5",
-          "/f2663418-c785-4313-b74b-e0529cb49584",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/f2663418-c785-4313-b74b-e0529cb49584"
-        ],
-        [
-          "C11",
-          "/ef2fcd15-2db6-49ca-9618-330dd3d40460",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/ef2fcd15-2db6-49ca-9618-330dd3d40460"
-        ],
-        [
-          "C9",
-          "/27daa0f7-5cf0-45b9-8762-7fef5c0ae202",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/27daa0f7-5cf0-45b9-8762-7fef5c0ae202"
-        ],
-        [
-          "R10",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/d6afc9fe-166b-5fd7-a2ab-eea10f88ffc7",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/d6afc9fe-166b-5fd7-a2ab-eea10f88ffc7"
-        ],
-        [
-          "C14",
-          "/a8736ec6-a534-4855-b837-41c9b266e288",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/a8736ec6-a534-4855-b837-41c9b266e288"
-        ],
-        [
-          "R6",
-          "/ff9193e3-87b0-5eee-b954-ba650a3012f8",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/ff9193e3-87b0-5eee-b954-ba650a3012f8"
-        ],
-        [
-          "C4",
-          "/4832c35a-0426-47fa-95bf-9ea99299fa9d",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/4832c35a-0426-47fa-95bf-9ea99299fa9d"
-        ],
-        [
-          "Y1",
-          "/3414b06f-7c01-4540-8c85-87146061a56c",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/3414b06f-7c01-4540-8c85-87146061a56c"
-        ],
-        [
-          "C20",
-          "/be7b7ca8-433a-5d62-a564-8483e1467361",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/be7b7ca8-433a-5d62-a564-8483e1467361"
-        ],
-        [
-          "AE1",
-          "/c5287210-ef13-4efd-9e37-7930fcdc1c66",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/c5287210-ef13-4efd-9e37-7930fcdc1c66"
-        ],
-        [
-          "D1",
-          "/17c190a4-f267-4adb-8e04-a4241b21f050",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/17c190a4-f267-4adb-8e04-a4241b21f050"
-        ],
-        [
-          "SW2",
-          "/01117767-438d-56d6-82f5-c0f687f75905",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/01117767-438d-56d6-82f5-c0f687f75905"
-        ],
-        [
-          "C19",
-          "/3160761b-f329-5e8e-b190-11fa959c0a52",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/3160761b-f329-5e8e-b190-11fa959c0a52"
-        ],
-        [
-          "C2",
-          "/7f30056b-9efd-43fd-bb94-ca5fdf4946cb",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/7f30056b-9efd-43fd-bb94-ca5fdf4946cb"
-        ],
-        [
-          "C3",
-          "/fe121819-547b-448b-b270-9feb496d187d",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/fe121819-547b-448b-b270-9feb496d187d"
-        ],
-        [
-          "L3",
-          "/16b4735e-9cc3-5c28-a006-b7cd199ae095",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/16b4735e-9cc3-5c28-a006-b7cd199ae095"
-        ],
-        [
-          "C17",
-          "/d1ce8f36-868c-5224-a80b-d422c4519e04",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/d1ce8f36-868c-5224-a80b-d422c4519e04"
-        ],
-        [
-          "R14",
-          "/4191c86d-c261-50dd-a34a-10aa9a0e1adc",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/4191c86d-c261-50dd-a34a-10aa9a0e1adc"
-        ],
-        [
-          "C13",
-          "/e6b7d767-38dd-4919-be00-cc69ea782971",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/e6b7d767-38dd-4919-be00-cc69ea782971"
-        ],
-        [
-          "C16",
-          "/84124424-6010-5b9d-8cec-178d711252f1",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/84124424-6010-5b9d-8cec-178d711252f1"
-        ],
-        [
-          "R9",
-          "/bd326c40-bf59-5fe6-860e-3e68009e8c6a",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/bd326c40-bf59-5fe6-860e-3e68009e8c6a"
-        ],
-        [
-          "R19",
-          "/9939d7f4-0f14-507e-aae0-523a04fc4ec8",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/9939d7f4-0f14-507e-aae0-523a04fc4ec8"
-        ],
-        [
-          "C15",
-          "/cdc0c944-2bd7-4bd8-8ebc-d4058327db04",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/cdc0c944-2bd7-4bd8-8ebc-d4058327db04"
-        ],
-        [
-          "D2",
-          "/f8e3faca-c211-41df-b6a4-850553b50ce5",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/f8e3faca-c211-41df-b6a4-850553b50ce5"
-        ],
-        [
-          "R18",
-          "/f0cb3350-2c2f-5ce3-99ca-b77f21e1be56",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/f0cb3350-2c2f-5ce3-99ca-b77f21e1be56"
-        ],
-        [
-          "C18",
-          "/87b7d10c-5209-5776-94b2-3d36798fe884",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/87b7d10c-5209-5776-94b2-3d36798fe884"
-        ],
-        [
-          "SW1",
-          "/a7491cc9-fa88-5f19-be12-9b3e71b01cfa",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/a7491cc9-fa88-5f19-be12-9b3e71b01cfa"
-        ],
-        [
-          "C7",
-          "/36834f2e-b00b-4ab5-a075-c721b8ccbe80",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/36834f2e-b00b-4ab5-a075-c721b8ccbe80"
-        ],
-        [
-          "R15",
-          "/7a09205f-ce48-5673-8685-91667730c61e",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/7a09205f-ce48-5673-8685-91667730c61e"
-        ],
-        [
-          "C23",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/2c26ada8-78ca-5cd9-b3b2-b1e3fd5cdcfe",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/2c26ada8-78ca-5cd9-b3b2-b1e3fd5cdcfe"
-        ],
-        [
-          "U1",
-          "/8bf8607d-e3f7-46ac-9ee3-499b7bbbb17e",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/8bf8607d-e3f7-46ac-9ee3-499b7bbbb17e"
-        ],
-        [
-          "D3",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/af8ff58f-2621-5a2e-a686-5d1cc6df2cfc",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/af8ff58f-2621-5a2e-a686-5d1cc6df2cfc"
-        ],
-        [
-          "L2",
-          "/4bb8e07f-80b3-4fa0-926f-599a49652bbc",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/4bb8e07f-80b3-4fa0-926f-599a49652bbc"
-        ],
-        [
-          "U2",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/1eabb228-a751-58d2-8ac5-c9a3915703d3",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/1eabb228-a751-58d2-8ac5-c9a3915703d3"
-        ],
-        [
-          "R7",
-          "/0da5498e-25e4-5a1f-a2ec-8e7d4a71fd50",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/0da5498e-25e4-5a1f-a2ec-8e7d4a71fd50"
-        ],
-        [
-          "D5",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/506f9a74-e380-5367-9605-0b307764d30d",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/506f9a74-e380-5367-9605-0b307764d30d"
-        ],
-        [
-          "C6",
-          "/c1419592-f638-4f08-b060-66bd08918164",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/c1419592-f638-4f08-b060-66bd08918164"
-        ],
-        [
-          "U3",
-          "/11dd3793-e446-4d3b-bb90-c7cfe42ad248",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/11dd3793-e446-4d3b-bb90-c7cfe42ad248"
-        ],
-        [
-          "R3",
-          "/8dd25ad6-208e-41e1-86fe-b46c01c36e0f",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/8dd25ad6-208e-41e1-86fe-b46c01c36e0f"
-        ],
-        [
-          "R1",
-          "/9868171c-e3dd-411d-b982-a15aedcb9c96",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/9868171c-e3dd-411d-b982-a15aedcb9c96"
-        ],
-        [
-          "C8",
-          "/81884599-b362-4a44-aea5-7101f7ab1632",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/81884599-b362-4a44-aea5-7101f7ab1632"
-        ],
-        [
-          "R8",
-          "/0049f830-36b4-5830-9ca0-886d561a5954",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/0049f830-36b4-5830-9ca0-886d561a5954"
-        ],
-        [
-          "D6",
-          "/346fd8d4-e0bf-5bba-b649-5e847c6e1261",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/346fd8d4-e0bf-5bba-b649-5e847c6e1261"
-        ],
-        [
-          "J2",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/c2c23966-6c97-5604-ad42-9652a8e0d317",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/c2c23966-6c97-5604-ad42-9652a8e0d317"
-        ],
-        [
-          "C21",
-          "/a2a528cb-4490-5ea3-ac7a-fb0ac1600e55",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/a2a528cb-4490-5ea3-ac7a-fb0ac1600e55"
-        ],
-        [
-          "R2",
-          "/d5ef5f06-562e-4f5d-ae98-c67c05631d82",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/d5ef5f06-562e-4f5d-ae98-c67c05631d82"
-        ],
-        [
-          "C24",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/af366a2a-d733-5bb2-8355-67ec7bd114ab",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/af366a2a-d733-5bb2-8355-67ec7bd114ab"
-        ],
-        [
-          "C22",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/e38c553c-5d45-5b31-b6f8-4f85036bdb43",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/e38c553c-5d45-5b31-b6f8-4f85036bdb43"
-        ],
-        [
-          "C12",
-          "/3cf2fc15-0e92-4730-a26e-584e479fd513",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/3cf2fc15-0e92-4730-a26e-584e479fd513"
-        ],
-        [
-          "R4",
-          "/87dab85c-99f6-4dd6-ade7-ad710ba00316",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/87dab85c-99f6-4dd6-ade7-ad710ba00316"
-        ],
-        [
-          "R17",
-          "/9361a14c-2d3f-59dd-9486-ee25e7ccccc1",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/9361a14c-2d3f-59dd-9486-ee25e7ccccc1"
-        ],
-        [
-          "C25",
-          "/8a5913d4-7a06-5baa-bca2-7ea3c1f567ba",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/8a5913d4-7a06-5baa-bca2-7ea3c1f567ba"
-        ],
-        [
-          "D4",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/e23770ad-4d35-5758-8c0a-51e9669daa67",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/e23770ad-4d35-5758-8c0a-51e9669daa67"
-        ],
-        [
-          "J3",
-          "/13033aea-e4f8-548e-9e40-21ec019685cb/216401e0-be0f-5c4d-9e01-62c6185429aa",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/13033aea-e4f8-548e-9e40-21ec019685cb/216401e0-be0f-5c4d-9e01-62c6185429aa"
-        ],
-        [
-          "R5",
-          "/f94147b5-6e1c-4abb-ab17-b16c4ee88e99",
-          "/d29d372c-7a4c-447f-ba6c-21fb60482be4/f94147b5-6e1c-4abb-ab17-b16c4ee88e99"
-        ]
-      ]
+      "passed": true,
+      "detail": []
     },
     {
       "check": "Every signal track and arc is exactly 0.15 mm",
@@ -628,8 +313,8 @@
     },
     {
       "check": "At least nine ground vias under the MCU EPAD",
-      "passed": false,
-      "detail": 7
+      "passed": true,
+      "detail": 9
     },
     {
       "check": "Antenna open termination is not grounded",
@@ -642,17 +327,22 @@
       "detail": null
     },
     {
-      "check": "PCB outline is 18 x 29 mm",
+      "check": "PCB outline is 18 x 28 mm",
       "passed": true,
       "detail": [
         18.0,
-        29.0
+        28.0
       ]
     },
     {
-      "check": "Flash and USB TVS are on the back; both buttons are on the front",
-      "passed": true,
+      "check": "USB TVS is on the back; both buttons are on the front",
+      "passed": false,
       "detail": null
+    },
+    {
+      "check": "Header pins 1 through 11 use round lands and ground pin 12 uses a square land on all four layers",
+      "passed": true,
+      "detail": []
     },
     {
       "check": "Headers are mounted on the back with pin 1 toward the antenna and 2 mm pitch",
@@ -662,51 +352,51 @@
           "side": "B.Cu",
           "numbered_pad_positions_mm": [
             [
-              102.25,
+              102.15,
               114.0
             ],
             [
-              102.25,
+              102.15,
               116.0
             ],
             [
-              102.25,
+              102.15,
               118.0
             ],
             [
-              102.25,
+              102.15,
               120.0
             ],
             [
-              102.25,
+              102.15,
               122.0
             ],
             [
-              102.25,
+              102.15,
               124.0
             ],
             [
-              102.25,
+              102.15,
               126.0
             ],
             [
-              102.25,
+              102.15,
               128.0
             ],
             [
-              102.25,
+              102.15,
               130.0
             ],
             [
-              102.25,
+              102.15,
               132.0
             ],
             [
-              102.25,
+              102.15,
               134.0
             ],
             [
-              102.25,
+              102.15,
               136.0
             ]
           ]
@@ -715,51 +405,51 @@
           "side": "B.Cu",
           "numbered_pad_positions_mm": [
             [
-              117.75,
+              117.85,
               114.0
             ],
             [
-              117.75,
+              117.85,
               116.0
             ],
             [
-              117.75,
+              117.85,
               118.0
             ],
             [
-              117.75,
+              117.85,
               120.0
             ],
             [
-              117.75,
+              117.85,
               122.0
             ],
             [
-              117.75,
+              117.85,
               124.0
             ],
             [
-              117.75,
+              117.85,
               126.0
             ],
             [
-              117.75,
+              117.85,
               128.0
             ],
             [
-              117.75,
+              117.85,
               130.0
             ],
             [
-              117.75,
+              117.85,
               132.0
             ],
             [
-              117.75,
+              117.85,
               134.0
             ],
             [
-              117.75,
+              117.85,
               136.0
             ]
           ]
@@ -767,46 +457,85 @@
       }
     },
     {
-      "check": "Header column center spacing is 15.5 mm",
+      "check": "Back header legends match their pad nets and are centered on all 24 pin rows",
       "passed": true,
-      "detail": 15.5
+      "detail": []
     },
     {
-      "check": "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "check": "Printed text is limited to controls, header pins, USB, board name and revision",
       "passed": true,
       "detail": {
-        "J2": {
-          "center_to_side_mm": 1.25,
-          "nominal_body_to_side_mm": 0.25,
-          "copper_to_side_mm": 0.575
+        "F.Silkscreen": {
+          "BOOT": 1,
+          "RST": 1
         },
-        "J3": {
-          "center_to_side_mm": 1.25,
-          "nominal_body_to_side_mm": 0.25,
-          "copper_to_side_mm": 0.575
+        "B.Silkscreen": {
+          "REV B": 1,
+          "C6 PICO": 1,
+          "23": 1,
+          "USB": 1,
+          "TX": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "5": 1,
+          "6": 1,
+          "8": 1,
+          "9": 1,
+          "G": 2,
+          "4": 1,
+          "7": 1,
+          "14": 1,
+          "3V3": 1,
+          "22": 1,
+          "21": 1,
+          "20": 1,
+          "RX": 1,
+          "19": 1,
+          "18": 1,
+          "15": 1,
+          "5V": 1,
+          "0": 1
         }
       }
     },
     {
-      "check": "Antenna sits on the right with its feed aligned to R6",
+      "check": "Visible silkscreen text has 1 mm plotted height, 0.15 mm strokes and 0.15 mm inter-character clearance",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "Header column center spacing is 15.5 mm",
+      "passed": false,
+      "detail": 15.699999999999989
+    },
+    {
+      "check": "Header nominal bodies and copper pads clear both side edges by 0.25 and 0.575 mm",
+      "passed": false,
+      "detail": {
+        "J2": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        },
+        "J3": {
+          "center_to_side_mm": 1.15,
+          "nominal_body_to_side_mm": 0.15,
+          "copper_to_side_mm": 0.475
+        }
+      }
+    },
+    {
+      "check": "Only the reference 2.2 pF / 3 nH / 2.4 pF RF matching network remains",
       "passed": true,
       "detail": null
     },
     {
-      "check": "Antenna-side series components share a straight axis",
-      "passed": false,
-      "detail": [
-        113.28,
-        115.48,
-        116.12
-      ]
-    },
-    {
       "check": "Each USB data net has two matched front/back transitions",
-      "passed": true,
+      "passed": false,
       "detail": {
-        "USB_D+": 2,
-        "USB_D-": 2
+        "USB_D+": 0,
+        "USB_D-": 0
       }
     },
     {
@@ -821,10 +550,10 @@
     },
     {
       "check": "Prototype antenna clearance is 18 x 3.8 mm on all copper layers",
-      "passed": true,
+      "passed": false,
       "detail": [
         18.0,
-        3.8
+        3.3
       ]
     },
     {
@@ -833,29 +562,37 @@
       "detail": null
     },
     {
-      "check": "Codex and personal logos are native graphics on front and back silkscreen respectively",
-      "passed": false,
+      "check": "Codex and Ultraman are separate native front legends to the right of every antenna land",
+      "passed": true,
       "detail": {
         "LOGO_CODEX": {
           "layer": "F.Silkscreen",
           "shapes": 1,
           "bounds_mm": [
-            116.883271,
-            109.190066,
-            118.752716,
-            111.060796
+            113.823743,
+            110.354623,
+            115.693188,
+            112.225353
           ]
         },
         "LOGO_KZL": {
-          "layer": "B.Silkscreen",
+          "layer": "F.Silkscreen",
           "shapes": 358,
           "bounds_mm": [
-            102.232178,
-            108.620745,
-            105.378433,
-            112.574851
+            116.239866,
+            110.260007,
+            118.589055,
+            113.205497
           ]
         }
+      }
+    },
+    {
+      "check": "Codex and personal logo graphics meet silkscreen clearance on shared layers",
+      "passed": true,
+      "detail": {
+        "minimum_mm": 0.1,
+        "conflicting_shape_pairs": 0
       }
     },
     {
@@ -865,22 +602,22 @@
     },
     {
       "check": "Both logos keep at least 0.25 mm from the board edge",
-      "passed": false,
+      "passed": true,
       "detail": null
     },
     {
       "check": "Antenna-to-crystal body gap meets the 8.5 mm project target",
       "passed": false,
-      "detail": 5.1
+      "detail": 5.263174
     },
     {
       "check": "Crystal body clears MCU clock-pin land edges by at least 2.4 mm",
-      "passed": false,
-      "detail": 2.31
+      "passed": true,
+      "detail": 2.712575
     },
     {
       "check": "Crystal and load capacitors are on the front beside the MCU",
-      "passed": true,
+      "passed": false,
       "detail": null
     },
     {
@@ -895,12 +632,12 @@
     },
     {
       "check": "Crystal and load-capacitor ground pads have a ground via within 1 mm",
-      "passed": false,
+      "passed": true,
       "detail": {
-        "Y1.2": 3.809278,
-        "Y1.4": 4.482365,
-        "C4.2": 2.952694,
-        "C5.2": 4.603618
+        "Y1.2": 0.818352,
+        "Y1.4": 0.740608,
+        "C4.2": 0.825,
+        "C5.2": 0.738241
       }
     },
     {
@@ -919,194 +656,119 @@
       "detail": 0.0
     },
     {
-      "check": "Non-thermal via holes clear all SMD mask openings by at least 0.10 mm",
+      "check": "All via holes clear both solder-mask artwork layers by at least 0.10 mm",
       "passed": true,
       "detail": []
     },
     {
-      "check": "Only the nine MCU filled/capped thermal vias remain in SMD pads",
-      "passed": false,
-      "detail": 7
+      "check": "Only the nine U1.33 ground vias intersect SMD copper, on a 0.55 mm grid",
+      "passed": true,
+      "detail": [
+        [
+          110.288909,
+          117.961091
+        ],
+        [
+          110.677817,
+          118.35
+        ],
+        [
+          109.122183,
+          118.35
+        ],
+        [
+          109.9,
+          118.35
+        ],
+        [
+          109.511091,
+          118.738909
+        ],
+        [
+          109.9,
+          119.127817
+        ],
+        [
+          110.288909,
+          118.738909
+        ],
+        [
+          109.511091,
+          117.961091
+        ],
+        [
+          109.9,
+          117.572183
+        ]
+      ]
     },
     {
-      "check": "Retained thermal vias explicitly specify filling and copper capping",
+      "check": "All vias are double-sided tented with standard mask ink and no resin/copper caps",
       "passed": true,
       "detail": null
     },
     {
-      "check": "Ordinary vias explicitly specify tenting on both sides",
-      "passed": false,
-      "detail": [
-        {
-          "uuid": "efaf7852-a2cc-4e15-b767-d25d6e97940d",
-          "position_mm": [
-            113.586107,
-            119.264999
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "557ccb1b-848b-4f27-9336-0d3552888ca6",
-          "position_mm": [
-            105.05,
-            119.8
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "672cac48-dc8c-45e5-b2c6-21e8741486e6",
-          "position_mm": [
-            111.9,
-            119.55
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "d0f4fa0f-bd4f-4c3a-87eb-b2d5a5e87675",
-          "position_mm": [
-            111.65,
-            122.45
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "6db23d9c-7ac4-4555-85dc-d0d0424b7927",
-          "position_mm": [
-            106.173933,
-            127.828887
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "74869ed8-cc2c-497d-9111-053efb8e79da",
-          "position_mm": [
-            105.677157,
-            127.592843
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "fbc42700-0a00-45d4-ad67-6021c6856531",
-          "position_mm": [
-            112.1,
-            120.6
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "86d0bb86-80f7-4485-acde-971f6fcbecf6",
-          "position_mm": [
-            105.192157,
-            116.942157
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "59c1e14c-6685-428c-b213-85c1c6d5effc",
-          "position_mm": [
-            107.91,
-            124.67
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "73463e04-6be1-4372-af9a-eebd951a6ae8",
-          "position_mm": [
-            110.95,
-            122.4
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "4b3f3126-eea6-4c34-ae7a-942689a29741",
-          "position_mm": [
-            112.25,
-            118.8
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "af87050e-b2ee-422e-9b71-eb7b4f7dbc50",
-          "position_mm": [
-            112.5,
-            118.45
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "9e0dab66-e8ad-46fe-9c76-a5008fb1d5b3",
-          "position_mm": [
-            112.42,
-            118.02
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "24389b66-0057-4025-b2c2-4fc620c48b40",
-          "position_mm": [
-            112.350234,
-            117.601875
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        },
-        {
-          "uuid": "4be3558c-ffa0-4a20-a52b-5f857948217b",
-          "position_mm": [
-            112.3,
-            117.2
-          ],
-          "front_mode": 0,
-          "back_mode": 0
-        }
-      ]
+      "check": "Every through via and routing class uses 0.30 mm drill and 0.40 mm copper",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "The nine thermal via land edges clear all mask apertures by at least 0.35 mm",
+      "passed": true,
+      "detail": 0.369999
+    },
+    {
+      "check": "U1 has six paste windows covering 50–60% of the EP, clear of every thermal hole",
+      "passed": true,
+      "detail": {
+        "coverage": 0.52432,
+        "minimum_hole_gap_mm": 0.45
+      }
+    },
+    {
+      "check": "Left-hand antenna faces the matching network with its feed on the right and a front path through C2",
+      "passed": true,
+      "detail": {
+        "main_copper_mm": 4.4867,
+        "mcu_to_inductor_mm": 1.3441,
+        "inductor_to_antenna_mm": 3.1426,
+        "inductor_to_C3_mm": 0.8657,
+        "inductor_to_C2_mm": 0.9527
+      }
     },
     {
       "check": "Both USB-C orientations connect directly to the MCU without the removed USB R/C parts",
       "passed": true,
       "detail": {
         "A": {
-          "D+_mm": 23.0427,
-          "D-_mm": 25.3876,
-          "skew_mm": 2.3449
+          "D+_mm": 17.909,
+          "D-_mm": 20.8821,
+          "skew_mm": 2.9731
         },
         "B": {
-          "D+_mm": 22.2068,
-          "D-_mm": 22.4562,
-          "skew_mm": 0.2494
+          "D+_mm": 18.909,
+          "D-_mm": 18.3529,
+          "skew_mm": 0.5561
         }
       }
     },
     {
       "check": "L2 is on the back with continuous filtered supply paths and C11 on the front",
-      "passed": true,
+      "passed": false,
       "detail": {
-        "side": "B.Cu",
+        "side": "F.Cu",
         "position_mm": [
-          111.55,
-          112.65
+          105.15,
+          114.05
         ],
         "output_paths_mm": {
-          "U1.2": 3.8553,
-          "U1.3": 3.6896,
-          "C11.1": 4.2193,
-          "C19.1": 8.6693,
-          "C20.1": 6.4693
+          "U1.2": 4.5256,
+          "U1.3": 4.7863,
+          "C11.1": 3.0021,
+          "C19.1": 1.0021,
+          "C20.1": 2.0021
         },
-        "output_vias": 1,
+        "output_vias": 0,
         "length_method": "Copper centerline plus nominal via barrel; excludes component internals"
       }
     },
@@ -1117,8 +779,8 @@
     },
     {
       "check": "KiCad DRC has no violations",
-      "passed": false,
-      "detail": 1
+      "passed": true,
+      "detail": 0
     },
     {
       "check": "KiCad PCB has no unconnected items",
@@ -1132,19 +794,19 @@
     }
   ],
   "all_passed": false,
-  "footprints": 59,
-  "populated": 55,
-  "tracks": 602,
-  "vias": 89,
-  "via_in_pad_entries": 7,
+  "footprints": 45,
+  "populated": 45,
+  "tracks": 426,
+  "vias": 75,
+  "via_in_pad_entries": 9,
   "dimensions_mm": [
     18.0,
-    29.0
+    28.0
   ],
-  "nominal_thickness_mm": 0.8,
+  "nominal_thickness_mm": 1.6,
   "antenna_clearance_mm": [
     18.0,
-    3.8
+    3.3
   ],
   "antenna_orientation_degrees": -90.0,
   "antenna_end_copper": {
@@ -1155,12 +817,19 @@
     "plate_area_mm2": 4.95,
     "RF_status": "Geometric starting point; not tuned or proven RF-equivalent to the reference"
   },
+  "rf_feed": {
+    "main_copper_mm": 4.4867,
+    "mcu_to_inductor_mm": 1.3441,
+    "inductor_to_antenna_mm": 3.1426,
+    "inductor_to_C3_mm": 0.8657,
+    "inductor_to_C2_mm": 0.9527
+  },
   "crystal_isolation": {
     "antenna_body_bounds_mm": [
-      110.82000000000001,
-      109.0,
-      116.02,
-      111.0
+      105.35000000000001,
+      110.27,
+      110.55,
+      112.27
     ],
     "crystal_body_bounds_mm": [
       114.16,
@@ -1168,8 +837,8 @@
       116.16,
       117.7
     ],
-    "body_clearance_mm": 5.1,
-    "clock_pin_land_to_body_mm": 2.31,
+    "body_clearance_mm": 5.263174,
+    "clock_pin_land_to_body_mm": 2.712575,
     "reference_area_bounds_mm": [
       113.967172,
       115.85,
@@ -1177,14 +846,14 @@
       117.95
     ],
     "nearest_ground_via_distances_mm": {
-      "Y1.2": 3.809278,
-      "Y1.4": 4.482365,
-      "C4.2": 2.952694,
-      "C5.2": 4.603618
+      "Y1.2": 0.818352,
+      "Y1.4": 0.740608,
+      "C4.2": 0.825,
+      "C5.2": 0.738241
     },
     "l2_uncovered_reference_mm2": 0.0,
     "l2_uncovered_crystal_mm2": 0.0,
-    "clock_copper_total_mm": 10.187834,
+    "clock_copper_total_mm": 13.912131,
     "body_clearance_target_mm": 8.5,
     "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
   },
@@ -1193,27 +862,27 @@
       "layer": "F.Silkscreen",
       "shapes": 1,
       "bounds_mm": [
-        116.883271,
-        109.190066,
-        118.752716,
-        111.060796
+        113.823743,
+        110.354623,
+        115.693188,
+        112.225353
       ]
     },
     "LOGO_KZL": {
-      "layer": "B.Silkscreen",
+      "layer": "F.Silkscreen",
       "shapes": 358,
       "bounds_mm": [
-        102.232178,
-        108.620745,
-        105.378433,
-        112.574851
+        116.239866,
+        110.260007,
+        118.589055,
+        113.205497
       ]
     }
   },
   "component_sides": {
-    "L2": "B.Cu",
-    "U3": "B.Cu",
-    "D4": "B.Cu",
+    "U1": "F.Cu",
+    "L2": "F.Cu",
+    "D4": "F.Cu",
     "SW1": "F.Cu",
     "SW2": "F.Cu",
     "J2": "B.Cu",
@@ -1221,24 +890,25 @@
     "Y1": "F.Cu",
     "C4": "F.Cu",
     "C5": "F.Cu",
-    "D6": "B.Cu",
+    "U5": "F.Cu",
+    "C26": "F.Cu",
     "R19": "F.Cu",
     "R15": "F.Cu"
   },
   "rf_supply_filter": {
-    "side": "B.Cu",
+    "side": "F.Cu",
     "position_mm": [
-      111.55,
-      112.65
+      105.15,
+      114.05
     ],
     "output_paths_mm": {
-      "U1.2": 3.8553,
-      "U1.3": 3.6896,
-      "C11.1": 4.2193,
-      "C19.1": 8.6693,
-      "C20.1": 6.4693
+      "U1.2": 4.5256,
+      "U1.3": 4.7863,
+      "C11.1": 3.0021,
+      "C19.1": 1.0021,
+      "C20.1": 2.0021
     },
-    "output_vias": 1,
+    "output_vias": 0,
     "length_method": "Copper centerline plus nominal via barrel; excludes component internals"
   },
   "header_geometry": {
@@ -1246,51 +916,51 @@
       "side": "B.Cu",
       "numbered_pad_positions_mm": [
         [
-          102.25,
+          102.15,
           114.0
         ],
         [
-          102.25,
+          102.15,
           116.0
         ],
         [
-          102.25,
+          102.15,
           118.0
         ],
         [
-          102.25,
+          102.15,
           120.0
         ],
         [
-          102.25,
+          102.15,
           122.0
         ],
         [
-          102.25,
+          102.15,
           124.0
         ],
         [
-          102.25,
+          102.15,
           126.0
         ],
         [
-          102.25,
+          102.15,
           128.0
         ],
         [
-          102.25,
+          102.15,
           130.0
         ],
         [
-          102.25,
+          102.15,
           132.0
         ],
         [
-          102.25,
+          102.15,
           134.0
         ],
         [
-          102.25,
+          102.15,
           136.0
         ]
       ]
@@ -1299,82 +969,82 @@
       "side": "B.Cu",
       "numbered_pad_positions_mm": [
         [
-          117.75,
+          117.85,
           114.0
         ],
         [
-          117.75,
+          117.85,
           116.0
         ],
         [
-          117.75,
+          117.85,
           118.0
         ],
         [
-          117.75,
+          117.85,
           120.0
         ],
         [
-          117.75,
+          117.85,
           122.0
         ],
         [
-          117.75,
+          117.85,
           124.0
         ],
         [
-          117.75,
+          117.85,
           126.0
         ],
         [
-          117.75,
+          117.85,
           128.0
         ],
         [
-          117.75,
+          117.85,
           130.0
         ],
         [
-          117.75,
+          117.85,
           132.0
         ],
         [
-          117.75,
+          117.85,
           134.0
         ],
         [
-          117.75,
+          117.85,
           136.0
         ]
       ]
     }
   },
-  "header_column_spacing_mm": 15.5,
+  "header_column_spacing_mm": 15.7,
   "header_edge_clearances_mm": {
     "J2": {
-      "center_to_side_mm": 1.25,
-      "nominal_body_to_side_mm": 0.25,
-      "copper_to_side_mm": 0.575
+      "center_to_side_mm": 1.15,
+      "nominal_body_to_side_mm": 0.15,
+      "copper_to_side_mm": 0.475
     },
     "J3": {
-      "center_to_side_mm": 1.25,
-      "nominal_body_to_side_mm": 0.25,
-      "copper_to_side_mm": 0.575
+      "center_to_side_mm": 1.15,
+      "nominal_body_to_side_mm": 0.15,
+      "copper_to_side_mm": 0.475
     }
   },
-  "antenna_center_x_mm": 113.42,
+  "antenna_center_x_mm": 107.95,
   "usb_length_method": "Copper centerline plus nominal via barrel; excludes device internals and cable",
   "copper_layers": 4,
   "usb_path_lengths": {
     "A": {
-      "D+_mm": 23.0427,
-      "D-_mm": 25.3876,
-      "skew_mm": 2.3449
+      "D+_mm": 17.909,
+      "D-_mm": 20.8821,
+      "skew_mm": 2.9731
     },
     "B": {
-      "D+_mm": 22.2068,
-      "D-_mm": 22.4562,
-      "skew_mm": 0.2494
+      "D+_mm": 18.909,
+      "D-_mm": 18.3529,
+      "skew_mm": 0.5561
     }
   },
   "fabrication_rules": {
@@ -1383,7 +1053,7 @@
     "min_connection": 0.0,
     "min_copper_edge_clearance": 0.25,
     "min_groove_width": 0.0,
-    "min_hole_clearance": 0.18,
+    "min_hole_clearance": 0.2,
     "min_hole_to_hole": 0.2,
     "min_microvia_diameter": 0.2,
     "min_microvia_drill": 0.1,
@@ -1391,11 +1061,11 @@
     "min_silk_clearance": 0.1,
     "min_text_height": 0.6,
     "min_text_thickness": 0.1,
-    "min_through_hole_diameter": 0.15,
+    "min_through_hole_diameter": 0.3,
     "min_track_width": 0.1,
-    "min_via_annular_width": 0.075,
-    "min_via_diameter": 0.3,
-    "solder_mask_to_copper_clearance": 0.0,
+    "min_via_annular_width": 0.05,
+    "min_via_diameter": 0.4,
+    "solder_mask_to_copper_clearance": 0.09,
     "use_height_for_length_calcs": true
   },
   "track_width_policy": {
@@ -1405,174 +1075,124 @@
       "+3V3",
       "+5V",
       "V3A",
-      "VBUS_USB",
-      "VDD_SPI"
+      "VBUS_USB"
     ],
     "ground": "Existing widths retained; excluded from the exact-width rules",
     "widths_by_net": {
       "+3V3": {
-        "0.2": 85
+        "0.2": 58
       },
       "+5V": {
-        "0.2": 19
+        "0.2": 43
       },
       "ANT_FEED": {
-        "0.15": 5
+        "0.15": 4
       },
       "CC1": {
-        "0.15": 5
+        "0.15": 4
       },
       "CC2": {
-        "0.15": 7
+        "0.15": 3
       },
       "CHIP_EN": {
-        "0.15": 35
+        "0.15": 17
       },
       "GND": {
-        "0.15": 10,
-        "0.2": 23,
-        "0.3": 3
+        "0.15": 6,
+        "0.2": 16
       },
       "GPIO0": {
-        "0.15": 11
+        "0.15": 9
       },
       "GPIO1": {
-        "0.15": 12
-      },
-      "GPIO10": {
         "0.15": 4
       },
-      "GPIO11": {
-        "0.15": 4
+      "GPIO14": {
+        "0.15": 6
       },
       "GPIO15": {
-        "0.15": 6
+        "0.15": 9
       },
       "GPIO18": {
         "0.15": 5
       },
       "GPIO19": {
-        "0.15": 9
+        "0.15": 6
       },
       "GPIO2": {
-        "0.15": 13
+        "0.15": 4
       },
       "GPIO20": {
         "0.15": 7
       },
       "GPIO21": {
-        "0.15": 6
-      },
-      "GPIO22": {
-        "0.15": 5
-      },
-      "GPIO23": {
-        "0.15": 4
-      },
-      "GPIO3": {
-        "0.15": 11
-      },
-      "GPIO4": {
-        "0.15": 6
-      },
-      "GPIO5": {
-        "0.15": 5
-      },
-      "GPIO6": {
         "0.15": 10
       },
-      "GPIO7": {
-        "0.15": 11
+      "GPIO22": {
+        "0.15": 9
       },
-      "GPIO8": {
-        "0.15": 16
+      "GPIO23": {
+        "0.15": 5
       },
-      "GPIO9_BOOT": {
-        "0.15": 29
+      "GPIO3": {
+        "0.15": 4
       },
-      "LED_DATA_5V": {
+      "GPIO4": {
+        "0.15": 4
+      },
+      "GPIO5": {
         "0.15": 6
       },
-      "LED_DIN": {
-        "0.15": 2
+      "GPIO6": {
+        "0.15": 6
       },
-      "RF_50": {
+      "GPIO7": {
+        "0.15": 5
+      },
+      "GPIO8": {
+        "0.15": 19
+      },
+      "GPIO9_BOOT": {
+        "0.15": 22
+      },
+      "LED_DATA_5V": {
+        "0.15": 21
+      },
+      "LED_DIN": {
         "0.15": 6
       },
       "RF_CHIP": {
         "0.15": 3
       },
-      "RF_MID": {
-        "0.15": 5
-      },
-      "SPI_CLK": {
-        "0.15": 4
-      },
-      "SPI_CLK_MCU": {
-        "0.15": 5
-      },
-      "SPI_CS": {
-        "0.15": 7
-      },
-      "SPI_CS_MCU": {
-        "0.15": 6
-      },
-      "SPI_D": {
-        "0.15": 2
-      },
-      "SPI_D_MCU": {
-        "0.15": 8
-      },
-      "SPI_HD": {
-        "0.15": 3
-      },
-      "SPI_HD_MCU": {
-        "0.15": 4
-      },
-      "SPI_Q": {
-        "0.15": 8
-      },
-      "SPI_Q_MCU": {
-        "0.15": 5
-      },
-      "SPI_WP": {
-        "0.15": 3
-      },
-      "SPI_WP_MCU": {
-        "0.15": 4
-      },
       "U0RXD": {
-        "0.15": 9
+        "0.15": 6
       },
       "U0TXD": {
-        "0.15": 6
+        "0.15": 4
       },
       "U0TXD_MCU": {
-        "0.15": 2
-      },
-      "USB_D+": {
-        "0.15": 25
-      },
-      "USB_D-": {
-        "0.15": 27
-      },
-      "V3A": {
-        "0.2": 11
-      },
-      "VBUS_USB": {
-        "0.2": 51
-      },
-      "VDD_SPI": {
-        "0.2": 10
-      },
-      "XTAL_LOAD_P": {
         "0.15": 3
       },
+      "USB_D+": {
+        "0.15": 18
+      },
+      "USB_D-": {
+        "0.15": 25
+      },
+      "V3A": {
+        "0.2": 9
+      },
+      "VBUS_USB": {
+        "0.2": 21
+      },
+      "XTAL_LOAD_P": {
+        "0.15": 4
+      },
       "XTAL_N": {
-        "0.15": 5
+        "0.15": 12
       },
       "XTAL_P": {
-        "0.15": 6
+        "0.15": 3
       }
     }
   },
@@ -1590,8 +1210,7 @@
     "C23",
     "C24",
     "C25",
-    "C6",
-    "C7",
+    "C26",
     "C8",
     "C9",
     "R10",
@@ -1602,71 +1221,59 @@
     "R9"
   ],
   "power_passive_footprints": {
-    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
+    "C26": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
     "C14": "Capacitor_SMD:C_0402_1005Metric",
     "C24": "Capacitor_SMD:C_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C7": "Capacitor_SMD:C_0402_1005Metric",
-    "R7": "Resistor_SMD:R_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
     "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "C6": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
     "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
     "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric"
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric"
   },
   "resistor_capacitor_footprints": {
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
-    "C2": "Capacitor_SMD:C_0201_0603Metric",
-    "R14": "Resistor_SMD:R_0402_1005Metric",
-    "R4": "Resistor_SMD:R_0402_1005Metric",
-    "R2": "Resistor_SMD:R_0402_1005Metric",
-    "C18": "Capacitor_SMD:C_0201_0603Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C5": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "R6": "Resistor_SMD:R_0201_0603Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "C3": "Capacitor_SMD:C_0201_0603Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "R1": "Resistor_SMD:R_0402_1005Metric",
-    "R5": "Resistor_SMD:R_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C16": "Capacitor_SMD:C_0201_0603Metric",
     "R18": "Resistor_SMD:R_0402_1005Metric",
-    "R15": "Resistor_SMD:R_0402_1005Metric",
-    "C4": "Capacitor_SMD:C_0402_1005Metric",
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C7": "Capacitor_SMD:C_0402_1005Metric",
     "R7": "Resistor_SMD:R_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "R3": "Resistor_SMD:R_0402_1005Metric",
-    "C17": "Capacitor_SMD:C_0201_0603Metric",
-    "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "C6": "Capacitor_SMD:C_0402_1005Metric",
+    "C4": "Capacitor_SMD:C_0402_1005Metric",
+    "C26": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "R15": "Resistor_SMD:R_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
     "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "R17": "Resistor_SMD:R_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "R14": "Resistor_SMD:R_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
     "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric"
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C5": "Capacitor_SMD:C_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C3": "Capacitor_SMD:C_0201_0603Metric"
   },
   "schematic_wiring": {
     "all_passed": true,
@@ -1698,17 +1305,17 @@
       },
       {
         "from_pin": "C13.1",
-        "to_pin": "U1.28",
+        "to_pin": "U1.20",
         "connected": true
       },
       {
         "from_pin": "C14.1",
-        "to_pin": "U1.37",
+        "to_pin": "U1.29",
         "connected": true
       },
       {
         "from_pin": "C15.1",
-        "to_pin": "U1.40",
+        "to_pin": "U1.32",
         "connected": true
       },
       {
@@ -1742,63 +1349,58 @@
         "connected": true
       },
       {
-        "from_pin": "C7.1",
-        "to_pin": "U1.23",
-        "connected": true
-      },
-      {
-        "from_pin": "U3.8",
-        "to_pin": "U1.23",
-        "connected": true
-      },
-      {
-        "from_pin": "C6.1",
-        "to_pin": "U3.8",
-        "connected": true
-      },
-      {
         "from_pin": "Y1.1",
         "to_pin": "R18.2",
         "connected": true
       },
       {
         "from_pin": "Y1.3",
-        "to_pin": "U1.38",
+        "to_pin": "U1.30",
         "connected": true
       },
       {
         "from_pin": "R18.1",
-        "to_pin": "U1.39",
+        "to_pin": "U1.31",
         "connected": true
       },
       {
         "from_pin": "C5.1",
-        "to_pin": "U1.38",
+        "to_pin": "U1.30",
         "connected": true
       },
       {
         "from_pin": "R14.1",
-        "to_pin": "U1.29",
+        "to_pin": "U1.21",
         "connected": true
       },
       {
-        "from_pin": "D6.1",
+        "from_pin": "U5.2",
         "to_pin": "U1.14",
         "connected": true
       },
       {
         "from_pin": "R19.2",
-        "to_pin": "D6.2",
+        "to_pin": "U5.4",
         "connected": true
       },
       {
         "from_pin": "R15.1",
-        "to_pin": "D6.2",
+        "to_pin": "U5.4",
         "connected": true
       },
       {
         "from_pin": "R15.2",
         "to_pin": "D2.3",
+        "connected": true
+      },
+      {
+        "from_pin": "U5.5",
+        "to_pin": "C26.1",
+        "connected": true
+      },
+      {
+        "from_pin": "U5.5",
+        "to_pin": "D2.4",
         "connected": true
       },
       {
@@ -1812,89 +1414,41 @@
         "connected": true
       },
       {
-        "from_pin": "R17.1",
-        "to_pin": "U1.20",
+        "from_pin": "L1.2",
+        "to_pin": "C2.1",
         "connected": true
       },
       {
-        "from_pin": "R17.2",
-        "to_pin": "U3.1",
+        "from_pin": "L1.2",
+        "to_pin": "AE1.1",
         "connected": true
       },
       {
-        "from_pin": "R1.1",
-        "to_pin": "U1.21",
-        "connected": true
-      },
-      {
-        "from_pin": "R1.2",
-        "to_pin": "U3.2",
-        "connected": true
-      },
-      {
-        "from_pin": "R2.1",
-        "to_pin": "U1.22",
-        "connected": true
-      },
-      {
-        "from_pin": "R2.2",
-        "to_pin": "U3.3",
-        "connected": true
-      },
-      {
-        "from_pin": "R3.1",
-        "to_pin": "U1.24",
-        "connected": true
-      },
-      {
-        "from_pin": "R3.2",
-        "to_pin": "U3.7",
-        "connected": true
-      },
-      {
-        "from_pin": "R4.1",
-        "to_pin": "U1.25",
-        "connected": true
-      },
-      {
-        "from_pin": "R4.2",
-        "to_pin": "U3.6",
-        "connected": true
-      },
-      {
-        "from_pin": "R5.1",
-        "to_pin": "U1.26",
-        "connected": true
-      },
-      {
-        "from_pin": "R5.2",
-        "to_pin": "U3.5",
-        "connected": true
-      },
-      {
-        "from_pin": "U1.18",
+        "from_pin": "U1.16",
         "to_label": "USB_D-",
         "connected": true
       },
       {
-        "from_pin": "U1.19",
+        "from_pin": "U1.17",
         "to_label": "USB_D+",
         "connected": true
       }
     ],
     "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
   },
-  "board_sha256": "130c5bdfc78dd4dcb882b9c648242febe346cbd86d418a7a3c781292cfcd896f",
-  "project_sha256": "6af5aef094140fde2ddd7dcb2117a0f6aa4f4cd631c565d857e1fc88aabfc4ef",
-  "custom_rules_sha256": "0a899caf5014df4439119ce969edeeac7c1f1df3d60aa6657820cf0b78e6ae9a",
+  "board_sha256": "cc4bb8c8e9bd303744c825e34ef756814187b8036df9ceb3dae1fbdc02294cc4",
+  "project_sha256": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+  "custom_rules_sha256": "2b04b1b46f30ff9a7351a1386f66ca5a2da8d4488609c806b31686cc8f6ebb72",
   "nonthermal_hole_to_mask_minimum_mm": 0.1,
-  "retained_filled_capped_vias": 7,
+  "retained_filled_capped_vias": 0,
+  "tented_thermal_vias": 9,
+  "thermal_hole_to_mask_minimum_mm": 0.419999,
   "erc_kicad_version": "10.0.4",
   "drc_kicad_version": "10.0.4",
   "limitations": [
-    "Axial end copper and 18 x 3.8 mm antenna clearance deviate from the manufacturer reference; RF performance is unmeasured",
+    "Axial end copper and 18 x 3.3 mm antenna clearance deviate from the manufacturer reference. RF performance is unmeasured.",
     "RF matching values and antenna efficiency require hardware tuning",
     "Nominal RF/USB impedance requires manufacturer stackup confirmation",
-    "The nine MCU thermal vias require filling and copper capping; SOIC-8 flash has no exposed pad; dual-sided SMT assembly required; no physical power or thermal tests performed"
+    "Thermal vias use standard ink under the MCU mask. Solder coverage and thermal performance await hardware tests."
   ]
 }
