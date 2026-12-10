@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>D:\Colin\projects\pcbs\esp32-c6-pico\esp32-c6-pico\esp32-c6-pico.kicad_sch</source>
-    <date>2026-11-24T14:08:03</date>
+    <date>2026-12-10T18:03:55</date>
     <tool>Eeschema 10.0.4</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -186,15 +186,15 @@
       <value>10uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">10uF</field>
-        <field name="AssemblyNote">Main bulk; 0402, 10 V minimum; X5R reference; verify effective capacitance under DC bias</field>
+        <field name="MPN">CL05A106MP5NUNC</field>
+        <field name="AssemblyNote">LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="10uF"/>
-      <property name="AssemblyNote" value="Main bulk; 0402, 10 V minimum; X5R reference; verify effective capacitance under DC bias"/>
+      <property name="MPN" value="CL05A106MP5NUNC"/>
+      <property name="AssemblyNote" value="LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -214,15 +214,15 @@
       <value>1uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">1uF</field>
-        <field name="AssemblyNote">Main bulk; X7R 10 V minimum</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="AssemblyNote">LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="1uF"/>
-      <property name="AssemblyNote" value="Main bulk; X7R 10 V minimum"/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="AssemblyNote" value="LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -242,15 +242,15 @@
       <value>100nF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">100nF</field>
-        <field name="AssemblyNote">Main HF; X7R 10 V minimum</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="100nF"/>
-      <property name="AssemblyNote" value="Main HF; X7R 10 V minimum"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -271,15 +271,15 @@
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</datasheet>
       <fields>
-        <field name="MPN">GRM155R71C104KA88D</field>
-        <field name="AssemblyNote">V3A local 100 nF after L2 for FH4 pins 2 and 3; 0402 X7R 16 V.</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM155R71C104KA88D"/>
-      <property name="AssemblyNote" value="V3A local 100 nF after L2 for FH4 pins 2 and 3; 0402 X7R 16 V."/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -299,15 +299,15 @@
       <value>100nF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">100nF</field>
-        <field name="AssemblyNote">U1 pin 5; X7R 10 V minimum</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="100nF"/>
-      <property name="AssemblyNote" value="U1 pin 5; X7R 10 V minimum"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -327,15 +327,15 @@
       <value>100nF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">100nF</field>
-        <field name="AssemblyNote">U1 pin 28; X7R 10 V minimum</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="100nF"/>
-      <property name="AssemblyNote" value="U1 pin 28; X7R 10 V minimum"/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -356,15 +356,15 @@
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155Z71A105KE01-01A.pdf</datasheet>
       <fields>
-        <field name="MPN">GRM155Z71A105KE01D</field>
-        <field name="AssemblyNote">FH4 VDDA1/VDDA2 local 1 uF on +3V3, nearest pin 29; 0402 10 V.</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="AssemblyNote">LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155Z71A105KE01-01A.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM155Z71A105KE01D"/>
-      <property name="AssemblyNote" value="FH4 VDDA1/VDDA2 local 1 uF on +3V3, nearest pin 29; 0402 10 V."/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="AssemblyNote" value="LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -385,15 +385,15 @@
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71E103KA01-01A.pdf</datasheet>
       <fields>
-        <field name="MPN">GRM155R71E103KA01D</field>
-        <field name="AssemblyNote">FH4 VDDA1/VDDA2 local 10 nF on +3V3, nearest pin 32; 0402 X7R 25 V.</field>
+        <field name="MPN">CL05B103KB5NNNC</field>
+        <field name="AssemblyNote">LCSC C15195; Samsung 0402 10 nF 50 V X7R.</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71E103KA01-01A.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM155R71E103KA01D"/>
-      <property name="AssemblyNote" value="FH4 VDDA1/VDDA2 local 10 nF on +3V3, nearest pin 32; 0402 X7R 25 V."/>
+      <property name="MPN" value="CL05B103KB5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C15195; Samsung 0402 10 nF 50 V X7R."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -413,15 +413,15 @@
       <value>10uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">10uF</field>
-        <field name="AssemblyNote">U1 pin 2 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias</field>
+        <field name="MPN">CL05A106MP5NUNC</field>
+        <field name="AssemblyNote">LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="10uF"/>
-      <property name="AssemblyNote" value="U1 pin 2 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"/>
+      <property name="MPN" value="CL05A106MP5NUNC"/>
+      <property name="AssemblyNote" value="LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -441,15 +441,15 @@
       <value>10uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">10uF</field>
-        <field name="AssemblyNote">U1 pin 3 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias</field>
+        <field name="MPN">CL05A106MP5NUNC</field>
+        <field name="AssemblyNote">LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="10uF"/>
-      <property name="AssemblyNote" value="U1 pin 3 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"/>
+      <property name="MPN" value="CL05A106MP5NUNC"/>
+      <property name="AssemblyNote" value="LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -469,15 +469,15 @@
       <value>1uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">1uF</field>
-        <field name="AssemblyNote"/>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="AssemblyNote">LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="1uF"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="AssemblyNote" value="LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -497,15 +497,15 @@
       <value>1uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">1uF</field>
-        <field name="AssemblyNote">Local RGB bypass on protected +5V.</field>
+        <field name="MPN">CL05A105KA5NQNC</field>
+        <field name="AssemblyNote">LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="1uF"/>
-      <property name="AssemblyNote" value="Local RGB bypass on protected +5V."/>
+      <property name="MPN" value="CL05A105KA5NQNC"/>
+      <property name="AssemblyNote" value="LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -527,15 +527,15 @@
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</datasheet>
       <description>Local logic-supply bypass</description>
       <fields>
-        <field name="MPN">GRM155R71C104KA88D</field>
-        <field name="AssemblyNote">U5 local 100 nF bypass on protected +5V, 0402 X7R 16 V.</field>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</field>
         <field name="Description">Local logic-supply bypass</field>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM155R71C104KA88D"/>
-      <property name="AssemblyNote" value="U5 local 100 nF bypass on protected +5V, 0402 X7R 16 V."/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -556,15 +556,15 @@
       <footprint>LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm</footprint>
       <datasheet>https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf</datasheet>
       <fields>
-        <field name="MPN">WS2812B-2020</field>
-        <field name="AssemblyNote"/>
+        <field name="MPN">WS2812B-2020-V6</field>
+        <field name="AssemblyNote">LCSC C52917434; Worldsemi 2020 4-pin RGB LED (replaces discontinued C965555).</field>
         <field name="Footprint">LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm</field>
         <field name="Datasheet">https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="LED__WS2812B-2020" description="RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"/>
-      <property name="MPN" value="WS2812B-2020"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="MPN" value="WS2812B-2020-V6"/>
+      <property name="AssemblyNote" value="LCSC C52917434; Worldsemi 2020 4-pin RGB LED (replaces discontinued C965555)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="RGB LED NeoPixel Nano addressable"/>
@@ -836,17 +836,17 @@
     </comp>
     <comp ref="SW1">
       <value>RESET</value>
-      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <footprint>Button_Switch_SMD:SW_SPST_PTS810</footprint>
       <fields>
-        <field name="MPN">KMR221GLFS</field>
-        <field name="AssemblyNote"/>
-        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="MPN">YTS1T0163ABJ00</field>
+        <field name="AssemblyNote">LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_PTS810</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Switch__SW_Push" description="Push button switch, generic, two pins"/>
-      <property name="MPN" value="KMR221GLFS"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="MPN" value="YTS1T0163ABJ00"/>
+      <property name="AssemblyNote" value="LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)"/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
@@ -863,17 +863,17 @@
     </comp>
     <comp ref="SW2">
       <value>BOOT</value>
-      <footprint>Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</footprint>
+      <footprint>Button_Switch_SMD:SW_SPST_PTS810</footprint>
       <fields>
-        <field name="MPN">KMR221GLFS</field>
-        <field name="AssemblyNote"/>
-        <field name="Footprint">Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2</field>
+        <field name="MPN">YTS1T0163ABJ00</field>
+        <field name="AssemblyNote">LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)</field>
+        <field name="Footprint">Button_Switch_SMD:SW_SPST_PTS810</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Switch__SW_Push" description="Push button switch, generic, two pins"/>
-      <property name="MPN" value="KMR221GLFS"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="MPN" value="YTS1T0163ABJ00"/>
+      <property name="AssemblyNote" value="LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)"/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="switch normally-open pushbutton push-button"/>
@@ -986,15 +986,15 @@
       <footprint>Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm</footprint>
       <datasheet>https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-e9x-crystal-resonator-mhz-data-sheet-elx1389-en.pdf</datasheet>
       <fields>
-        <field name="MPN">E9X400081G08</field>
-        <field name="AssemblyNote">Eaton E9X; 40 MHz, CL 8 pF, initial tolerance 10 ppm, ESR &lt;=50 ohm; verify assembled frequency</field>
+        <field name="MPN">K2B400000810</field>
+        <field name="AssemblyNote">LCSC C2835990; KYX 40 MHz 2016-4P crystal, CL 8 pF, +-10 ppm, ESR &lt;=60 ohm.</field>
         <field name="Footprint">Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm</field>
         <field name="Datasheet">https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-e9x-crystal-resonator-mhz-data-sheet-elx1389-en.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__Crystal_GND24_Small" description="Four pin crystal, GND on pins 2 and 4, small symbol"/>
-      <property name="MPN" value="E9X400081G08"/>
-      <property name="AssemblyNote" value="Eaton E9X; 40 MHz, CL 8 pF, initial tolerance 10 ppm, ESR &lt;=50 ohm; verify assembled frequency"/>
+      <property name="MPN" value="K2B400000810"/>
+      <property name="AssemblyNote" value="LCSC C2835990; KYX 40 MHz 2016-4P crystal, CL 8 pF, +-10 ppm, ESR &lt;=60 ohm."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
@@ -1017,15 +1017,15 @@
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R61A106ME11-01A.pdf</datasheet>
       <fields>
-        <field name="MPN">GRM155R61A106ME11D</field>
-        <field name="AssemblyNote">AP2112 VIN, 10 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at the input rail.</field>
+        <field name="MPN">CL05A106MP5NUNC</field>
+        <field name="AssemblyNote">LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R61A106ME11-01A.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM155R61A106ME11D"/>
-      <property name="AssemblyNote" value="AP2112 VIN, 10 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at the input rail."/>
+      <property name="MPN" value="CL05A106MP5NUNC"/>
+      <property name="AssemblyNote" value="LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -1042,19 +1042,19 @@
       </units>
     </comp>
     <comp ref="C23">
-      <value>22uF</value>
+      <value>10uF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM158R61A226ME15-01A.pdf</datasheet>
       <fields>
-        <field name="MPN">GRM158R61A226ME15D</field>
-        <field name="AssemblyNote">AP2112 VOUT, 22 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at 3.3 V; consumer/mobile grade.</field>
+        <field name="MPN">CL05A106MP5NUNC</field>
+        <field name="AssemblyNote">LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM158R61A226ME15-01A.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="GRM158R61A226ME15D"/>
-      <property name="AssemblyNote" value="AP2112 VOUT, 22 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at 3.3 V; consumer/mobile grade."/>
+      <property name="MPN" value="CL05A106MP5NUNC"/>
+      <property name="AssemblyNote" value="LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -1074,15 +1074,15 @@
       <value>100nF</value>
       <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">100nF</field>
-        <field name="AssemblyNote"/>
+        <field name="MPN">CL05B104KO5NNNC</field>
+        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
         <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="100nF"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="MPN" value="CL05B104KO5NNNC"/>
+      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="capacitor cap"/>
@@ -1104,14 +1104,14 @@
       <datasheet>https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF</datasheet>
       <fields>
         <field name="MPN">ESD9B5.0ST5G</field>
-        <field name="AssemblyNote">Move original 15 pF TVS to USB power rail</field>
+        <field name="AssemblyNote">LCSC C111566 (or domestic SOD-923 5 V bidirectional TVS); USB VBUS ESD protection.</field>
         <field name="Footprint">Diode_SMD:D_SOD-923</field>
         <field name="Datasheet">https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Diode__ESD9B5.0ST5G" description="ESD protection diode, 5.0Vrwm, SOD-923"/>
       <property name="MPN" value="ESD9B5.0ST5G"/>
-      <property name="AssemblyNote" value="Move original 15 pF TVS to USB power rail"/>
+      <property name="AssemblyNote" value="LCSC C111566 (or domestic SOD-923 5 V bidirectional TVS); USB VBUS ESD protection."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="diode TVS ESD"/>
@@ -1133,14 +1133,14 @@
       <datasheet>https://www.st.com/resource/en/datasheet/usblc6-2.pdf</datasheet>
       <fields>
         <field name="MPN">USBLC6-2SC6</field>
-        <field name="AssemblyNote"/>
+        <field name="AssemblyNote">LCSC C2827654 (TECH PUBLIC) or C2687116 (UMW); SOT-23-6 USB 2.0 ESD array.</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
         <field name="Datasheet">https://www.st.com/resource/en/datasheet/usblc6-2.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Power_Protection__USBLC6-2SC6" description="Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"/>
       <property name="MPN" value="USBLC6-2SC6"/>
-      <property name="AssemblyNote" value=""/>
+      <property name="AssemblyNote" value="LCSC C2827654 (TECH PUBLIC) or C2687116 (UMW); SOT-23-6 USB 2.0 ESD array."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="usb ethernet video"/>
@@ -1161,19 +1161,19 @@
       </units>
     </comp>
     <comp ref="D5">
-      <value>BAT760-7</value>
+      <value>1N5819WS</value>
       <footprint>Diode_SMD:D_SOD-323</footprint>
       <datasheet>https://www.diodes.com/datasheet/download/BAT760.pdf</datasheet>
       <fields>
-        <field name="MPN">BAT760-7</field>
-        <field name="AssemblyNote">Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed</field>
+        <field name="MPN">1N5819WS</field>
+        <field name="AssemblyNote">LCSC C191023; SOD-323 40 V 1 A Schottky diode; blocks USB VBUS backfeed.</field>
         <field name="Footprint">Diode_SMD:D_SOD-323</field>
         <field name="Datasheet">https://www.diodes.com/datasheet/download/BAT760.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__D_Schottky" description="Schottky diode"/>
-      <property name="MPN" value="BAT760-7"/>
-      <property name="AssemblyNote" value="Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed"/>
+      <property name="MPN" value="1N5819WS"/>
+      <property name="AssemblyNote" value="LCSC C191023; SOD-323 40 V 1 A Schottky diode; blocks USB VBUS backfeed."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="diode Schottky"/>
@@ -1190,19 +1190,19 @@
       </units>
     </comp>
     <comp ref="J1">
-      <value>USB4105-GF-A</value>
-      <footprint>Pico:USB_C_GCT_USB4105_GroundCorner</footprint>
-      <datasheet>https://gct.co/files/drawings/usb4105.pdf</datasheet>
+      <value>TYPE-C-31-M-12</value>
+      <footprint>Pico:USB_C_HRO_TYPE-C-31-M-12</footprint>
+      <datasheet>http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf</datasheet>
       <fields>
-        <field name="MPN">USB4105-GF-A</field>
-        <field name="AssemblyNote">Four GND contact numbers share two lands. Local relief on the two peg-facing corners; peg centres, hole diameters, shell anchors and contact pitch follow GCT USB4105.</field>
-        <field name="Footprint">Pico:USB_C_GCT_USB4105_GroundCorner</field>
-        <field name="Datasheet">https://gct.co/files/drawings/usb4105.pdf</field>
+        <field name="MPN">TYPE-C-31-M-12</field>
+        <field name="AssemblyNote">LCSC C165948; HRO 16P USB 2.0 Type-C receptacle, 0.65 mm NPTH pegs with 0.395 mm ground-pad clearance.</field>
+        <field name="Footprint">Pico:USB_C_HRO_TYPE-C-31-M-12</field>
+        <field name="Datasheet">http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Connector__USB_C_Receptacle_USB2.0_16P" description="USB 2.0-only 16P Type-C Receptacle connector"/>
-      <property name="MPN" value="USB4105-GF-A"/>
-      <property name="AssemblyNote" value="Four GND contact numbers share two lands. Local relief on the two peg-facing corners; peg centres, hole diameters, shell anchors and contact pitch follow GCT USB4105."/>
+      <property name="MPN" value="TYPE-C-31-M-12"/>
+      <property name="AssemblyNote" value="LCSC C165948; HRO 16P USB 2.0 Type-C receptacle, 0.65 mm NPTH pegs with 0.395 mm ground-pad clearance."/>
       <property name="Sheetname" value="Power, USB and interfaces"/>
       <property name="Sheetfile" value="power-io.kicad_sch"/>
       <property name="ki_keywords" value="usb universal serial bus type-C USB2.0"/>

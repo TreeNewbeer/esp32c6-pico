@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "10d0c1a083c01ece798b1b2f3c742e0d35478528da6573c5151e5be1800b55bb",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "d52ea65889cdaeba203e84d59bcc536c494b008832572551fe01039f290be23b",
+    "power-io.kicad_sch": "4a9189ceffaaba817947f4c561733a25b5cc1309af85d8b22f9fef8087d3baed",
+    "design-spec.json": "f05692ae9efcbee9aab12869caaeecd635135f09aaacd9cde25796defcc6a66a",
+    "output/bom.csv": "7c79464fa21ed7778a87d9411766edee71c7364b038cba4181bdcc713403c081",
+    "output/netlist.xml": "c2227b96b46814008e1d42e2b5d42b713c681ff33b164b0d8bedebb04bc4e979",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "7cb365140d74c21f229409ee3048ff8eed2da7d1a84a4ff9dd112d6df8b130b7",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "aa1c2d64b3fa53d4af53844dcce5d68cd2700c3d874849f385f635adfb4a2f6e"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261210_tl_xtal_oval_sw.zip",
+    "zip_sha256": "1dfb5678f4b49d548130454a27910331c5b90946ab9b0e1a056dd5b2f02c055d",
+    "board_sha256": "158c0d9d2587f61b36ca2a66dc2f381c697b800ec8b81d33946e5b87cb422637"
+  },
+  "zip_sha256": "3c11cd5bef2810f1510fcaeed87b9d8ed7a6844859d37245229cd9c0225713c1",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "03e26f9d137cf0495f712469b5a2860275c34b287949ef6d62a9ed7342bf7680",
+    "output/esp32-c6-pico-B_Cu.gbl": "3683bea501eac3707d3699c4c46a58ecee72979ee00f8d049ac3101456ce3959",
+    "output/esp32-c6-pico-B_Mask.gbs": "d8981e493c171fbd87565caadf1c2ac6fe9612943e2ad5a9ef66160b0d501edc",
+    "output/esp32-c6-pico-B_Paste.gbp": "f5809a5e3c7d883743b26c4bfb9802952821a0cf61d9f21acb1ea85d40864aac",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "e51cf56d91095f301aa662ce07ab5cea877ce30b7ea3688abdcd2737366ac5c7",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "6cd3f84ea1bfc65b2aac973acf0d7e613902ba1c2151464acc0c932f09dd4df9",
+    "output/esp32-c6-pico-F_Cu.gtl": "2f57dd575e0f9cdb6ec06b40830936eefcb0e05096ad5ffa66b672e6c5f1b027",
+    "output/esp32-c6-pico-F_Mask.gts": "8eb510c56d4aa3fb0b5658c8c0212d632b95a0c11a26f2639ddde48ab52cf607",
+    "output/esp32-c6-pico-F_Paste.gtp": "12881c71ffc7cf7536d44ae6e95d76c67770ee61986668197a7504b1f32b93e0",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "b95069b8a2fa290128415be40a6849cca7d2017d4a5d0fda9c75611d228f363a",
+    "output/esp32-c6-pico-In1_Cu.g1": "3acf79ee4d8ab94ffb42b86a194e1de5d0cadda4d78053feb5610b8904359dfe",
+    "output/esp32-c6-pico-In2_Cu.g2": "ce80eb4544d65285fe76a6bbf890c12b2586af3f14744fbba7b74867a5d37de2",
+    "output/esp32-c6-pico-NPTH.drl": "b2ee3effb3eb0afdb42d1d8ba1a9b7dfb998dd72517d4e072b11e52da13b0e8a",
+    "output/esp32-c6-pico-PTH.drl": "1001d90b21c6393cc2d82c76f4b409a422422b55cab48a61e5bab7ffa6a03217",
+    "output/esp32-c6-pico-job.gbrjob": "0062f4aa1b3e5a2dc2132bf69e058afbc5e970e7073a4e726fa528bde89f8a2b"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 74,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 104,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 74,
+      "esp32-c6-pico-In1_Cu.g1": 74,
+      "esp32-c6-pico-In2_Cu.g2": 74,
+      "esp32-c6-pico-B_Cu.gbl": 74
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9
+  },
+  "summary_of_changes": {
+    "usb_c": "J1 replaced from GCT USB4105-GF-A (C3020560) to HRO TYPE-C-31-M-12 (LCSC C165948, footprint Pico:USB_C_HRO_TYPE-C-31-M-12 at (110.00, 135.10)); pad-to-NPTH clearance increased to 0.395 mm; VBUS_USB vias, USB_D-/D+, CC1/CC2 and In2.Cu +3V3 manually re-routed around new pegs and slots.",
+    "bom_costdown": "Unified all non-RF MLCCs onto Samsung LCSC basic/stock parts (C315248 10uF 10V x5 incl. C23; C52923 1uF 25V x4 incl. C14; C1525 100nF x6; C15195 10nF x1), replaced Y1 crystal with KYX K2B400000810 (C2835990), D4 with TECH PUBLIC USBLC6-2SC6 (C2827654), D5 with 1N5819WS (C191023), D2 with WS2812B-2020-V6 (C52917434). RF matching (AE1/L1/C2/C3/L2) remains 100% Murata/Walsin unchanged."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-10",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "158c0d9d2587f61b36ca2a66dc2f381c697b800ec8b81d33946e5b87cb422637",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "70ce4b616ddfaeb9b4709f9548af399a12a4e3588a1bc1082167788d3b5e9dde",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "design-spec.json": "3bdb5585a6917bb6dccbc5c1ce0250db1ef49580c6ec2020dfb7a1a34d6d47ae",
+    "output/bom.csv": "4e0ded0606959bb33c0915d1851168da9d9654fc48a3510bc382cac05824b90e",
+    "output/netlist.xml": "9b0a263bd5d2ae272a1bd7cb1958b305632107d92d7e4625e0626a84f95fdfd4",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "tools/verify_design.py": "da863729eebd94e472ae9ec2f46242567466e36cffc214a726903c402e031aa0"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261210_epad_full_45deg_r10.zip",
+    "zip_sha256": "f20cdf5a222b0f09b3317bbb549751ba85c7b9c70d38ba1459d9e05b7af8e59e",
+    "board_sha256": "8beee29366085155cb46f7d74cb8ac1cbba1ec75e65b7c74a1eac99707519de7"
+  },
+  "zip_sha256": "1dfb5678f4b49d548130454a27910331c5b90946ab9b0e1a056dd5b2f02c055d",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "9d0ab161488bf411a6de6d137b5a90c2fa41eebac2cdf9f3970eb7b185759264",
+    "output/esp32-c6-pico-B_Cu.gbl": "5ded484485b543ddfbaa56197cd15b67cb28cd252f96a0e8d0e63d94e3b8b551",
+    "output/esp32-c6-pico-B_Mask.gbs": "5e51c6a08d3f8757f176de53064ef242c333a614622fc8006fd01845bcc792da",
+    "output/esp32-c6-pico-B_Paste.gbp": "ffa3aa70c5f1dc9529265dbc2db996084d6cf7754e6756ba3af851aed97479c7",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "6d52e034334a76d12563830e5249dda4096f8b4738bb030c9cb3f4a4b816ebdf",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "a592a94b4ecfcf72f63e4d87eda639d95c75b45e0b37945b94aca7bd1c353011",
+    "output/esp32-c6-pico-F_Cu.gtl": "05030ac06aacba039d22f271908470c9fc95a468ec7790f661acd160625c41d7",
+    "output/esp32-c6-pico-F_Mask.gts": "27aa2d9a49e6d251ce21a92ff5ec08025f1c0885314313a052ada90a692028b2",
+    "output/esp32-c6-pico-F_Paste.gtp": "d61a6d67e87db2032988726cccda81f7800d9484cadc17078530082ddd7e7c86",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "f7cfe30797482bd917559117708075f9355927b8f8507f24c61bcd0473c31df0",
+    "output/esp32-c6-pico-In1_Cu.g1": "66daa2626b1128a00d3c808a3ef63f04d4c4ddb738d30193d0f4c0befd04b297",
+    "output/esp32-c6-pico-In2_Cu.g2": "7872ad7aaf886d3e1ae81aac02092edb7cd8fcf76e9ea4906c180483c1819634",
+    "output/esp32-c6-pico-NPTH.drl": "53806df8f790142f7c25427088765f292e4a243293570529235a0b012a0e15f5",
+    "output/esp32-c6-pico-PTH.drl": "854bf228e63262b7df3d42d1ebff0e7f46fc50c5fb66abd90e56d79b33b85a26",
+    "output/esp32-c6-pico-job.gbrjob": "1c5736dd30e5b98c85c28e265bab8cef7889502e83ba1cd436b67974f9593985"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 74,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 104,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 74,
+      "esp32-c6-pico-In1_Cu.g1": 74,
+      "esp32-c6-pico-In2_Cu.g2": 74,
+      "esp32-c6-pico-B_Cu.gbl": 74
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9
+  },
+  "summary_of_changes": {
+    "top_left": "R7/C12/C9/C10/R9 uniformly aligned at X=104.40 mm (1.00 mm pitch) with straight +3V3 spine; C8 GND via moved from (103.52,114.66) to (105.55,116.75) lifting J2.1-to-+3V3 clearance from 0.197 to 0.555 mm; CHIP_EN routed directly on F.Cu (R7.2->C21.1->U1.4) deleting redundant via (107.74,115.74) (total vias 75->74).",
+    "r18_c14_xtal": "C14 moved vertical (90 deg) beside C15 at (112.55,114.08); R18 aligned dead-level with C4 at (113.96,114.75) 0 deg; XTAL_P/XTAL_LOAD_P/XTAL_N straightened on F.Cu with 0 vias, reducing total crystal copper from 13.912 to 12.374 mm (-1.538 mm).",
+    "oval_tactile_switches": "SW1 (RESET) at (107.15,124.55) and SW2 (BOOT) at (112.88,124.55) updated to YIYUAN YTS1T0163ABJ00 (LCSC C3001423, 4.2x3.2x2.5 mm black oval tactile switch, footprint Button_Switch_SMD:SW_SPST_PTS810); R14 nudged to (111.80,122.235) and 3 nearby vias (CHIP_EN/GND/U0TXD) manually relocated; RF, V3A and USB D+/D- traces 100% unchanged."
+  }
+}

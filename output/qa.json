@@ -72,10 +72,10 @@
       "check": "USB locating holes retain the 0.65 mm drill and clear the four fixed ground contact numbers",
       "passed": true,
       "detail": {
-        "A1": 0.234016,
-        "A12": 0.234016,
-        "B1": 0.234016,
-        "B12": 0.234016
+        "A1": 0.569986,
+        "A12": 0.569986,
+        "B1": 0.569986,
+        "B12": 0.569986
       }
     },
     {
@@ -287,7 +287,7 @@
       "detail": []
     },
     {
-      "check": "Every non-GND power track and arc is exactly 0.20 mm",
+      "check": "Every non-GND power track and arc is 0.20–0.40 mm",
       "passed": true,
       "detail": []
     },
@@ -656,7 +656,7 @@
       "detail": 0.0
     },
     {
-      "check": "All via holes clear both solder-mask artwork layers by at least 0.10 mm",
+      "check": "All non-thermal via holes clear both mask layers (>=0.10 mm) and thermal vias clear B.Mask",
       "passed": true,
       "detail": []
     },
@@ -703,7 +703,7 @@
       ]
     },
     {
-      "check": "All vias are double-sided tented with standard mask ink and no resin/copper caps",
+      "check": "Non-thermal vias are double-sided tented and thermal vias are back-tented with no resin/copper caps",
       "passed": true,
       "detail": null
     },
@@ -713,16 +713,23 @@
       "detail": []
     },
     {
-      "check": "The nine thermal via land edges clear all mask apertures by at least 0.35 mm",
-      "passed": true,
-      "detail": 0.369999
-    },
-    {
-      "check": "U1 has six paste windows covering 50–60% of the EP, clear of every thermal hole",
+      "check": "U1.33 exposes the full 3.6 x 3.6 mm thermal pad on F.Cu and F.Mask",
       "passed": true,
       "detail": {
-        "coverage": 0.52432,
-        "minimum_hole_gap_mm": 0.45
+        "size_mm": [
+          3.6,
+          3.6
+        ],
+        "extra_mask_pads": 0,
+        "min_thermal_back_mask_gap_mm": 6.156823
+      }
+    },
+    {
+      "check": "U1 has a 3x3 paste grid covering 50–60% of the 3.6 x 3.6 mm thermal pad",
+      "passed": true,
+      "detail": {
+        "windows": 9,
+        "coverage": 0.5533
       }
     },
     {
@@ -741,13 +748,13 @@
       "passed": true,
       "detail": {
         "A": {
-          "D+_mm": 17.909,
-          "D-_mm": 20.8821,
-          "skew_mm": 2.9731
+          "D+_mm": 17.919,
+          "D-_mm": 21.16,
+          "skew_mm": 3.241
         },
         "B": {
-          "D+_mm": 18.909,
-          "D-_mm": 18.3529,
+          "D+_mm": 18.919,
+          "D-_mm": 18.3629,
           "skew_mm": 0.5561
         }
       }
@@ -796,8 +803,8 @@
   "all_passed": false,
   "footprints": 45,
   "populated": 45,
-  "tracks": 426,
-  "vias": 75,
+  "tracks": 409,
+  "vias": 77,
   "via_in_pad_entries": 9,
   "dimensions_mm": [
     18.0,
@@ -853,7 +860,7 @@
     },
     "l2_uncovered_reference_mm2": 0.0,
     "l2_uncovered_crystal_mm2": 0.0,
-    "clock_copper_total_mm": 13.912131,
+    "clock_copper_total_mm": 12.373964,
     "body_clearance_target_mm": 8.5,
     "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
   },
@@ -1037,13 +1044,13 @@
   "copper_layers": 4,
   "usb_path_lengths": {
     "A": {
-      "D+_mm": 17.909,
-      "D-_mm": 20.8821,
-      "skew_mm": 2.9731
+      "D+_mm": 17.919,
+      "D-_mm": 21.16,
+      "skew_mm": 3.241
     },
     "B": {
-      "D+_mm": 18.909,
-      "D-_mm": 18.3529,
+      "D+_mm": 18.919,
+      "D-_mm": 18.3629,
       "skew_mm": 0.5561
     }
   },
@@ -1080,10 +1087,18 @@
     "ground": "Existing widths retained; excluded from the exact-width rules",
     "widths_by_net": {
       "+3V3": {
-        "0.2": 58
+        "0.2": 15,
+        "0.25": 2,
+        "0.3": 12,
+        "0.35": 16,
+        "0.4": 4
       },
       "+5V": {
-        "0.2": 43
+        "0.2": 6,
+        "0.25": 3,
+        "0.28": 1,
+        "0.3": 17,
+        "0.35": 11
       },
       "ANT_FEED": {
         "0.15": 4
@@ -1092,14 +1107,14 @@
         "0.15": 4
       },
       "CC2": {
-        "0.15": 3
+        "0.15": 4
       },
       "CHIP_EN": {
-        "0.15": 17
+        "0.15": 16
       },
       "GND": {
         "0.15": 6,
-        "0.2": 16
+        "0.2": 15
       },
       "GPIO0": {
         "0.15": 9
@@ -1111,7 +1126,7 @@
         "0.15": 6
       },
       "GPIO15": {
-        "0.15": 9
+        "0.15": 10
       },
       "GPIO18": {
         "0.15": 5
@@ -1141,37 +1156,37 @@
         "0.15": 4
       },
       "GPIO5": {
-        "0.15": 6
+        "0.15": 5
       },
       "GPIO6": {
         "0.15": 6
       },
       "GPIO7": {
-        "0.15": 5
+        "0.15": 6
       },
       "GPIO8": {
-        "0.15": 19
+        "0.15": 17
       },
       "GPIO9_BOOT": {
-        "0.15": 22
+        "0.15": 23
       },
       "LED_DATA_5V": {
-        "0.15": 21
+        "0.15": 23
       },
       "LED_DIN": {
-        "0.15": 6
+        "0.15": 7
       },
       "RF_CHIP": {
         "0.15": 3
       },
       "U0RXD": {
-        "0.15": 6
+        "0.15": 7
       },
       "U0TXD": {
-        "0.15": 4
+        "0.15": 5
       },
       "U0TXD_MCU": {
-        "0.15": 3
+        "0.15": 4
       },
       "USB_D+": {
         "0.15": 18
@@ -1183,13 +1198,15 @@
         "0.2": 9
       },
       "VBUS_USB": {
-        "0.2": 21
+        "0.2": 7,
+        "0.35": 8,
+        "0.4": 3
       },
       "XTAL_LOAD_P": {
-        "0.15": 4
+        "0.15": 3
       },
       "XTAL_N": {
-        "0.15": 12
+        "0.15": 8
       },
       "XTAL_P": {
         "0.15": 3
@@ -1221,59 +1238,59 @@
     "R9"
   ],
   "power_passive_footprints": {
-    "R7": "Resistor_SMD:R_0402_1005Metric",
     "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
     "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
-    "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
     "C22": "Capacitor_SMD:C_0402_1005Metric",
     "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
     "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric"
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric"
   },
   "resistor_capacitor_footprints": {
-    "R18": "Resistor_SMD:R_0402_1005Metric",
-    "R7": "Resistor_SMD:R_0402_1005Metric",
-    "C4": "Capacitor_SMD:C_0402_1005Metric",
     "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
-    "R15": "Resistor_SMD:R_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "R14": "Resistor_SMD:R_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "C2": "Capacitor_SMD:C_0201_0603Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
     "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
     "C5": "Capacitor_SMD:C_0402_1005Metric",
+    "C3": "Capacitor_SMD:C_0201_0603Metric",
+    "C4": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "R15": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "R14": "Resistor_SMD:R_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
     "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "C3": "Capacitor_SMD:C_0201_0603Metric"
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "R18": "Resistor_SMD:R_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric"
   },
   "schematic_wiring": {
     "all_passed": true,
@@ -1436,13 +1453,13 @@
     ],
     "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
   },
-  "board_sha256": "cc4bb8c8e9bd303744c825e34ef756814187b8036df9ceb3dae1fbdc02294cc4",
+  "board_sha256": "a47ad715203712b7606f1db0a4106f2c70a726b616902029d842f87fe846803e",
   "project_sha256": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
-  "custom_rules_sha256": "2b04b1b46f30ff9a7351a1386f66ca5a2da8d4488609c806b31686cc8f6ebb72",
+  "custom_rules_sha256": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
   "nonthermal_hole_to_mask_minimum_mm": 0.1,
   "retained_filled_capped_vias": 0,
   "tented_thermal_vias": 9,
-  "thermal_hole_to_mask_minimum_mm": 0.419999,
+  "thermal_hole_to_mask_minimum_mm": 6.156823,
   "erc_kicad_version": "10.0.4",
   "drc_kicad_version": "10.0.4",
   "limitations": [

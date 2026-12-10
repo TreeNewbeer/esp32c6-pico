@@ -670,7 +670,8 @@
 				)
 				(polyline
 					(pts
-						(xy -8.89 -3.81) (xy -8.89 3.81)
+						(xy -8.89 -3.81)
+						(xy -8.89 3.81)
 					)
 					(stroke
 						(width 0.508)
@@ -765,7 +766,8 @@
 				)
 				(polyline
 					(pts
-						(xy -5.08 3.81) (xy -5.08 -3.81)
+						(xy -5.08 3.81)
+						(xy -5.08 -3.81)
 					)
 					(stroke
 						(width 0.508)
@@ -788,7 +790,10 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+						(xy -1.27 4.318)
+						(xy 0 6.858)
+						(xy 1.27 4.318)
+						(xy -1.27 4.318)
 					)
 					(stroke
 						(width 0.254)
@@ -800,7 +805,9 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+						(xy 0 -2.032)
+						(xy 2.54 0.508)
+						(xy 2.54 1.778)
 					)
 					(stroke
 						(width 0.508)
@@ -812,7 +819,9 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
+						(xy 0 -3.302)
+						(xy -2.54 -0.762)
+						(xy -2.54 0.508)
 					)
 					(stroke
 						(width 0.508)
@@ -824,7 +833,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -5.842) (xy 0 4.318)
+						(xy 0 -5.842)
+						(xy 0 4.318)
 					)
 					(stroke
 						(width 0.508)
@@ -1266,7 +1276,8 @@
 			(symbol "Device__C_Small_0_1"
 				(polyline
 					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
+						(xy -1.524 0.508)
+						(xy 1.524 0.508)
 					)
 					(stroke
 						(width 0.3048)
@@ -1278,7 +1289,8 @@
 				)
 				(polyline
 					(pts
-						(xy -1.524 -0.508) (xy 1.524 -0.508)
+						(xy -1.524 -0.508)
+						(xy 1.524 -0.508)
 					)
 					(stroke
 						(width 0.3302)
@@ -1420,7 +1432,12 @@
 			(symbol "Device__D_Schottky_0_1"
 				(polyline
 					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635)
 					)
 					(stroke
 						(width 0.254)
@@ -1432,7 +1449,10 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1444,7 +1464,8 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy 1.27 0)
+						(xy -1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -1727,7 +1748,10 @@
 			(symbol "Diode__ESD9B5.0ST5G_0_1"
 				(polyline
 					(pts
-						(xy -2.54 -1.27) (xy 0 0) (xy -2.54 1.27) (xy -2.54 -1.27)
+						(xy -2.54 -1.27)
+						(xy 0 0)
+						(xy -2.54 1.27)
+						(xy -2.54 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -1739,7 +1763,10 @@
 				)
 				(polyline
 					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+						(xy 0.508 1.27)
+						(xy 0 1.27)
+						(xy 0 -1.27)
+						(xy -0.508 -1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -1751,7 +1778,8 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 0) (xy -1.27 0)
+						(xy 1.27 0)
+						(xy -1.27 0)
 					)
 					(stroke
 						(width 0)
@@ -1763,7 +1791,10 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27) (xy 0 0) (xy 2.54 1.27)
+						(xy 2.54 1.27)
+						(xy 2.54 -1.27)
+						(xy 0 0)
+						(xy 2.54 1.27)
 					)
 					(stroke
 						(width 0.2032)
@@ -2306,7 +2337,8 @@
 			(symbol "power__+3V3_0_1"
 				(polyline
 					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
+						(xy -0.762 1.27)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2318,7 +2350,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
+						(xy 0 2.54)
+						(xy 0.762 1.27)
 					)
 					(stroke
 						(width 0)
@@ -2330,7 +2363,8 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 2.54)
+						(xy 0 0)
+						(xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -2445,7 +2479,12 @@
 			(symbol "power__GND_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
 					)
 					(stroke
 						(width 0)
@@ -2580,7 +2619,12 @@
 			(symbol "power__PWR_FLAG_0_1"
 				(polyline
 					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
 					)
 					(stroke
 						(width 0)
@@ -2710,7 +2754,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 203.2) (xy 88.9 203.2)
+			(xy 73.66 203.2)
+			(xy 88.9 203.2)
 		)
 		(stroke
 			(width 0)
@@ -2720,7 +2765,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 198.12) (xy 88.9 198.12)
+			(xy 73.66 198.12)
+			(xy 88.9 198.12)
 		)
 		(stroke
 			(width 0)
@@ -2730,7 +2776,8 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 175.26) (xy 279.4 180.34)
+			(xy 279.4 175.26)
+			(xy 279.4 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2740,7 +2787,8 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 35.56) (xy 66.04 69.85)
+			(xy 66.04 35.56)
+			(xy 66.04 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2750,7 +2798,8 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 68.58) (xy 365.76 68.58)
+			(xy 344.17 68.58)
+			(xy 365.76 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2760,7 +2809,8 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 35.56) (xy 137.16 35.56)
+			(xy 66.04 35.56)
+			(xy 137.16 35.56)
 		)
 		(stroke
 			(width 0)
@@ -2770,7 +2820,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 193.04) (xy 88.9 193.04)
+			(xy 73.66 193.04)
+			(xy 88.9 193.04)
 		)
 		(stroke
 			(width 0)
@@ -2780,7 +2831,8 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 48.26) (xy 114.3 48.26)
+			(xy 111.76 48.26)
+			(xy 114.3 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2790,7 +2842,8 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 175.26) (xy 330.2 180.34)
+			(xy 330.2 175.26)
+			(xy 330.2 180.34)
 		)
 		(stroke
 			(width 0)
@@ -2800,7 +2853,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 190.5) (xy 129.54 190.5)
+			(xy 114.3 190.5)
+			(xy 129.54 190.5)
 		)
 		(stroke
 			(width 0)
@@ -2810,7 +2864,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 195.58) (xy 88.9 195.58)
+			(xy 73.66 195.58)
+			(xy 88.9 195.58)
 		)
 		(stroke
 			(width 0)
@@ -2820,7 +2875,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 53.34) (xy 220.98 67.31)
+			(xy 220.98 53.34)
+			(xy 220.98 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2830,7 +2886,8 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 48.26) (xy 106.68 48.26)
+			(xy 96.52 48.26)
+			(xy 106.68 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2840,7 +2897,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 187.96) (xy 88.9 187.96)
+			(xy 73.66 187.96)
+			(xy 88.9 187.96)
 		)
 		(stroke
 			(width 0)
@@ -2850,7 +2908,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 190.5) (xy 88.9 190.5)
+			(xy 73.66 190.5)
+			(xy 88.9 190.5)
 		)
 		(stroke
 			(width 0)
@@ -2860,7 +2919,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 187.96) (xy 129.54 187.96)
+			(xy 114.3 187.96)
+			(xy 129.54 187.96)
 		)
 		(stroke
 			(width 0)
@@ -2870,7 +2930,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 200.66) (xy 129.54 200.66)
+			(xy 114.3 200.66)
+			(xy 129.54 200.66)
 		)
 		(stroke
 			(width 0)
@@ -2880,7 +2941,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 87.63) (xy 76.2 90.17)
+			(xy 76.2 87.63)
+			(xy 76.2 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2890,7 +2952,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 74.93) (xy 220.98 80.01)
+			(xy 220.98 74.93)
+			(xy 220.98 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2900,7 +2963,8 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 78.74) (xy 336.55 83.82)
+			(xy 336.55 78.74)
+			(xy 336.55 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2910,7 +2974,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 185.42) (xy 88.9 185.42)
+			(xy 73.66 185.42)
+			(xy 88.9 185.42)
 		)
 		(stroke
 			(width 0)
@@ -2920,7 +2985,8 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 68.58) (xy 317.5 71.12)
+			(xy 317.5 68.58)
+			(xy 317.5 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2930,7 +2996,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 177.8) (xy 129.54 177.8)
+			(xy 114.3 177.8)
+			(xy 129.54 177.8)
 		)
 		(stroke
 			(width 0)
@@ -2940,7 +3007,8 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 48.26) (xy 88.9 48.26)
+			(xy 86.36 48.26)
+			(xy 88.9 48.26)
 		)
 		(stroke
 			(width 0)
@@ -2950,7 +3018,8 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 35.56) (xy 137.16 72.39)
+			(xy 137.16 35.56)
+			(xy 137.16 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2960,7 +3029,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 69.85) (xy 66.04 69.85)
+			(xy 60.96 69.85)
+			(xy 66.04 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2970,7 +3040,8 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 91.44) (xy 172.72 96.52)
+			(xy 172.72 91.44)
+			(xy 172.72 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2980,7 +3051,8 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 68.58) (xy 328.93 68.58)
+			(xy 317.5 68.58)
+			(xy 328.93 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2990,7 +3062,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 107.95) (xy 45.72 114.3)
+			(xy 45.72 107.95)
+			(xy 45.72 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3000,7 +3073,8 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 175.26) (xy 355.6 180.34)
+			(xy 355.6 175.26)
+			(xy 355.6 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3010,7 +3084,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 182.88) (xy 88.9 182.88)
+			(xy 73.66 182.88)
+			(xy 88.9 182.88)
 		)
 		(stroke
 			(width 0)
@@ -3020,7 +3095,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 82.55) (xy 81.28 82.55)
+			(xy 60.96 82.55)
+			(xy 81.28 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3030,7 +3106,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 182.88) (xy 129.54 182.88)
+			(xy 114.3 182.88)
+			(xy 129.54 182.88)
 		)
 		(stroke
 			(width 0)
@@ -3040,7 +3117,8 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 48.26) (xy 96.52 77.47)
+			(xy 96.52 48.26)
+			(xy 96.52 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3050,7 +3128,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 180.34) (xy 129.54 180.34)
+			(xy 114.3 180.34)
+			(xy 129.54 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3060,7 +3139,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 175.26) (xy 88.9 175.26)
+			(xy 73.66 175.26)
+			(xy 88.9 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3070,7 +3150,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 177.8) (xy 88.9 177.8)
+			(xy 73.66 177.8)
+			(xy 88.9 177.8)
 		)
 		(stroke
 			(width 0)
@@ -3080,7 +3161,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 68.58) (xy 307.34 81.28)
+			(xy 307.34 68.58)
+			(xy 307.34 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3090,7 +3172,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 53.34) (xy 307.34 68.58)
+			(xy 307.34 53.34)
+			(xy 307.34 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3100,7 +3183,8 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 114.3) (xy 45.72 114.3)
+			(xy 38.1 114.3)
+			(xy 45.72 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3110,7 +3194,8 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 53.34) (xy 220.98 53.34)
+			(xy 218.44 53.34)
+			(xy 220.98 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3120,7 +3205,8 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 114.3) (xy 45.72 119.38)
+			(xy 45.72 114.3)
+			(xy 45.72 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3130,7 +3216,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 200.66) (xy 88.9 200.66)
+			(xy 73.66 200.66)
+			(xy 88.9 200.66)
 		)
 		(stroke
 			(width 0)
@@ -3140,7 +3227,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 53.34) (xy 267.97 53.34)
+			(xy 220.98 53.34)
+			(xy 267.97 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3150,7 +3238,8 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 53.34) (xy 307.34 53.34)
+			(xy 275.59 53.34)
+			(xy 307.34 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3160,7 +3249,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 203.2) (xy 129.54 203.2)
+			(xy 114.3 203.2)
+			(xy 129.54 203.2)
 		)
 		(stroke
 			(width 0)
@@ -3170,7 +3260,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 87.63) (xy 76.2 87.63)
+			(xy 60.96 87.63)
+			(xy 76.2 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3180,7 +3271,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 90.17) (xy 76.2 90.17)
+			(xy 60.96 90.17)
+			(xy 76.2 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3190,7 +3282,8 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 71.12) (xy 328.93 71.12)
+			(xy 317.5 71.12)
+			(xy 328.93 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3200,7 +3293,8 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 86.36) (xy 365.76 91.44)
+			(xy 365.76 86.36)
+			(xy 365.76 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3210,7 +3304,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 198.12) (xy 129.54 198.12)
+			(xy 114.3 198.12)
+			(xy 129.54 198.12)
 		)
 		(stroke
 			(width 0)
@@ -3220,7 +3315,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 77.47) (xy 96.52 77.47)
+			(xy 60.96 77.47)
+			(xy 96.52 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3230,7 +3326,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 48.26) (xy 73.66 74.93)
+			(xy 73.66 48.26)
+			(xy 73.66 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3240,7 +3337,8 @@
 	)
 	(wire
 		(pts
-			(xy 254 175.26) (xy 254 180.34)
+			(xy 254 175.26)
+			(xy 254 180.34)
 		)
 		(stroke
 			(width 0)
@@ -3250,7 +3348,8 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 120.65 82.55)
+			(xy 81.28 82.55)
+			(xy 120.65 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3260,7 +3359,8 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 107.95) (xy 38.1 114.3)
+			(xy 38.1 107.95)
+			(xy 38.1 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3270,7 +3370,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 85.09) (xy 81.28 85.09)
+			(xy 60.96 85.09)
+			(xy 81.28 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3280,7 +3381,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 86.36) (xy 307.34 91.44)
+			(xy 307.34 86.36)
+			(xy 307.34 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3290,7 +3392,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 74.93) (xy 73.66 74.93)
+			(xy 60.96 74.93)
+			(xy 73.66 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3300,7 +3403,8 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 102.87) (xy 137.16 107.95)
+			(xy 137.16 102.87)
+			(xy 137.16 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3310,7 +3414,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 175.26) (xy 129.54 175.26)
+			(xy 114.3 175.26)
+			(xy 129.54 175.26)
 		)
 		(stroke
 			(width 0)
@@ -3320,7 +3425,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 48.26) (xy 114.3 53.34)
+			(xy 114.3 48.26)
+			(xy 114.3 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3330,7 +3436,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 48.26) (xy 81.28 48.26)
+			(xy 73.66 48.26)
+			(xy 81.28 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3340,7 +3447,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 48.26) (xy 88.9 53.34)
+			(xy 88.9 48.26)
+			(xy 88.9 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3350,7 +3458,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 90.17) (xy 120.65 90.17)
+			(xy 76.2 90.17)
+			(xy 120.65 90.17)
 		)
 		(stroke
 			(width 0)
@@ -3360,7 +3469,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 195.58) (xy 129.54 195.58)
+			(xy 114.3 195.58)
+			(xy 129.54 195.58)
 		)
 		(stroke
 			(width 0)
@@ -3370,7 +3480,8 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 82.55) (xy 81.28 85.09)
+			(xy 81.28 82.55)
+			(xy 81.28 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3380,7 +3491,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 193.04) (xy 129.54 193.04)
+			(xy 114.3 193.04)
+			(xy 129.54 193.04)
 		)
 		(stroke
 			(width 0)
@@ -3390,7 +3502,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 68.58) (xy 317.5 68.58)
+			(xy 307.34 68.58)
+			(xy 317.5 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3400,7 +3513,8 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 185.42) (xy 129.54 185.42)
+			(xy 114.3 185.42)
+			(xy 129.54 185.42)
 		)
 		(stroke
 			(width 0)
@@ -3410,7 +3524,8 @@
 	)
 	(wire
 		(pts
-			(xy 365.76 68.58) (xy 365.76 81.28)
+			(xy 365.76 68.58)
+			(xy 365.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3420,7 +3535,8 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 180.34) (xy 88.9 180.34)
+			(xy 73.66 180.34)
+			(xy 88.9 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4153,7 +4269,7 @@
 				)
 			)
 		)
-		(property "Value" "USB4105-GF-A"
+		(property "Value" "TYPE-C-31-M-12"
 			(at 45.72 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,7 +4279,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Pico:USB_C_GCT_USB4105_GroundCorner"
+		(property "Footprint" "Pico:USB_C_HRO_TYPE-C-31-M-12"
 			(at 45.72 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4174,7 +4290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://gct.co/files/drawings/usb4105.pdf"
+		(property "Datasheet" "http://www.krhro.com/uploads/soft/180320/1-1P320120243.pdf"
 			(at 45.72 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4195,7 +4311,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB4105-GF-A"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 45.72 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4206,7 +4322,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "Four GND contact numbers share two lands. Local relief on the two peg-facing corners; peg centres, hole diameters, shell anchors and contact pitch follow GCT USB4105."
+		(property "AssemblyNote" "LCSC C165948; HRO 16P USB 2.0 Type-C receptacle, 0.65 mm NPTH pegs with 0.395 mm ground-pad clearance."
 			(at 45.72 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4711,7 +4827,7 @@
 				)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 370.205 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +4869,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM158R61A226ME15D"
+		(property "MPN" "CL05A106MP5NUNC"
 			(at 365.76 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -4764,7 +4880,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "AP2112 VOUT, 22 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at 3.3 V; consumer/mobile grade."
+		(property "AssemblyNote" "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
 			(at 365.76 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5085,7 +5201,7 @@
 				)
 			)
 		)
-		(property "Value" "BAT760-7"
+		(property "Value" "1N5819WS"
 			(at 271.78 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5127,7 +5243,7 @@
 				)
 			)
 		)
-		(property "MPN" "BAT760-7"
+		(property "MPN" "1N5819WS"
 			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5138,7 +5254,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed"
+		(property "AssemblyNote" "LCSC C191023; SOD-323 40 V 1 A Schottky diode; blocks USB VBUS backfeed."
 			(at 271.78 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5701,7 +5817,7 @@
 				)
 			)
 		)
-		(property "MPN" "100nF"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5712,7 +5828,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" ""
+		(property "AssemblyNote" "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
 			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5887,7 +6003,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "Move original 15 pF TVS to USB power rail"
+		(property "AssemblyNote" "LCSC C111566 (or domestic SOD-923 5 V bidirectional TVS); USB VBUS ESD protection."
 			(at 220.98 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6692,7 +6808,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" ""
+		(property "AssemblyNote" "LCSC C2827654 (TECH PUBLIC) or C2687116 (UMW); SOT-23-6 USB 2.0 ESD array."
 			(at 134.62 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -6793,7 +6909,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM155R61A106ME11D"
+		(property "MPN" "CL05A106MP5NUNC"
 			(at 307.34 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -6804,7 +6920,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "AP2112 VIN, 10 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at the input rail."
+		(property "AssemblyNote" "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
 			(at 307.34 83.82 0)
 			(hide yes)
 			(show_name no)

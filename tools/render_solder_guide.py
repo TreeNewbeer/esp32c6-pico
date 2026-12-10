@@ -15,6 +15,7 @@ import html
 import io
 import math
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -39,16 +40,16 @@ BOARD_Y0_MM = 110.0
 BOARD_W_MM = 18.0
 BOARD_H_MM = 28.0
 
-# Verified orthographic pixel bounds in board-3d-top.png / board-3d-bottom.png (1120x1624)
-CROP_X0 = 149
-CROP_X1 = 970  # width = 821
-CROP_Y0 = 173
-CROP_Y1_TOP = 1470  # height = 1297 (includes USB-C overhang to y=1468)
-CROP_Y1_BOT = 1468  # height = 1295
-BOARD_PX_X0 = 149.1
-BOARD_PX_W = 820.8
-BOARD_PX_Y0 = 173.4
-BOARD_PX_H = 1277.1
+# Verified orthographic pixel bounds in board-3d-top.png / board-3d-bottom.png (1120x1624, zoom=0.80)
+CROP_X0 = 145
+CROP_X1 = 950  # width = 805
+CROP_Y0 = 174
+CROP_Y1_TOP = 1462  # height = 1288 (includes USB-C overhang below y=1425)
+CROP_Y1_BOT = 1460  # height = 1286
+BOARD_PX_X0 = 145.0
+BOARD_PX_W = 805.0
+BOARD_PX_Y0 = 174.0
+BOARD_PX_H = 1252.0
 
 # Canvas & board scale (CSS px, rendered at 2x -> 3120 x 2440 physical px)
 VIEW_W = 1560
@@ -144,14 +145,14 @@ def mask_board_to_b64(img_path: Path, crop_y1: int) -> str:
     arr = np.array(crop)
     h, w, _ = arr.shape
 
-    # Board rectangle covers y in [0 .. 1277] (since 1450 - 173 = 1277)
-    board_bottom_y = 1450 - CROP_Y0  # 1277
+    # Board rectangle covers y in [0 .. 1251] (since 1425 - 174 = 1251)
+    board_bottom_y = 1425 - CROP_Y0  # 1251
     mask = np.zeros((h, w), dtype=bool)
     mask[: board_bottom_y + 1, :] = True
 
-    # Keep metallic USB-C overhang below the bottom edge (x in [345..775] in original)
-    ux0 = 345 - CROP_X0
-    ux1 = 775 - CROP_X0
+    # Keep metallic USB-C overhang below the bottom edge
+    ux0 = 335 - CROP_X0
+    ux1 = 760 - CROP_X0
     sub = arr[board_bottom_y + 1 :, ux0:ux1, :3]
     # Silver/grey USB shell vs lavender shadow (lavender has B noticeably > R,G and lower luminance)
     r, g, b = sub[:, :, 0].astype(int), sub[:, :, 1].astype(int), sub[:, :, 2].astype(int)
@@ -358,11 +359,11 @@ def build_board_svg(front: dict[str, dict], top_b64: str) -> str:
     # 1. Passives & D3 (32 components)
     horizontal_passives = {
         "R7", "C12", "C9", "C10", "R9", "C21", "C2", "C3",
-        "R18", "C14", "C4", "C5", "R15", "R14", "C22", "R10",
+        "R18", "C4", "C5", "R15", "R14", "C22",
     }
     vertical_passives = {
-        "C8", "L2", "C19", "C20", "C11", "L1", "C15", "C26",
-        "C13", "C25", "R19", "R8", "C23", "C24", "R11", "D3",
+        "C8", "L2", "C19", "C20", "C11", "L1", "C15", "C14", "C26",
+        "C13", "C25", "R19", "R8", "C23", "C24", "R10", "R11", "D3",
     }
     rf_0201 = {"C2", "C3", "L1"}
 
@@ -530,7 +531,7 @@ def build_board_svg(front: dict[str, dict], top_b64: str) -> str:
             f'<rect x="{sx - 32:.2f}" y="{sy - 13:.2f}" width="64" height="26" rx="5" '
             f'fill="rgba(15, 23, 42, 0.84)" stroke="#94A3B8" stroke-width="1.2"/>'
             f'<text x="{sx:.2f}" y="{sy - 1.5:.2f}" text-anchor="middle" font-size="9.0" font-weight="800" fill="#FFFFFF">{ref} · {role}</text>'
-            f'<text x="{sx:.2f}" y="{sy + 9.2:.2f}" text-anchor="middle" font-size="7.2" font-weight="600" fill="#CBD5E1">KMR221GLFS</text>'
+            f'<text x="{sx:.2f}" y="{sy + 9.2:.2f}" text-anchor="middle" font-size="6.8" font-weight="600" fill="#CBD5E1">YTS1T0163ABJ00</text>'
             f'</g>'
         )
 
@@ -558,7 +559,7 @@ def build_board_svg(front: dict[str, dict], top_b64: str) -> str:
         f'<rect x="{d5x - 22:.2f}" y="{d5_py - 12:.2f}" width="44" height="24" rx="3.5" '
         f'fill="rgba(38, 12, 20, 0.90)" stroke="#FB7185" stroke-width="1.35"/>'
         f'<text x="{d5x:.2f}" y="{d5_py - 1.5:.2f}" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FFE4E6">D5</text>'
-        f'<text x="{d5x:.2f}" y="{d5_py + 8.5:.2f}" text-anchor="middle" font-size="7.2" font-weight="700" fill="#FDA4AF">BAT760</text>'
+        f'<text x="{d5x:.2f}" y="{d5_py + 8.5:.2f}" text-anchor="middle" font-size="6.8" font-weight="700" fill="#FDA4AF">1N5819WS</text>'
         f'</g>'
     )
     d5kx, d5ky = mm2svg(109.35, 129.55)
@@ -593,8 +594,8 @@ def build_board_svg(front: dict[str, dict], top_b64: str) -> str:
         f'<g>'
         f'<rect x="{j1x - 68:.2f}" y="{j1y - 17:.2f}" width="136" height="34" rx="5" '
         f'fill="rgba(248, 250, 252, 0.78)" stroke="#94A3B8" stroke-width="1.1"/>'
-        f'<text x="{j1x:.2f}" y="{j1y - 2.0:.2f}" text-anchor="middle" font-size="11.2" font-weight="800" fill="#0F172A">J1 · USB4105-GF-A</text>'
-        f'<text x="{j1x:.2f}" y="{j1y + 11.2:.2f}" text-anchor="middle" font-size="8.2" font-weight="600" fill="#334155">USB-C 2.0 顶贴（带定位柱）</text>'
+        f'<text x="{j1x:.2f}" y="{j1y - 2.0:.2f}" text-anchor="middle" font-size="11.2" font-weight="800" fill="#0F172A">J1 · TYPE-C-31-M-12</text>'
+        f'<text x="{j1x:.2f}" y="{j1y + 11.2:.2f}" text-anchor="middle" font-size="8.2" font-weight="600" fill="#334155">韩荣 USB-C 16P 卧贴 (C165948)</text>'
         f'</g>'
     )
 
@@ -1064,20 +1065,19 @@ def build_html(board_svg: str, bot_b64: str) -> str:
         <div class="panel-body">
           <div class="passive-grid">
             <div>
-              <div class="sub-title cap">■ 电容 C（20 颗，8 种规格）</div>
+              <div class="sub-title cap">■ 电容 C（20 颗，7 种规格）</div>
               <table class="bom">
                 <thead>
                   <tr><th>参数</th><th>量</th><th>封装</th><th>位号</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td class="val">2.4 pF</td><td class="qty">×1</td><td><span class="pkg-0201">0201</span></td><td class="refs">C2 <span class="note-sm">C0G 天线侧</span></td></tr>
-                  <tr><td class="val">2.2 pF</td><td class="qty">×1</td><td><span class="pkg-0201">0201</span></td><td class="refs">C3 <span class="note-sm">C0G 芯片侧</span></td></tr>
-                  <tr><td class="val">12 pF</td><td class="qty">×2</td><td><span class="pkg-0402">0402</span></td><td class="refs">C4, C5 <span class="note-sm">晶振负载</span></td></tr>
-                  <tr><td class="val">10 nF</td><td class="qty">×1</td><td><span class="pkg-0402">0402</span></td><td class="refs">C15 <span class="note-sm">X7R 25V</span></td></tr>
-                  <tr><td class="val">100 nF</td><td class="qty">×6</td><td><span class="pkg-0402">0402</span></td><td class="refs">C10, C11, C12, C13, C24, C26</td></tr>
-                  <tr><td class="val">1 µF</td><td class="qty">×4</td><td><span class="pkg-0402">0402</span></td><td class="refs">C9, C21, C25, <span class="c14-hi">C14</span><br/><span class="note-sm">注：C14 指定村田 Z7 (GRM155Z71A105KE01D)</span></td></tr>
-                  <tr><td class="val">10 µF</td><td class="qty">×4</td><td><span class="pkg-0402">0402</span></td><td class="refs">C8, C19, C20, C22 <span class="note-sm">X5R 10V</span></td></tr>
-                  <tr><td class="val">22 µF</td><td class="qty">×1</td><td><span class="pkg-0402">0402</span></td><td class="refs">C23 <span class="note-sm">X5R 10V LDO输出</span></td></tr>
+                  <tr><td class="val">2.4 pF</td><td class="qty">×1</td><td><span class="pkg-0201">0201</span></td><td class="refs">C2 <span class="note-sm">村田 C0G 天线侧</span></td></tr>
+                  <tr><td class="val">2.2 pF</td><td class="qty">×1</td><td><span class="pkg-0201">0201</span></td><td class="refs">C3 <span class="note-sm">村田 C0G 芯片侧</span></td></tr>
+                  <tr><td class="val">12 pF</td><td class="qty">×2</td><td><span class="pkg-0402">0402</span></td><td class="refs">C4, C5 <span class="note-sm">晶振负载 C0G</span></td></tr>
+                  <tr><td class="val">10 nF</td><td class="qty">×1</td><td><span class="pkg-0402">0402</span></td><td class="refs">C15 <span class="note-sm">三星 50V C15195</span></td></tr>
+                  <tr><td class="val">100 nF</td><td class="qty">×6</td><td><span class="pkg-0402">0402</span></td><td class="refs">C10, C11, C12, C13, C24, C26 <span class="note-sm">C1525</span></td></tr>
+                  <tr><td class="val">1 µF</td><td class="qty">×4</td><td><span class="pkg-0402">0402</span></td><td class="refs">C9, C14, C21, C25 <span class="note-sm">三星 25V C52923</span></td></tr>
+                  <tr><td class="val">10 µF</td><td class="qty">×5</td><td><span class="pkg-0402">0402</span></td><td class="refs">C8, C19, C20, C22, C23 <span class="note-sm">三星 10V C315248</span></td></tr>
                 </tbody>
               </table>
             </div>
@@ -1127,14 +1127,14 @@ def build_html(board_svg: str, bot_b64: str) -> str:
               <tr><td><span class="ref-pill rp-ic">U1</span></td><td class="mpn">ESP32-C6FH4</td><td class="pkg">QFN-32 5×5</td><td class="pol"><b>① 在正上角</b>（对准白点），中央散热焊盘须上锡回流</td></tr>
               <tr><td><span class="ref-pill rp-ic">U2</span></td><td class="mpn">AP2112K-3.3TRG1</td><td class="pkg">SOT-23-5</td><td class="pol"><b>① 在右下角</b>（对准白三角），3.3 V 稳压器</td></tr>
               <tr><td><span class="ref-pill rp-ic">U5</span></td><td class="mpn">SN74LV1T34DCKR</td><td class="pkg">SC-70-5</td><td class="pol"><b>① 在左上角</b>（对准白三角），GPIO8 3.3→5 V 缓冲</td></tr>
-              <tr><td><span class="ref-pill rp-diode">D2</span></td><td class="mpn">WS2812B-2020</td><td class="pkg">2020 4P</td><td class="pol"><b class="red">① 缺口在左上</b>（对准丝印缺口），注意控温防过热</td></tr>
-              <tr><td><span class="ref-pill rp-diode">D4</span></td><td class="mpn">USBLC6-2SC6</td><td class="pkg">SOT-23-6</td><td class="pol"><b>① 在左上角</b>（对准白三角），USB D+/D− ESD</td></tr>
-              <tr><td><span class="ref-pill rp-diode">D5</span></td><td class="mpn">BAT760-7</td><td class="pkg">SOD-323</td><td class="pol"><b class="red">阴极 K 朝下</b>（色环对准丝印底横杠），防倒灌肖特基</td></tr>
+              <tr><td><span class="ref-pill rp-diode">D2</span></td><td class="mpn">WS2812B-2020-V6</td><td class="pkg">2020 4P</td><td class="pol"><b class="red">① 缺口在左上</b>（对准丝印缺口），C52917434，控温防过热</td></tr>
+              <tr><td><span class="ref-pill rp-diode">D4</span></td><td class="mpn">USBLC6-2SC6</td><td class="pkg">SOT-23-6</td><td class="pol"><b>① 在左上角</b>（对准白三角），台舟 C2827654 USB ESD</td></tr>
+              <tr><td><span class="ref-pill rp-diode">D5</span></td><td class="mpn">1N5819WS</td><td class="pkg">SOD-323</td><td class="pol"><b class="red">阴极 K 朝下</b>（色环对准底横杠），C191023 防倒灌肖特基</td></tr>
               <tr><td><span class="ref-pill rp-diode">D3</span></td><td class="mpn">ESD9B5.0ST5G</td><td class="pkg">SOD-923</td><td class="pol">双向 TVS <b>无极性</b>，USB VBUS 过压保护</td></tr>
-              <tr><td><span class="ref-pill rp-ic">Y1</span></td><td class="mpn">E9X400081G08</td><td class="pkg">2016 4P</td><td class="pol">40 MHz / CL=8 pF，<b>① 在右上</b>（1&amp;3 对称，0°/180°等价）</td></tr>
+              <tr><td><span class="ref-pill rp-ic">Y1</span></td><td class="mpn">K2B400000810</td><td class="pkg">2016 4P</td><td class="pol">40 MHz / CL=8 pF ±10 ppm（C2835990），<b>① 在右上</b>（0°/180°等价）</td></tr>
               <tr><td><span class="ref-pill rp-other">AE1</span></td><td class="mpn">RFANT5220110A0T</td><td class="pkg">5.2×2.0</td><td class="pol"><b>馈电端朝右</b>（对准右侧白点），左侧为开路铜片</td></tr>
-              <tr><td><span class="ref-pill rp-other">SW1/2</span></td><td class="mpn">KMR221GLFS</td><td class="pkg">4.6×2.8</td><td class="pol">左 <b>SW1 = RESET</b>，右 <b>SW2 = BOOT</b>，轻触顶按</td></tr>
-              <tr><td><span class="ref-pill rp-other">J1</span></td><td class="mpn">USB4105-GF-A</td><td class="pkg">USB-C 顶贴</td><td class="pol">带定位柱卧式母座，四角外壳固定脚需吃锡饱满</td></tr>
+              <tr><td><span class="ref-pill rp-other">SW1/2</span></td><td class="mpn">YTS1T0163ABJ00</td><td class="pkg">4.2×3.2</td><td class="pol">左 <b>SW1 = RESET</b>，右 <b>SW2 = BOOT</b>，黑椭圆顶按 (C3001423)</td></tr>
+              <tr><td><span class="ref-pill rp-other">J1</span></td><td class="mpn">TYPE-C-31-M-12</td><td class="pkg">USB-C 16P</td><td class="pol">韩荣卧贴母座 (C165948)，带定位柱，四角固定脚吃锡饱满</td></tr>
             </tbody>
           </table>
         </div>
@@ -1165,7 +1165,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
               </div>
               <ul class="tips-list">
                 <li><span class="step-num">1</span><span><b>先焊高难与小封装：</b>正面锡膏回流焊 <b>U1 (QFN-32)</b>、<b>Y1 晶振</b>及 <b>0201 三件套 (L1, C2, C3)</b>，检查无连锡与立碑。</span></li>
-                <li><span class="step-num">2</span><span><b>批量贴放 0402 与小 IC：</b>按上表同规格成批焊完 <b>U2, U5, D4, D5, D3</b> 及全部 0402 阻容感（特别留意 <b>C14</b> 专用料号与 <b>D5</b> 阴极朝下）。</span></li>
+                <li><span class="step-num">2</span><span><b>批量贴放 0402 与小 IC：</b>按上表同规格成批焊完 <b>U2, U5, D4, D5, D3</b> 及全部 0402 阻容感（10µF/1µF/100nF 均已统一料号，注意 <b>D5</b> 阴极朝下）。</span></li>
                 <li><span class="step-num">3</span><span><b>后焊热敏与大件：</b>最后低温回流或烙铁手焊 <b>D2 (WS2812B)</b>、<b>AE1 陶瓷天线</b>、<b>SW1/SW2 按键</b>与 <b>J1 USB-C</b>。</span></li>
                 <li><span class="step-num">4</span><span><b>上电前快检再焊排针：</b>洗板后用万用表测 <b>+5V / +3V3 对 GND 无短路</b>，确认正常后再焊背面 <b>J2 / J3</b>。</span></li>
               </ul>
@@ -1196,8 +1196,13 @@ def main() -> None:
         html_path = tf.name
 
     try:
+        chrome_bin = (
+            shutil.which("google-chrome")
+            or shutil.which("chrome")
+            or r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+        )
         cmd = [
-            "google-chrome",
+            chrome_bin,
             "--headless=new",
             "--disable-gpu",
             "--no-sandbox",
@@ -1205,7 +1210,7 @@ def main() -> None:
             "--force-device-scale-factor=2",
             f"--window-size={VIEW_W},{VIEW_H}",
             f"--screenshot={OUT_PNG}",
-            f"file://{html_path}",
+            Path(html_path).resolve().as_uri(),
         ]
         res = subprocess.run(cmd, capture_output=True, text=True, check=False)
         if res.returncode != 0:

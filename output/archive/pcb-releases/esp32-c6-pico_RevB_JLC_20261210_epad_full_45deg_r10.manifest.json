@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-10",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "8beee29366085155cb46f7d74cb8ac1cbba1ec75e65b7c74a1eac99707519de7",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "9537903ec38e0a647712befe5393093f251dd84197c6338c1a8c2b187efbf4c7",
+    "power-io.kicad_sch": "fd6d873f09178293c09c8ef5548f4f2d6460ddd22292b67cc8eaa9b9314f41fa",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "tools/verify_design.py": "da863729eebd94e472ae9ec2f46242567466e36cffc214a726903c402e031aa0"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261124_header_gnd_square.zip",
+    "zip_sha256": "bc9b541ca26d3188cf20674abf0ad9bd1c2ba9637bef0280555a970de1bea34b",
+    "board_sha256": "cc4bb8c8e9bd303744c825e34ef756814187b8036df9ceb3dae1fbdc02294cc4"
+  },
+  "zip_sha256": "f20cdf5a222b0f09b3317bbb549751ba85c7b9c70d38ba1459d9e05b7af8e59e",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "668998d548b437909d4241c0a56e8b79dd85f7affddc4ed1b973d85a78d13b7e",
+    "output/esp32-c6-pico-B_Cu.gbl": "9072e90702fe2ec2d9de0c1d6083207fb4f26a90b2e003132c043d24409c6e6b",
+    "output/esp32-c6-pico-B_Mask.gbs": "21f0aa17407766927862e3d0da25d3ea7caa5278dacf18b143589d743a358dbf",
+    "output/esp32-c6-pico-B_Paste.gbp": "84661ef9e968c44d9c92f47d7b00de502600389d3d2eb7803de5b67fd6fa3b46",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "481b95e644a8b1e01765a62db569f27794d7e56a661dc9a08efd21ca92275cbe",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "34329bfa1826536722425f27e65f0df0e3d3d94de3edc83143f3a5304cfbb031",
+    "output/esp32-c6-pico-F_Cu.gtl": "47534184c3cae07b74f85a840088ba456d05e724f0e834ac9be0173e3151fefc",
+    "output/esp32-c6-pico-F_Mask.gts": "804d2d66b55737f21e88bd50568150ae5e8606ad6d65c6a20208fb43653628c8",
+    "output/esp32-c6-pico-F_Paste.gtp": "4bb285a39d94feb157b7b758890dd4821038f36839293c7fb9a50e38b792fd36",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "2ec6a4d42d0d4a13d7d529396e1d6732a5c21478525c5c118c15ebbec3e167ee",
+    "output/esp32-c6-pico-In1_Cu.g1": "da83af17a5f5a468ebab30ad854ad0df6a9af25e6d7ef4da1b1aa685ef0cea1e",
+    "output/esp32-c6-pico-In2_Cu.g2": "3fe533b03f236906d7eba8ef4d899fa2a2ffcd28b54d8829baf81ed3f39c33c2",
+    "output/esp32-c6-pico-NPTH.drl": "798e60b04671e4399224ac9d2265d87f8799e94c51aa657fd1fe6653fd7261f5",
+    "output/esp32-c6-pico-PTH.drl": "64d8d3c414141a7a57997024cf5b1082337c99cc5f3dd5491f7b45b487ff7dd2",
+    "output/esp32-c6-pico-job.gbrjob": "d5180b258da8b93c34c1d6ebbcbaa167266227e38ec49b6914565a7b39108382"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 75,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 105,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 75,
+      "esp32-c6-pico-In1_Cu.g1": 75,
+      "esp32-c6-pico-In2_Cu.g2": 75,
+      "esp32-c6-pico-B_Cu.gbl": 75
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9
+  },
+  "summary_of_changes": {
+    "U1_epad": "Full 3.60 x 3.60 mm F.Cu + F.Mask exposed thermal pad, 3 x 3 roundrect F.Paste grid (0.92 x 0.92 mm at +-1.15/0 mm, ~55.6% coverage), 9 x 0.30/0.40 mm thermal vias front-open inside EPAD and back-tented/plugged (standard JLC 4L free coupon).",
+    "C21": "(106.30, 115.53) 0 deg -> (106.50, 115.95) -135 deg, parallel to U1 top-left edge; C21.1 connects directly to U1.4 CHIP_EN via.",
+    "C26": "(106.30, 121.20) -90 deg -> (106.82, 121.10) -45 deg, parallel to U1 bottom-left edge; GPIO7/GPIO8 fanout vias manually swapped near/far for >0.22 mm clearance with zero USB routing changes.",
+    "R10": "(103.70, 133.25) 180 deg -> (104.20, 132.50) 90 deg, vertical and left-right symmetric to R11 (115.80, 132.50) 90 deg."
+  }
+}

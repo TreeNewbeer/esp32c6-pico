@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-10",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "a47ad715203712b7606f1db0a4106f2c70a726b616902029d842f87fe846803e",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "d52ea65889cdaeba203e84d59bcc536c494b008832572551fe01039f290be23b",
+    "power-io.kicad_sch": "4a9189ceffaaba817947f4c561733a25b5cc1309af85d8b22f9fef8087d3baed",
+    "design-spec.json": "f05692ae9efcbee9aab12869caaeecd635135f09aaacd9cde25796defcc6a66a",
+    "output/bom.csv": "7c79464fa21ed7778a87d9411766edee71c7364b038cba4181bdcc713403c081",
+    "output/netlist.xml": "c2227b96b46814008e1d42e2b5d42b713c681ff33b164b0d8bedebb04bc4e979",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "7cb365140d74c21f229409ee3048ff8eed2da7d1a84a4ff9dd112d6df8b130b7",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "f3ff2c1ad170c4c3ce9fc3f10ecc7ea931d4163f7f03fb6ef2f16055121d84e9"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261210_power_gnd_polish.zip",
+    "zip_sha256": "7e557509c58242ab2d349ef035a021eb585f5f0c3a04bafcac573e491e80ed03",
+    "board_sha256": "0d21f219ba4f1ac8d5be7cbbf15ee00ab7bef0e4259a038b177fa84f74adbf16"
+  },
+  "zip_sha256": "fa6e2d166478d303accd946a3af238f0ef4f2c8ad2f76e9f2c702123ee7d34ce",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "db9b255e8c520f21c46e098187476ea90f501a784e3f4fb6bf5c3658193dae7b",
+    "output/esp32-c6-pico-B_Cu.gbl": "8887e0e4fa4ab9cdac4216bf52c9d30740406e6e0a84c78881700305bf9c0344",
+    "output/esp32-c6-pico-B_Mask.gbs": "678dca375bd680bb941c7c2e9c8bbfec8ff0a2d29f79a7e9390396151192431b",
+    "output/esp32-c6-pico-B_Paste.gbp": "555e8620d62b87861d00cd731d21bbdfd8bfb662871b0a67258bf810dfe60c58",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "56d7d1cad6d2197fb844d61d5a54812ba3e8408d03d791aa137da16d99a325a4",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "3904d1bfc3fefb763b17ed397b74607e0047340fdf6d9c67958ce0abf000ad2e",
+    "output/esp32-c6-pico-F_Cu.gtl": "07ab1875ffdd0168c1755c50130451bfef58d81fdc5a6b0b0a77f4cc5afd471a",
+    "output/esp32-c6-pico-F_Mask.gts": "3526b7c270f6b878e2ceffde6cdae4bc80a1ac5cd15289db2cef88d56dd0880a",
+    "output/esp32-c6-pico-F_Paste.gtp": "64cb183f59bfb5e70e3f937897d932d56bd0a52990a6a543a1db1438be5e64bc",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "45add62a61502bfd243d47ab24c1614b48725ccf660a7cb3ad87deb1733e3a55",
+    "output/esp32-c6-pico-In1_Cu.g1": "b5a16ff569cda905954f7fa6adb30a7d59af49fd8ae7b77820e3d4678175dcb0",
+    "output/esp32-c6-pico-In2_Cu.g2": "2b13a290aa62fdd3773e48d6cbef6726ecfe3d4d0b0678df6a8acc9a120bec14",
+    "output/esp32-c6-pico-NPTH.drl": "e0c03f50a0dc0dd98a4c09854a1296d61e1c7c48e1d4f62709f48a2446e8e7e9",
+    "output/esp32-c6-pico-PTH.drl": "982ff6ac187e97ceaf07fc44aadf72583aef8d0f85d53e8b19ed8bf41459f7c6",
+    "output/esp32-c6-pico-job.gbrjob": "c83a9a4d38772f5e205134b2914cd11f093c1cfebc74c034f6c7c3ea43c11fcd"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 77,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 107,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 77,
+      "esp32-c6-pico-In1_Cu.g1": 77,
+      "esp32-c6-pico-In2_Cu.g2": 77,
+      "esp32-c6-pico-B_Cu.gbl": 77
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9
+  },
+  "summary_of_changes": {
+    "power_via_clearance": "Shifted In2.Cu +3V3 bottom trunk right to X=111.10 at uniform 0.40 mm (clearance to +5V via (110.05,129.10) increased 0.175 -> 0.650 mm) and B.Cu +3V3 lower-mid trunk right to X=112.60 below Y=123.15 (clearance to +5V via (111.70,123.89) increased 0.175 -> 0.525 mm).",
+    "acute_angle_cleanup": "Eliminated all 6 power-rail acute junctions into standard 90/135 deg transitions: B.Cu +5V @ (111.65,125.85), F.Cu +5V @ (114.15,122.66), F.Cu +3V3 @ (115.47,127.96) (+ removed 0.11 mm overlap), B.Cu +3V3 @ (111.96,118.92), F.Cu +5V @ U5.5, and F.Cu VBUS_USB @ (107.55,130.12). Preserved user's latest PCB edits; RF, 40 MHz crystal, USB D+/D-, U1 thermal pad/vias, and all footprints untouched."
+  }
+}

@@ -86,8 +86,8 @@
     "sheet": "core",
     "path": "/81884599-b362-4a44-aea5-7101f7ab1632",
     "dnp": false,
-    "mpn": "10uF",
-    "note": "Main bulk; 0402, 10 V minimum; X5R reference; verify effective capacitance under DC bias"
+    "mpn": "CL05A106MP5NUNC",
+    "note": "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
   },
   {
     "ref": "C9",
@@ -101,8 +101,8 @@
     "sheet": "core",
     "path": "/27daa0f7-5cf0-45b9-8762-7fef5c0ae202",
     "dnp": false,
-    "mpn": "1uF",
-    "note": "Main bulk; X7R 10 V minimum"
+    "mpn": "CL05A105KA5NQNC",
+    "note": "LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."
   },
   {
     "ref": "C10",
@@ -116,8 +116,8 @@
     "sheet": "core",
     "path": "/09362add-1a4b-46ac-ba69-1a06f856de30",
     "dnp": false,
-    "mpn": "100nF",
-    "note": "Main HF; X7R 10 V minimum"
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   },
   {
     "ref": "C11",
@@ -131,8 +131,8 @@
     "sheet": "core",
     "path": "/ef2fcd15-2db6-49ca-9618-330dd3d40460",
     "dnp": false,
-    "mpn": "GRM155R71C104KA88D",
-    "note": "V3A local 100 nF after L2 for FH4 pins 2 and 3; 0402 X7R 16 V."
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   },
   {
     "ref": "C12",
@@ -146,8 +146,8 @@
     "sheet": "core",
     "path": "/3cf2fc15-0e92-4730-a26e-584e479fd513",
     "dnp": false,
-    "mpn": "100nF",
-    "note": "U1 pin 5; X7R 10 V minimum"
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   },
   {
     "ref": "C13",
@@ -161,8 +161,8 @@
     "sheet": "core",
     "path": "/e6b7d767-38dd-4919-be00-cc69ea782971",
     "dnp": false,
-    "mpn": "100nF",
-    "note": "U1 pin 28; X7R 10 V minimum"
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   },
   {
     "ref": "C14",
@@ -176,8 +176,8 @@
     "sheet": "core",
     "path": "/a8736ec6-a534-4855-b837-41c9b266e288",
     "dnp": false,
-    "mpn": "GRM155Z71A105KE01D",
-    "note": "FH4 VDDA1/VDDA2 local 1 uF on +3V3, nearest pin 29; 0402 10 V."
+    "mpn": "CL05A105KA5NQNC",
+    "note": "LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."
   },
   {
     "ref": "C15",
@@ -191,8 +191,8 @@
     "sheet": "core",
     "path": "/cdc0c944-2bd7-4bd8-8ebc-d4058327db04",
     "dnp": false,
-    "mpn": "GRM155R71E103KA01D",
-    "note": "FH4 VDDA1/VDDA2 local 10 nF on +3V3, nearest pin 32; 0402 X7R 25 V."
+    "mpn": "CL05B103KB5NNNC",
+    "note": "LCSC C15195; Samsung 0402 10 nF 50 V X7R."
   },
   {
     "ref": "C19",
@@ -206,8 +206,8 @@
     "sheet": "core",
     "path": "/3160761b-f329-5e8e-b190-11fa959c0a52",
     "dnp": false,
-    "mpn": "10uF",
-    "note": "U1 pin 2 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"
+    "mpn": "CL05A106MP5NUNC",
+    "note": "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
   },
   {
     "ref": "C20",
@@ -221,8 +221,8 @@
     "sheet": "core",
     "path": "/be7b7ca8-433a-5d62-a564-8483e1467361",
     "dnp": false,
-    "mpn": "10uF",
-    "note": "U1 pin 3 local bulk; 0402, 10 V minimum; verify effective capacitance under DC bias"
+    "mpn": "CL05A106MP5NUNC",
+    "note": "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
   },
   {
     "ref": "C21",
@@ -236,8 +236,8 @@
     "sheet": "core",
     "path": "/a2a528cb-4490-5ea3-ac7a-fb0ac1600e55",
     "dnp": false,
-    "mpn": "1uF",
-    "note": ""
+    "mpn": "CL05A105KA5NQNC",
+    "note": "LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."
   },
   {
     "ref": "C25",
@@ -251,8 +251,8 @@
     "sheet": "core",
     "path": "/8a5913d4-7a06-5baa-bca2-7ea3c1f567ba",
     "dnp": false,
-    "mpn": "1uF",
-    "note": "Local RGB bypass on protected +5V."
+    "mpn": "CL05A105KA5NQNC",
+    "note": "LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap)."
   },
   {
     "ref": "D2",
@@ -268,8 +268,8 @@
     "sheet": "core",
     "path": "/f8e3faca-c211-41df-b6a4-850553b50ce5",
     "dnp": false,
-    "mpn": "WS2812B-2020",
-    "note": ""
+    "mpn": "WS2812B-2020-V6",
+    "note": "LCSC C52917434; Worldsemi 2020 4-pin RGB LED (replaces discontinued C965555)."
   },
   {
     "ref": "L1",
@@ -409,7 +409,7 @@
   {
     "ref": "SW1",
     "value": "RESET",
-    "footprint": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+    "footprint": "Button_Switch_SMD:SW_SPST_PTS810",
     "nets": {
       "1": "CHIP_EN",
       "2": "GND"
@@ -418,13 +418,13 @@
     "sheet": "core",
     "path": "/a7491cc9-fa88-5f19-be12-9b3e71b01cfa",
     "dnp": false,
-    "mpn": "KMR221GLFS",
-    "note": ""
+    "mpn": "YTS1T0163ABJ00",
+    "note": "LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)"
   },
   {
     "ref": "SW2",
     "value": "BOOT",
-    "footprint": "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2",
+    "footprint": "Button_Switch_SMD:SW_SPST_PTS810",
     "nets": {
       "2": "GND",
       "1": "GPIO9_BOOT"
@@ -433,8 +433,8 @@
     "sheet": "core",
     "path": "/01117767-438d-56d6-82f5-c0f687f75905",
     "dnp": false,
-    "mpn": "KMR221GLFS",
-    "note": ""
+    "mpn": "YTS1T0163ABJ00",
+    "note": "LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)"
   },
   {
     "ref": "U1",
@@ -497,8 +497,8 @@
     "sheet": "core",
     "path": "/3414b06f-7c01-4540-8c85-87146061a56c",
     "dnp": false,
-    "mpn": "E9X400081G08",
-    "note": "Eaton E9X; 40 MHz, CL 8 pF, initial tolerance 10 ppm, ESR <=50 ohm; verify assembled frequency"
+    "mpn": "K2B400000810",
+    "note": "LCSC C2835990; KYX 40 MHz 2016-4P crystal, CL 8 pF, +-10 ppm, ESR <=60 ohm."
   },
   {
     "ref": "C22",
@@ -512,12 +512,12 @@
     "sheet": "io",
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/e38c553c-5d45-5b31-b6f8-4f85036bdb43",
     "dnp": false,
-    "mpn": "GRM155R61A106ME11D",
-    "note": "AP2112 VIN, 10 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at the input rail."
+    "mpn": "CL05A106MP5NUNC",
+    "note": "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
   },
   {
     "ref": "C23",
-    "value": "22uF",
+    "value": "10uF",
     "footprint": "Capacitor_SMD:C_0402_1005Metric",
     "nets": {
       "1": "+3V3",
@@ -527,8 +527,8 @@
     "sheet": "io",
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/2c26ada8-78ca-5cd9-b3b2-b1e3fd5cdcfe",
     "dnp": false,
-    "mpn": "GRM158R61A226ME15D",
-    "note": "AP2112 VOUT, 22 uF 10 V X5R 0402. Manufacturer DC-bias curve checked at 3.3 V; consumer/mobile grade."
+    "mpn": "CL05A106MP5NUNC",
+    "note": "LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap)."
   },
   {
     "ref": "C24",
@@ -542,8 +542,8 @@
     "sheet": "io",
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/af366a2a-d733-5bb2-8355-67ec7bd114ab",
     "dnp": false,
-    "mpn": "100nF",
-    "note": ""
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   },
   {
     "ref": "D3",
@@ -558,7 +558,7 @@
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/af8ff58f-2621-5a2e-a686-5d1cc6df2cfc",
     "dnp": false,
     "mpn": "ESD9B5.0ST5G",
-    "note": "Move original 15 pF TVS to USB power rail"
+    "note": "LCSC C111566 (or domestic SOD-923 5 V bidirectional TVS); USB VBUS ESD protection."
   },
   {
     "ref": "D4",
@@ -577,11 +577,11 @@
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/e23770ad-4d35-5758-8c0a-51e9669daa67",
     "dnp": false,
     "mpn": "USBLC6-2SC6",
-    "note": ""
+    "note": "LCSC C2827654 (TECH PUBLIC) or C2687116 (UMW); SOT-23-6 USB 2.0 ESD array."
   },
   {
     "ref": "D5",
-    "value": "BAT760-7",
+    "value": "1N5819WS",
     "footprint": "Diode_SMD:D_SOD-323",
     "nets": {
       "1": "+5V",
@@ -591,13 +591,13 @@
     "sheet": "io",
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/506f9a74-e380-5367-9605-0b307764d30d",
     "dnp": false,
-    "mpn": "BAT760-7",
-    "note": "Same part/package as at820_tiga D9/D10; 30 V, 1 A with datasheet thermal derating; blocks USB backfeed"
+    "mpn": "1N5819WS",
+    "note": "LCSC C191023; SOD-323 40 V 1 A Schottky diode; blocks USB VBUS backfeed."
   },
   {
     "ref": "J1",
-    "value": "USB4105-GF-A",
-    "footprint": "Pico:USB_C_GCT_USB4105_GroundCorner",
+    "value": "TYPE-C-31-M-12",
+    "footprint": "Pico:USB_C_HRO_TYPE-C-31-M-12",
     "nets": {
       "A5": "CC1",
       "B5": "CC2",
@@ -621,8 +621,8 @@
     "sheet": "io",
     "path": "/13033aea-e4f8-548e-9e40-21ec019685cb/02b232a8-807d-5357-be68-6944a72beadc",
     "dnp": false,
-    "mpn": "USB4105-GF-A",
-    "note": "Four GND contact numbers share two lands. Local relief on the two peg-facing corners; peg centres, hole diameters, shell anchors and contact pitch follow GCT USB4105."
+    "mpn": "TYPE-C-31-M-12",
+    "note": "LCSC C165948; HRO 16P USB 2.0 Type-C receptacle, 0.65 mm NPTH pegs with 0.395 mm ground-pad clearance."
   },
   {
     "ref": "J2",
@@ -752,7 +752,7 @@
     "sheet": "core",
     "path": "/e1a269bb-fff0-5167-87c4-ff7dcc5a2411",
     "dnp": false,
-    "mpn": "GRM155R71C104KA88D",
-    "note": "U5 local 100 nF bypass on protected +5V, 0402 X7R 16 V."
+    "mpn": "CL05B104KO5NNNC",
+    "note": "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
   }
 ]

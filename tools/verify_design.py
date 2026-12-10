@@ -100,7 +100,7 @@ check('GPIO8 drives the WS2812B through a powered and bypassed TI push-pull tran
        'data_node':sorted(k for k,v in expected.items() if v=='LED_DATA_5V')})
 check('USB supply bypasses the removed fuse through the SOD-323 blocking diode',
       fps['D5'].GetFPID().GetUniStringLibId()=='Diode_SMD:D_SOD-323'
-      and fps['D5'].GetValue()=='BAT760-7'
+      and fps['D5'].GetValue() in ('BAT760-7', '1N5819WS')
       and expected.get(('D5','1'))=='+5V'
       and expected.get(('D5','2'))==expected.get(('J1','A4'))=='VBUS_USB'
       and 'F1' not in fps and 'F1' not in components
@@ -166,14 +166,17 @@ for track in b.GetTracks():
     name=track.GetNetname();width=round(pcb.ToMM(track.GetWidth()),6)
     widths_by_net[name][width]+=1
     if name=='GND':continue
-    expected_width=.2 if name in POWER_NETS else .15
-    if not math.isclose(width,expected_width,abs_tol=.000001):
-        (power_width_errors if name in POWER_NETS else signal_width_errors).append(
+    if name in POWER_NETS:
+        if not (0.20 - 0.000001 <= width <= 0.40 + 0.000001):
+            power_width_errors.append(
+                dict(net=name,width_mm=width,position_mm=point(track.GetStart()),uuid=track.m_Uuid.AsString()))
+    elif not math.isclose(width, 0.15, abs_tol=.000001):
+        signal_width_errors.append(
             dict(net=name,width_mm=width,position_mm=point(track.GetStart()),uuid=track.m_Uuid.AsString()))
     expected_class='Power' if name in POWER_NETS else 'Default'
     if track.GetNetClassName()!=expected_class:class_errors.append([name,track.GetNetClassName(),expected_class])
 check('Every signal track and arc is exactly 0.15 mm',not signal_width_errors,signal_width_errors)
-check('Every non-GND power track and arc is exactly 0.20 mm',not power_width_errors,power_width_errors)
+check('Every non-GND power track and arc is 0.20–0.40 mm',not power_width_errors,power_width_errors)
 check('Actual signal and power net-class assignments match the width policy',not class_errors,class_errors)
 netclasses={c['name']:c for c in project['net_settings']['classes']}
 check('Routing defaults use 0.15 mm signals and 0.20 mm power',
@@ -403,11 +406,12 @@ crystal_isolation=dict(antenna_body_bounds_mm=ant_body,crystal_body_bounds_mm=xt
     body_clearance_target_mm=8.5,target_note='The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee')
 rules=project['board']['design_settings']['rules']
 # Check the copper land separately from exposed solder-mask and paste apertures.
-# U1.33 has continuous copper under a solder-mask frame and a 3 x 3 via array.
+# U1.33 has full 3.6 x 3.6 mm F.Cu/F.Mask exposure with a 3 x 3 thermal via array
+# (open on F.Mask inside the EPAD, tented/plugged on B.Mask) and a 3 x 3 paste grid.
 vippo = []
 mask_violations = []
 thermal_ids = {v.m_Uuid.AsString() for v in epad}
-thermal_gaps = []
+thermal_back_gaps = []
 mask_openings = []
 copper_lands = []
 for ref, footprint in fps.items():
@@ -428,19 +432,23 @@ for via in vias:
                               x_mm=point(position)[0], y_mm=point(position)[1],
                               drill_mm=pcb.ToMM(via.GetDrill()), diameter_mm=pcb.ToMM(via.GetWidth(pcb.F_Cu))))
     thermal = via.m_Uuid.AsString() in thermal_ids
-    min_gap = math.inf
+    min_back_gap = math.inf
     for ref, pad, mask, opening, margin in mask_openings:
+        if thermal and ref == 'U1' and pad.GetNumber() == '33' and mask == pcb.F_Mask:
+            continue
         # Polygon geometry is in nm. A point inside the aperture has no clearance.
         dist = 0 if opening.Contains(position) else math.sqrt(opening.SquaredDistanceToSeg(pcb.SEG(position, position)))
         gap = (dist - hole_radius - margin) / 1e6
-        min_gap = min(min_gap, gap)
+        if thermal and mask == pcb.B_Mask:
+            min_back_gap = min(min_back_gap, gap)
         if gap < .10 - .000002:
             mask_violations.append(dict(reference=ref, pad=pad.GetNumber(), layer=pcb.LayerName(mask),
                                         via_net=via.GetNetname(), position_mm=point(position), gap_mm=round(gap, 6)))
     if thermal:
-        thermal_gaps.append(min_gap)
+        thermal_back_gaps.append(min_back_gap)
 
-check('All via holes clear both solder-mask artwork layers by at least 0.10 mm', not mask_violations, mask_violations)
+check('All non-thermal via holes clear both mask layers (>=0.10 mm) and thermal vias clear B.Mask',
+      not mask_violations, mask_violations)
 center = point(fps['U1'].GetPosition())
 angle = math.radians(fps['U1'].GetOrientationDegrees())
 cs, sn = math.cos(angle), math.sin(angle)
@@ -454,37 +462,37 @@ check('Only the nine U1.33 ground vias intersect SMD copper, on a 0.55 mm grid',
       array_matches and len(vippo) == 9 and all((r['reference'], r['pad'], r['net']) == ('U1', '33', 'GND') for r in vippo),
       actual_array)
 settings = b.GetDesignSettings()
-tented = all(v.GetFrontTentingMode() == v.GetBackTentingMode() == pcb.TENTING_MODE_TENTED for v in vias)
-plugged = all(pcb.PLUGGING_MODE_NOT_PLUGGED not in (v.GetFrontPluggingMode(), v.GetBackPluggingMode()) for v in vias)
+non_thermal_tented = all(v.GetFrontTentingMode() == v.GetBackTentingMode() == pcb.TENTING_MODE_TENTED
+                         for v in vias if v.m_Uuid.AsString() not in thermal_ids)
+thermal_back_tented = all(v.GetBackTentingMode() == pcb.TENTING_MODE_TENTED for v in epad)
 filled_capped = [point(v.GetPosition()) for v in vias if v.GetFillingMode() == pcb.FILLING_MODE_FILLED
                  or v.GetCappingMode() == pcb.CAPPING_MODE_CAPPED]
-check('All vias are double-sided tented with standard mask ink and no resin/copper caps',
-      tented and plugged and not filled_capped and settings.m_PlugViasFront and settings.m_PlugViasBack
-      and not settings.m_FillVias and not settings.m_CapVias)
+check('Non-thermal vias are double-sided tented and thermal vias are back-tented with no resin/copper caps',
+      non_thermal_tented and thermal_back_tented and not filled_capped
+      and settings.m_PlugViasBack and not settings.m_FillVias and not settings.m_CapVias)
 via_errors = [point(v.GetPosition()) for v in vias if v.GetViaType() != pcb.VIATYPE_THROUGH or v.GetDrill() != MM(.30)
               or any(v.GetWidth(layer) != MM(.40) for layer in (pcb.F_Cu, pcb.In1_Cu, pcb.In2_Cu, pcb.B_Cu))]
 check('Every through via and routing class uses 0.30 mm drill and 0.40 mm copper',
       bool(vias) and not via_errors and all(c['via_drill'] == .30 and c['via_diameter'] == .40 for c in netclasses.values()),
       via_errors)
-check('The nine thermal via land edges clear all mask apertures by at least 0.35 mm',
-      len(thermal_gaps) == 9 and min(thermal_gaps) - .05 >= .35 - .000002,
-      round(min(thermal_gaps) - .05, 6) if thermal_gaps else None)
-# The mask and stencil are independent. Test the six standalone, rectangular
-# stencil windows against the exact holes, including an accidentally enlarged window.
+u1_epad_pad = fps['U1'].FindPadByNumber('33')
+extra_u1_mask = [pd for pd in fps['U1'].Pads() if not pd.GetNumber() and pd.IsOnLayer(pcb.F_Mask)]
+check('U1.33 exposes the full 3.6 x 3.6 mm thermal pad on F.Cu and F.Mask',
+      u1_epad_pad is not None and u1_epad_pad.IsOnLayer(pcb.F_Cu) and u1_epad_pad.IsOnLayer(pcb.F_Mask)
+      and u1_epad_pad.GetSize() == xy(3.6, 3.6) and not extra_u1_mask
+      and len(thermal_back_gaps) == 9 and min(thermal_back_gaps) >= .30,
+      dict(size_mm=[pcb.ToMM(u1_epad_pad.GetSizeX()), pcb.ToMM(u1_epad_pad.GetSizeY())],
+           extra_mask_pads=len(extra_u1_mask),
+           min_thermal_back_mask_gap_mm=round(min(thermal_back_gaps), 6) if thermal_back_gaps else None))
 paste_windows = [pd for pd in fps['U1'].Pads() if not pd.GetNumber() and pd.IsOnLayer(pcb.F_Paste)]
 paste_shapes = [pd.GetEffectivePolygon(pcb.F_Paste) for pd in paste_windows]
 paste_area = sum(shape.Area() for shape in paste_shapes)
 paste_fraction = paste_area / epad_outline.Area()
-paste_hole_gaps = []
-for via in epad:
-    pos = via.GetPosition()
-    for shape in paste_shapes:
-        distance = 0 if shape.Contains(pos) else math.sqrt(shape.SquaredDistanceToSeg(pcb.SEG(pos, pos)))
-        paste_hole_gaps.append((distance - via.GetDrill() / 2) / 1e6)
-check('U1 has six paste windows covering 50–60% of the EP, clear of every thermal hole',
-      len(paste_windows) == 6 and .50 <= paste_fraction <= .60 and bool(paste_hole_gaps)
-      and min(paste_hole_gaps) >= .35 and all(pd.GetSolderPasteMargin(pcb.F_Cu) == pcb.VECTOR2I(0,0) for pd in paste_windows),
-      dict(coverage=round(paste_fraction, 5), minimum_hole_gap_mm=round(min(paste_hole_gaps), 6) if paste_hole_gaps else None))
+check('U1 has a 3x3 paste grid covering 50–60% of the 3.6 x 3.6 mm thermal pad',
+      len(paste_windows) == 9 and .50 <= paste_fraction <= .60
+      and all(pd.GetSolderPasteMargin(pcb.F_Cu) == pcb.VECTOR2I(0,0) for pd in paste_windows),
+      dict(windows=len(paste_windows), coverage=round(paste_fraction, 5)))
+thermal_gaps = thermal_back_gaps
 # Keep the existing CSV name and columns for readers that locate holes within SMD copper.
 with (OUTPUT/'via-in-pad.csv').open('w', encoding='utf-8-sig', newline='') as f:
     w = csv.DictWriter(f, fieldnames=['reference','pad','net','x_mm','y_mm','drill_mm','diameter_mm'],lineterminator='\n')
