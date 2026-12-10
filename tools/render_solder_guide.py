@@ -138,26 +138,54 @@ def parse_pcb_and_bom() -> tuple[dict[str, dict], dict[str, dict]]:
     return front, back
 
 
-def mask_board_to_b64(img_path: Path, crop_y1: int) -> str:
-    """Crop the 3D render and remove the outer lavender background cleanly."""
+def detect_board_bounds(im: Image.Image) -> tuple[int, int, int, int, int]:
+    """Auto-detect the exact green PCB rectangle (bx0, by0, bx1, by1) and USB-C bottom y."""
+    arr = np.array(im.convert("RGB"))
+    h, w, _ = arr.shape
+    r, g, b = arr[:, :, 0].astype(int), arr[:, :, 1].astype(int), arr[:, :, 2].astype(int)
+    green = (g > r + 10) & (g > b + 8) & (g < 120)
+    gx = np.where(green.sum(axis=0) > h * 0.15)[0]
+    gy = np.where(green.sum(axis=1) > w * 0.15)[0]
+    if len(gx) == 0 or len(gy) == 0:
+        raise RuntimeError("Failed to detect green PCB area in 3D render.")
+    bx0, bx1 = int(gx[0]), int(gx[-1])
+    by0, by1 = int(gy[0]), int(gy[-1])
+    bw, bh = bx1 - bx0 + 1, by1 - by0 + 1
+    target_ratio = BOARD_W_MM / BOARD_H_MM
+    actual_ratio = bw / bh
+    if by0 < 5 or by1 > h - 10 or abs(actual_ratio - target_ratio) > 0.015:
+        raise RuntimeError(
+            f"3D render appears clipped or non-orthographic: board=({bx0},{by0})-({bx1},{by1}) "
+            f"ratio={actual_ratio:.5f} vs expected {target_ratio:.5f}. "
+            f"Re-export board-3d-top/bottom.png with --width 1120 --height 1624 --zoom 0.80."
+        )
+    sub = arr[by1 + 1 :, bx0 + bw // 5 : bx1 - bw // 5].astype(int)
+    sr, sg, sb = sub[:, :, 0], sub[:, :, 1], sub[:, :, 2]
+    is_usb = (sr > 135) & (sg > 135) & (sb > 135) & ((sb - sr) < 18)
+    uy = np.where(is_usb.sum(axis=1) > bw * 0.20)[0]
+    usb_bot = by1 + 1 + int(uy[-1]) + 2 if len(uy) else by1 + 2
+    usb_bot = min(h, usb_bot)
+    return bx0, by0, bx1 + 1, by1 + 1, usb_bot
+
+
+def mask_board_to_b64(img_path: Path) -> tuple[str, tuple[int, int, int, int, int]]:
+    """Auto-crop the 3D render to exact board + USB-C overhang and remove outer background."""
     im = Image.open(img_path).convert("RGBA")
-    crop = im.crop((CROP_X0, CROP_Y0, CROP_X1, crop_y1))
+    bx0, by0, bx1, by1, crop_y1 = detect_board_bounds(im)
+    crop = im.crop((bx0, by0, bx1, crop_y1))
     arr = np.array(crop)
     h, w, _ = arr.shape
 
-    # Board rectangle covers y in [0 .. 1251] (since 1425 - 174 = 1251)
-    board_bottom_y = 1425 - CROP_Y0  # 1251
+    board_bottom_y = (by1 - by0) - 1
     mask = np.zeros((h, w), dtype=bool)
     mask[: board_bottom_y + 1, :] = True
 
-    # Keep metallic USB-C overhang below the bottom edge
-    ux0 = 335 - CROP_X0
-    ux1 = 760 - CROP_X0
+    # Keep metallic USB-C overhang below the bottom board edge
+    ux0 = int(w * 0.22)
+    ux1 = int(w * 0.78)
     sub = arr[board_bottom_y + 1 :, ux0:ux1, :3]
-    # Silver/grey USB shell vs lavender shadow (lavender has B noticeably > R,G and lower luminance)
     r, g, b = sub[:, :, 0].astype(int), sub[:, :, 1].astype(int), sub[:, :, 2].astype(int)
     is_usb = (r > 135) & (g > 135) & (b > 135) & ((b - r) < 18)
-    # Fill horizontally between leftmost and rightmost USB pixels on each row
     for ry in range(is_usb.shape[0]):
         xs = np.where(is_usb[ry])[0]
         if len(xs) > 20:
@@ -167,7 +195,7 @@ def mask_board_to_b64(img_path: Path, crop_y1: int) -> str:
     out = Image.fromarray(arr, mode="RGBA")
     buf = io.BytesIO()
     out.save(buf, format="PNG", optimize=True)
-    return base64.b64encode(buf.getvalue()).decode("ascii")
+    return base64.b64encode(buf.getvalue()).decode("ascii"), (bx0, by0, bx1, by1, crop_y1)
 
 
 def mm2svg(x_mm: float, y_mm: float) -> tuple[float, float]:
@@ -188,11 +216,14 @@ def format_short_val(ref: str, raw_val: str) -> str:
     return v
 
 
-def build_board_svg(front: dict[str, dict], top_b64: str) -> str:
-    img_x = BX0 - (BOARD_PX_X0 - CROP_X0) / BOARD_PX_W * (BOARD_W_MM * SCALE)
-    img_y = BY0 - (BOARD_PX_Y0 - CROP_Y0) / BOARD_PX_H * (BOARD_H_MM * SCALE)
-    img_w = (CROP_X1 - CROP_X0) / BOARD_PX_W * (BOARD_W_MM * SCALE)
-    img_h = (CROP_Y1_TOP - CROP_Y0) / BOARD_PX_H * (BOARD_H_MM * SCALE)
+def build_board_svg(front: dict[str, dict], top_b64: str, top_bounds: tuple[int, int, int, int, int]) -> str:
+    bx0, by0, bx1, by1, crop_y1 = top_bounds
+    board_px_w = float(bx1 - bx0)
+    board_px_h = float(by1 - by0)
+    img_x = BX0
+    img_y = BY0
+    img_w = BOARD_W_MM * SCALE
+    img_h = (crop_y1 - by0) / board_px_h * (BOARD_H_MM * SCALE)
 
     elems: list[str] = []
     bboxes: list[tuple[str, float, float, float, float]] = []
@@ -1185,10 +1216,10 @@ def main() -> None:
     front, back = parse_pcb_and_bom()
     print(f"Loaded & verified {len(front)} front + {len(back)} back = {len(front)+len(back)} footprints against bom.csv.")
 
-    top_b64 = mask_board_to_b64(IMG_TOP, CROP_Y1_TOP)
-    bot_b64 = mask_board_to_b64(IMG_BOT, CROP_Y1_BOT)
+    top_b64, top_bounds = mask_board_to_b64(IMG_TOP)
+    bot_b64, _ = mask_board_to_b64(IMG_BOT)
 
-    board_svg = build_board_svg(front, top_b64)
+    board_svg = build_board_svg(front, top_b64, top_bounds)
     html_doc = build_html(board_svg, bot_b64)
 
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as tf:
