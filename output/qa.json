@@ -562,17 +562,17 @@
       "detail": null
     },
     {
-      "check": "Codex and Ultraman are separate native front legends to the right of every antenna land",
+      "check": "Gemini and Ultraman are separate native front legends to the right of every antenna land",
       "passed": true,
       "detail": {
-        "LOGO_CODEX": {
+        "LOGO_GEMINI": {
           "layer": "F.Silkscreen",
-          "shapes": 1,
+          "shapes": 79,
           "bounds_mm": [
-            113.823743,
-            110.354623,
-            115.693188,
-            112.225353
+            112.539999,
+            110.305,
+            115.82,
+            113.215
           ]
         },
         "LOGO_KZL": {
@@ -588,7 +588,7 @@
       }
     },
     {
-      "check": "Codex and personal logo graphics meet silkscreen clearance on shared layers",
+      "check": "Gemini and personal logo graphics meet silkscreen clearance on shared layers",
       "passed": true,
       "detail": {
         "minimum_mm": 0.1,
@@ -865,14 +865,14 @@
     "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
   },
   "silkscreen_logos": {
-    "LOGO_CODEX": {
+    "LOGO_GEMINI": {
       "layer": "F.Silkscreen",
-      "shapes": 1,
+      "shapes": 79,
       "bounds_mm": [
-        113.823743,
-        110.354623,
-        115.693188,
-        112.225353
+        112.539999,
+        110.305,
+        115.82,
+        113.215
       ]
     },
     "LOGO_KZL": {
@@ -1238,59 +1238,59 @@
     "R9"
   ],
   "power_passive_footprints": {
-    "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
     "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
     "R7": "Resistor_SMD:R_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
     "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric"
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C26": "Capacitor_SMD:C_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric"
   },
   "resistor_capacitor_footprints": {
-    "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
     "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
     "R7": "Resistor_SMD:R_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
-    "C5": "Capacitor_SMD:C_0402_1005Metric",
-    "C3": "Capacitor_SMD:C_0201_0603Metric",
-    "C4": "Capacitor_SMD:C_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "R15": "Resistor_SMD:R_0402_1005Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C8": "Capacitor_SMD:C_0402_1005Metric",
     "R14": "Resistor_SMD:R_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric",
-    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C3": "Capacitor_SMD:C_0201_0603Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C5": "Capacitor_SMD:C_0402_1005Metric",
     "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
     "C19": "Capacitor_SMD:C_0402_1005Metric",
     "R18": "Resistor_SMD:R_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric"
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C26": "Capacitor_SMD:C_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C4": "Capacitor_SMD:C_0402_1005Metric",
+    "R15": "Resistor_SMD:R_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C8": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric"
   },
   "schematic_wiring": {
     "all_passed": true,
@@ -1453,7 +1453,7 @@
     ],
     "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
   },
-  "board_sha256": "a47ad715203712b7606f1db0a4106f2c70a726b616902029d842f87fe846803e",
+  "board_sha256": "2c8e9b2f35aaf0822c47af759fe14f55bc180bc3000db1a3988b30279b362a3a",
   "project_sha256": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
   "custom_rules_sha256": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
   "nonthermal_hole_to_mask_minimum_mm": 0.1,

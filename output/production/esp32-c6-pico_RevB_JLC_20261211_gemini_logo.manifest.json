@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "2c8e9b2f35aaf0822c47af759fe14f55bc180bc3000db1a3988b30279b362a3a",
+    "esp32-c6-pico.kicad_pro": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "d52ea65889cdaeba203e84d59bcc536c494b008832572551fe01039f290be23b",
+    "power-io.kicad_sch": "4a9189ceffaaba817947f4c561733a25b5cc1309af85d8b22f9fef8087d3baed",
+    "design-spec.json": "f05692ae9efcbee9aab12869caaeecd635135f09aaacd9cde25796defcc6a66a",
+    "output/bom.csv": "7c79464fa21ed7778a87d9411766edee71c7364b038cba4181bdcc713403c081",
+    "output/netlist.xml": "c2227b96b46814008e1d42e2b5d42b713c681ff33b164b0d8bedebb04bc4e979",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "7cb365140d74c21f229409ee3048ff8eed2da7d1a84a4ff9dd112d6df8b130b7",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "b998cfcabf001986bf6d01d657ef81b5f6f85d74ad04f54291c984cdded80271"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261210_clean_angles_pwr.zip",
+    "zip_sha256": "fa6e2d166478d303accd946a3af238f0ef4f2c8ad2f76e9f2c702123ee7d34ce",
+    "board_sha256": "a47ad715203712b7606f1db0a4106f2c70a726b616902029d842f87fe846803e"
+  },
+  "zip_sha256": "fa7f1ed0ebda0bccbb659ded2bc03f7ef6d9495bc46a4e294da9b963b6f99555",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "48269df3fb353ecf6622a41df8a66fc104d107d4fb9e441264fcb60e76986496",
+    "output/esp32-c6-pico-B_Cu.gbl": "13d467fa6eaab4cfbd99f603754701b4647159ccd24c9c45149e8391720fec88",
+    "output/esp32-c6-pico-B_Mask.gbs": "e8f884d6c59bfabad71d67ed2e231add71f1cae828f15fa1f436f1ec0e034708",
+    "output/esp32-c6-pico-B_Paste.gbp": "6999c0efd94273377329d477fa901173c9608c8eb1b7bed38d2c0445f1ed8268",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "ccdc381cd4a6d2b8384db674a2e733fcc69861a506adcebc700c55f8c4e38b88",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "0e09f2370338289e2734d6df5602fd286f4a95bf63c1e59247b573bcc3a59a67",
+    "output/esp32-c6-pico-F_Cu.gtl": "9312b6fb21dd124b3fe4020c20002f8714a10e7fb0ffd31b709c2018e95d178a",
+    "output/esp32-c6-pico-F_Mask.gts": "bd7f0ac8216297134cc4534c5a97eb96e279c8d24b4959042f6d2f433c908776",
+    "output/esp32-c6-pico-F_Paste.gtp": "10dcacd0241f66ca836af777fbc5fa09444339eff6847545710bab9bedc1a45e",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "804389ec4cc7e2cdd3624e6ba2504346f8181804108ad0824630e1a8dfa4bd46",
+    "output/esp32-c6-pico-In1_Cu.g1": "20748c4880c72751359013bdfe0f83ef7b8f5a70159aec4f412f0971074d1409",
+    "output/esp32-c6-pico-In2_Cu.g2": "5461b14a37fc1ef622b7e4f2575afbf9158c9eabe95ac30cf8a8e17326afc9e5",
+    "output/esp32-c6-pico-NPTH.drl": "c62a7af5db1a9f801830e5bc16eefae9942d5f6c86c381ee7dd660b4d274a430",
+    "output/esp32-c6-pico-PTH.drl": "7b5160eb981546322b9d96af5f095e1e93f5f9c27360248a7e1f0e117845a067",
+    "output/esp32-c6-pico-job.gbrjob": "613251dbdbbe73d7a5b146ae9bce8b794b1f1a6837970892e36c2a8bfb394e8a"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 77,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 107,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 77,
+      "esp32-c6-pico-In1_Cu.g1": 77,
+      "esp32-c6-pico-In2_Cu.g2": 77,
+      "esp32-c6-pico-B_Cu.gbl": 77
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9,
+    "non_fsilks_layer_parity_verified": true
+  },
+  "summary_of_changes": {
+    "front_logo": "Replaced F.SilkS LOGO_CODEX with Option C double-contour glowing Gemini logo (LOGO_GEMINI: 0.15 mm authentic quarter-circle outer halo + solid inner Gemini core with 0.187 mm green mask moat + 2 companion sparkles, bounds [112.54, 110.305]-[115.82, 113.215] mm, 0.305 mm from top edge and 0.420 mm from LOGO_KZL Ultraman). All 12 copper, mask, paste, back-silkscreen, edge-cut and drill files are verified identical to the previous release."
+  }
+}

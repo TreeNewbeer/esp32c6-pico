@@ -326,7 +326,7 @@ def bounds(item):
     return [pcb.ToMM(v) for v in [r.GetLeft(),r.GetTop(),r.GetRight(),r.GetBottom()]]
 
 logo_groups={g.GetName():g for g in b.Groups()}
-logo_layers={'LOGO_CODEX':pcb.F_SilkS,'LOGO_KZL':pcb.F_SilkS}
+logo_layers={'LOGO_GEMINI':pcb.F_SilkS,'LOGO_KZL':pcb.F_SilkS}
 logo_items={name:list(logo_groups[name].GetItems()) if name in logo_groups else [] for name in logo_layers}
 silkscreen_logos={}
 for name,items in logo_items.items():
@@ -337,17 +337,17 @@ for name,items in logo_items.items():
             bounds_mm=[min(bb[0] for bb in boxes),min(bb[1] for bb in boxes),
                        max(bb[2] for bb in boxes),max(bb[3] for bb in boxes)])
 antenna_land_end=max(bounds(pad)[2] for pad in fps['AE1'].Pads())
-check('Codex and Ultraman are separate native front legends to the right of every antenna land',
+check('Gemini and Ultraman are separate native front legends to the right of every antenna land',
       set(silkscreen_logos)==set(logo_layers) and all(
           isinstance(item,pcb.PCB_SHAPE) and item.GetLayer()==layer
           for name,layer in logo_layers.items() for item in logo_items[name])
       and all(d['bounds_mm'][0]>antenna_land_end for d in silkscreen_logos.values()),silkscreen_logos)
 silk_clearance_mm=project['board']['design_settings']['rules']['min_silk_clearance']
 silk_clearance=MM(silk_clearance_mm)
-logo_conflicts=sum(codex_item.GetEffectiveShape().Collide(personal_item.GetEffectiveShape(),silk_clearance)
-                   for codex_item in logo_items['LOGO_CODEX'] for personal_item in logo_items['LOGO_KZL']
-                   if codex_item.GetLayer()==personal_item.GetLayer())
-check('Codex and personal logo graphics meet silkscreen clearance on shared layers',
+logo_conflicts=sum(gemini_item.GetEffectiveShape().Collide(personal_item.GetEffectiveShape(),silk_clearance)
+                   for gemini_item in logo_items['LOGO_GEMINI'] for personal_item in logo_items['LOGO_KZL']
+                   if gemini_item.GetLayer()==personal_item.GetLayer())
+check('Gemini and personal logo graphics meet silkscreen clearance on shared layers',
       all(logo_items.values()) and logo_conflicts==0,
       dict(minimum_mm=silk_clearance_mm,conflicting_shape_pairs=logo_conflicts))
 check('The replaced antenna text labels are absent',not any(
