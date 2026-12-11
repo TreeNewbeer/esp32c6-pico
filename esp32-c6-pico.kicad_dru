@@ -12,14 +12,18 @@
   (condition "A.Type == 'Via' && A.NetName != 'GND' && A.intersectsArea('XTAL_REFERENCE')")
   (constraint disallow via))
 
-# Exact widths requested for routed copper; GND retains its existing widths.
+# Exact widths requested for routed copper; RF 50-ohm tracks are 0.30 mm, GND retains its existing widths.
+(rule "RF 50 ohm tracks 0.30 mm"
+  (condition "A.NetName == 'RF_CHIP' || A.NetName == 'ANT_FEED'")
+  (constraint track_width (min 0.30mm) (opt 0.30mm) (max 0.30mm)))
+
 (rule "Signal tracks 0.15 mm"
-  (condition "A.NetName != 'GND' && !(A.NetName == '+3V3' || A.NetName == '+5V' || A.NetName == 'V3A' || A.NetName == 'VBUS_USB')")
+  (condition "A.NetName != 'GND' && !(A.NetName == '+3V3' || A.NetName == '+5V' || A.NetName == 'V3A' || A.NetName == 'VBUS_USB' || A.NetName == 'RF_CHIP' || A.NetName == 'ANT_FEED')")
   (constraint track_width (min 0.15mm) (opt 0.15mm) (max 0.15mm)))
 
-(rule "Power tracks 0.20 mm"
+(rule "Power tracks 0.20-0.40 mm"
   (condition "A.NetName == '+3V3' || A.NetName == '+5V' || A.NetName == 'V3A' || A.NetName == 'VBUS_USB'")
-  (constraint track_width (min 0.20mm) (opt 0.20mm) (max 0.20mm)))
+  (constraint track_width (min 0.20mm) (opt 0.20mm) (max 0.40mm)))
 
 # JLC standard FR-4 multilayer capabilities: https://www.jlc.com/portal/vtechnology.html
 (rule "JLC component PTH annular ring"

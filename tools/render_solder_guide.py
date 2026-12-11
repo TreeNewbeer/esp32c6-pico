@@ -116,7 +116,7 @@ def parse_pcb_and_bom() -> tuple[dict[str, dict], dict[str, dict]]:
         else:
             back[ref] = rec
 
-    assert len(front) == 43, f"Expected 43 front footprints, got {len(front)}"
+    assert len(front) == 42, f"Expected 42 front footprints, got {len(front)}"
     assert len(back) == 2, f"Expected 2 back footprints, got {len(back)}"
 
     # Cross-check against output/bom.csv
@@ -209,10 +209,12 @@ def format_short_val(ref: str, raw_val: str) -> str:
     v = raw_val.replace("uF", "µF").replace("R", "Ω")
     if ref == "D3":
         return "5V TVS"
-    if ref == "R14":
+    if ref in ("R14", "R15"):
         return "499Ω"
-    if ref in ("R15", "R18"):
+    if ref == "R18":
         return "0Ω"
+    if ref == "R20":
+        return "1kΩ"
     return v
 
 
@@ -387,22 +389,22 @@ def build_board_svg(front: dict[str, dict], top_b64: str, top_bounds: tuple[int,
             f'</g>'
         )
 
-    # 1. Passives & D3 (32 components)
+    # 1. Passives & D3 (31 components)
     horizontal_passives = {
-        "R7", "C12", "C9", "C10", "R9", "C21", "C2", "C3",
+        "R7", "C12", "C9", "C10", "R9", "R20", "C21", "L1", "C3",
         "R18", "C4", "C5", "R15", "R14", "C22",
     }
     vertical_passives = {
-        "C8", "L2", "C19", "C20", "C11", "L1", "C15", "C14", "C26",
-        "C13", "C25", "R19", "R8", "C23", "C24", "R10", "R11", "D3",
+        "C8", "L2", "C19", "C20", "C11", "C2", "C15", "C14",
+        "C13", "C25", "R8", "C23", "C24", "R10", "R11", "D3",
     }
     rf_0201 = {"C2", "C3", "L1"}
 
     # Custom slight nudges (in CSS px) only where helpful to maximize gaps
     nudges = {
-        "C2": (2.5, -1.0),
-        "C3": (2.5, 1.5),
-        "L1": (-1.0, 0.0),
+        "L1": (-2.0, -2.0),
+        "C3": (-2.0, 2.0),
+        "C2": (1.0, 0.0),
     }
 
     for ref in sorted(horizontal_passives | vertical_passives):
@@ -434,7 +436,7 @@ def build_board_svg(front: dict[str, dict], top_b64: str, top_bounds: tuple[int,
             # Estimate pill width tightly from character count
             char_len = len(ref) + 1 + len(val_txt)
             w = max(38.0, min(58.0, char_len * 5.2 + 9.0))
-            if ref in ("C2", "C3"):
+            if ref in ("L1", "C3"):
                 add_pill_1line(ref, val_txt, cx, cy, cat, w=45.5, h=14.2, f_ref=8.0, f_val=7.4, stroke_w=sw)
             else:
                 add_pill_1line(ref, val_txt, cx, cy, cat, w=w, h=15.0, stroke_w=sw)
@@ -460,8 +462,8 @@ def build_board_svg(front: dict[str, dict], top_b64: str, top_bounds: tuple[int,
                 stroke_w=sw,
             )
 
-    # Compact 0201 callout badge cleanly in the open green gap above L1/C2 (Y=112.58 mm)
-    c0201_x, c0201_y = mm2svg(109.65, 112.58)
+    # Compact 0201 callout badge cleanly in the open green gap above L1 (Y=112.50 mm)
+    c0201_x, c0201_y = mm2svg(109.60, 112.50)
     w02, h02 = 44.0, 12.2
     bboxes.append(("TAG_0201", c0201_x - w02 / 2, c0201_y - h02 / 2, c0201_x + w02 / 2, c0201_y + h02 / 2))
     elems.append(
@@ -524,19 +526,19 @@ def build_board_svg(front: dict[str, dict], top_b64: str, top_bounds: tuple[int,
     yp1x, yp1y = mm2svg(116.18, 116.12)
     add_pin1_badge("Y1_P1", yp1x, yp1y, r=5.4, text="1")
 
-    # U5 (SN74LV1T34 at 104.35, 121.43)
-    u5x, u5y = mm2svg(front["U5"]["x"], front["U5"]["y"])
-    bboxes.append(("U5", u5x - 25, u5y - 12, u5x + 25, u5y + 12))
+    # D7 (0603 red +3V3 power LED at 104.60, 121.89, rot=0 -> K on left, A on right)
+    d7x, d7y = mm2svg(front["D7"]["x"], front["D7"]["y"])
+    bboxes.append(("D7", d7x - 27, d7y - 10.5, d7x + 27, d7y + 10.5))
     elems.append(
         f'<g filter="url(#pillShadow)">'
-        f'<rect x="{u5x - 25:.2f}" y="{u5y - 11.5:.2f}" width="50" height="23" rx="3.5" '
-        f'fill="rgba(10, 26, 22, 0.90)" stroke="#34D399" stroke-width="1.3"/>'
-        f'<text x="{u5x:.2f}" y="{u5y - 1.5:.2f}" text-anchor="middle" font-size="8.8" font-weight="800" fill="#ECFDF5">U5</text>'
-        f'<text x="{u5x:.2f}" y="{u5y + 8.2:.2f}" text-anchor="middle" font-size="7.0" font-weight="700" fill="#A7F3D0">SN74LV1T34</text>'
+        f'<rect x="{d7x - 27:.2f}" y="{d7y - 10.5:.2f}" width="54" height="21" rx="3.5" '
+        f'fill="rgba(38, 12, 20, 0.90)" stroke="#FB7185" stroke-width="1.35"/>'
+        f'<text x="{d7x:.2f}" y="{d7y - 1.0:.2f}" text-anchor="middle" font-size="8.6" font-weight="800" fill="#FFE4E6">D7 · 红灯</text>'
+        f'<text x="{d7x:.2f}" y="{d7y + 7.8:.2f}" text-anchor="middle" font-size="6.9" font-weight="700" fill="#FDA4AF">←K 3V3电源</text>'
         f'</g>'
     )
-    u5p1x, u5p1y = mm2svg(103.30, 120.52)
-    add_pin1_badge("U5_P1", u5p1x, u5p1y, r=5.4, text="1")
+    d7kx, d7ky = mm2svg(front["D7"]["x"] - 1.15, front["D7"]["y"])
+    add_pin1_badge("D7_K", d7kx, d7ky, r=5.4, text="K")
 
     # D2 (WS2812B-2020 at 114.25, 121.45) - shift pill slightly down so RGB die & notch remain visible
     d2x, d2y = mm2svg(front["D2"]["x"], front["D2"]["y"])
@@ -1062,7 +1064,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
   <div class="header">
     <div class="title-block">
       <h1>ESP32-C6 Pico Rev B · 3D 焊接丝印参考图</h1>
-      <div class="sub">18 × 28 mm · 4 层板 · 正面 43 颗贴片器件（含 3 颗 0201）+ 背面 2 排 2.00 mm 排针 · 天线朝上 / USB 朝下</div>
+      <div class="sub">18 × 28 mm · 4 层板 · 正面 42 颗贴片器件（含 3 颗 0201）+ 背面 2 排 2.00 mm 排针 · 天线朝上 / USB 朝下</div>
     </div>
     <div class="legend">
       <span class="leg-item"><span class="swatch" style="background:#38BDF8"></span>电容 C</span>
@@ -1091,12 +1093,12 @@ def build_html(board_svg: str, bot_b64: str) -> str:
       <div class="panel">
         <div class="panel-hdr">
           <span>阻容感逐料焊接清单（按同规格分组贴放）</span>
-          <span class="badge">共 31 颗：20 电容 + 9 电阻 + 2 电感</span>
+          <span class="badge">共 30 颗：19 电容 + 9 电阻 + 2 电感</span>
         </div>
         <div class="panel-body">
           <div class="passive-grid">
             <div>
-              <div class="sub-title cap">■ 电容 C（20 颗，7 种规格）</div>
+              <div class="sub-title cap">■ 电容 C（19 颗，7 种规格）</div>
               <table class="bom">
                 <thead>
                   <tr><th>参数</th><th>量</th><th>封装</th><th>位号</th></tr>
@@ -1106,7 +1108,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
                   <tr><td class="val">2.2 pF</td><td class="qty">×1</td><td><span class="pkg-0201">0201</span></td><td class="refs">C3 <span class="note-sm">村田 C0G 芯片侧</span></td></tr>
                   <tr><td class="val">12 pF</td><td class="qty">×2</td><td><span class="pkg-0402">0402</span></td><td class="refs">C4, C5 <span class="note-sm">晶振负载 C0G</span></td></tr>
                   <tr><td class="val">10 nF</td><td class="qty">×1</td><td><span class="pkg-0402">0402</span></td><td class="refs">C15 <span class="note-sm">三星 50V C15195</span></td></tr>
-                  <tr><td class="val">100 nF</td><td class="qty">×6</td><td><span class="pkg-0402">0402</span></td><td class="refs">C10, C11, C12, C13, C24, C26 <span class="note-sm">C1525</span></td></tr>
+                  <tr><td class="val">100 nF</td><td class="qty">×5</td><td><span class="pkg-0402">0402</span></td><td class="refs">C10, C11, C12, C13, C24 <span class="note-sm">C1525</span></td></tr>
                   <tr><td class="val">1 µF</td><td class="qty">×4</td><td><span class="pkg-0402">0402</span></td><td class="refs">C9, C14, C21, C25 <span class="note-sm">三星 25V C52923</span></td></tr>
                   <tr><td class="val">10 µF</td><td class="qty">×5</td><td><span class="pkg-0402">0402</span></td><td class="refs">C8, C19, C20, C22, C23 <span class="note-sm">三星 10V C315248</span></td></tr>
                 </tbody>
@@ -1120,11 +1122,12 @@ def build_html(board_svg: str, bot_b64: str) -> str:
                   <tr><th>阻值</th><th>量</th><th>位号</th><th>用途</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td class="val">0 Ω</td><td class="qty">×2</td><td class="refs">R15, R18</td><td class="note-sm">RGB/晶振串接</td></tr>
-                  <tr><td class="val">499 Ω</td><td class="qty">×1</td><td class="refs">R14</td><td class="note-sm">UART0 TX 阻尼</td></tr>
+                  <tr><td class="val">0 Ω</td><td class="qty">×1</td><td class="refs">R18</td><td class="note-sm">晶振串联</td></tr>
+                  <tr><td class="val">499 Ω</td><td class="qty">×2</td><td class="refs">R14, R15</td><td class="note-sm">UART0/RGB直驱</td></tr>
+                  <tr><td class="val">1.0 kΩ</td><td class="qty">×1</td><td class="refs">R20</td><td class="note-sm">红灯限流 C11702</td></tr>
                   <tr><td class="val">3.3 kΩ</td><td class="qty">×1</td><td class="refs">R9</td><td class="note-sm">GPIO8 上拉</td></tr>
                   <tr><td class="val">5.1 kΩ</td><td class="qty">×2</td><td class="refs">R10, R11</td><td class="note-sm">USB CC1/CC2</td></tr>
-                  <tr><td class="val">10 kΩ</td><td class="qty">×3</td><td class="refs">R7, R8, R19</td><td class="note-sm">EN/BOOT/RGB</td></tr>
+                  <tr><td class="val">10 kΩ</td><td class="qty">×2</td><td class="refs">R7, R8</td><td class="note-sm">EN/BOOT 上拉</td></tr>
                 </tbody>
               </table>
 
@@ -1157,7 +1160,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
             <tbody>
               <tr><td><span class="ref-pill rp-ic">U1</span></td><td class="mpn">ESP32-C6FH4</td><td class="pkg">QFN-32 5×5</td><td class="pol"><b>① 在正上角</b>（对准白点），中央散热焊盘须上锡回流</td></tr>
               <tr><td><span class="ref-pill rp-ic">U2</span></td><td class="mpn">AP2112K-3.3TRG1</td><td class="pkg">SOT-23-5</td><td class="pol"><b>① 在右下角</b>（对准白三角），3.3 V 稳压器</td></tr>
-              <tr><td><span class="ref-pill rp-ic">U5</span></td><td class="mpn">SN74LV1T34DCKR</td><td class="pkg">SC-70-5</td><td class="pol"><b>① 在左上角</b>（对准白三角），GPIO8 3.3→5 V 缓冲</td></tr>
+              <tr><td><span class="ref-pill rp-diode">D7</span></td><td class="mpn">KT-0603R</td><td class="pkg">0603 LED</td><td class="pol"><b class="red">阴极 K 朝左</b>（绿点/丝印U框朝左），C2286 +3V3 电源红灯</td></tr>
               <tr><td><span class="ref-pill rp-diode">D2</span></td><td class="mpn">WS2812B-2020-V6</td><td class="pkg">2020 4P</td><td class="pol"><b class="red">① 缺口在左上</b>（对准丝印缺口），C52917434，控温防过热</td></tr>
               <tr><td><span class="ref-pill rp-diode">D4</span></td><td class="mpn">USBLC6-2SC6</td><td class="pkg">SOT-23-6</td><td class="pol"><b>① 在左上角</b>（对准白三角），台舟 C2827654 USB ESD</td></tr>
               <tr><td><span class="ref-pill rp-diode">D5</span></td><td class="mpn">1N5819WS</td><td class="pkg">SOD-323</td><td class="pol"><b class="red">阴极 K 朝下</b>（色环对准底横杠），C191023 防倒灌肖特基</td></tr>
@@ -1175,7 +1178,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
       <div class="panel" style="flex: 1; display: flex; flex-direction: column;">
         <div class="panel-hdr">
           <span>背面排针对照（J2 / J3）与建议手焊顺序</span>
-          <span class="badge">背面 2 排直插 · 全板共 45 个器件</span>
+          <span class="badge">背面 2 排直插 · 全板共 44 个器件</span>
         </div>
         <div class="panel-body" style="flex: 1; display: flex;">
           <div class="bottom-row">
@@ -1196,7 +1199,7 @@ def build_html(board_svg: str, bot_b64: str) -> str:
               </div>
               <ul class="tips-list">
                 <li><span class="step-num">1</span><span><b>先焊高难与小封装：</b>正面锡膏回流焊 <b>U1 (QFN-32)</b>、<b>Y1 晶振</b>及 <b>0201 三件套 (L1, C2, C3)</b>，检查无连锡与立碑。</span></li>
-                <li><span class="step-num">2</span><span><b>批量贴放 0402 与小 IC：</b>按上表同规格成批焊完 <b>U2, U5, D4, D5, D3</b> 及全部 0402 阻容感（10µF/1µF/100nF 均已统一料号，注意 <b>D5</b> 阴极朝下）。</span></li>
+                <li><span class="step-num">2</span><span><b>批量贴放 0402 与小 IC：</b>按上表同规格成批焊完 <b>U2, D4, D5, D3, D7</b> 及全部 0402 阻容感（注意 <b>D5</b> 阴极朝下、<b>D7</b> 红灯阴极朝左）。</span></li>
                 <li><span class="step-num">3</span><span><b>后焊热敏与大件：</b>最后低温回流或烙铁手焊 <b>D2 (WS2812B)</b>、<b>AE1 陶瓷天线</b>、<b>SW1/SW2 按键</b>与 <b>J1 USB-C</b>。</span></li>
                 <li><span class="step-num">4</span><span><b>上电前快检再焊排针：</b>洗板后用万用表测 <b>+5V / +3V3 对 GND 无短路</b>，确认正常后再焊背面 <b>J2 / J3</b>。</span></li>
               </ul>

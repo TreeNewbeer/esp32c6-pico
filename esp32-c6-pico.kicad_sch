@@ -2849,12 +2849,6 @@
 		(uuid "364865a5-f738-598a-a5d4-247acc1bd7e4")
 	)
 	(junction
-		(at 353.06 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "468050e1-d549-5baf-b41a-40ba7d3c8fb1")
-	)
-	(junction
 		(at 171.45 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2961,12 +2955,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ddcf2c7f-153f-59f3-a42d-49a4c57baa6c")
-	)
-	(junction
-		(at 350.52 165.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e00ea3c7-8758-5d82-8424-52b543f71521")
 	)
 	(junction
 		(at 91.44 144.78)
@@ -3215,17 +3203,6 @@
 			(type default)
 		)
 		(uuid "272f7518-9e4a-52c3-a0cb-afab83d6d7d3")
-	)
-	(wire
-		(pts
-			(xy 350.52 165.1)
-			(xy 353.06 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2759788c-433d-5544-86ba-dca4cc805414")
 	)
 	(wire
 		(pts
@@ -3512,17 +3489,6 @@
 			(type default)
 		)
 		(uuid "52b4bb97-6c8c-5e6b-b25d-bec8d827e5ca")
-	)
-	(wire
-		(pts
-			(xy 314.96 165.1)
-			(xy 317.5 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52f9b467-2cea-5cf7-a6d2-95d30cb9145f")
 	)
 	(wire
 		(pts
@@ -3900,17 +3866,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 165.1)
-			(xy 350.52 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "858df4df-180d-5d73-bca0-b57d6d9053b8")
-	)
-	(wire
-		(pts
 			(xy 99.06 67.31)
 			(xy 99.06 71.12)
 		)
@@ -3999,17 +3954,6 @@
 	)
 	(wire
 		(pts
-			(xy 353.06 147.32)
-			(xy 353.06 153.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fae08ec-0b3b-51b6-9fa3-184f7298cc22")
-	)
-	(wire
-		(pts
 			(xy 146.05 156.21)
 			(xy 146.05 160.02)
 		)
@@ -4084,17 +4028,6 @@
 			(type default)
 		)
 		(uuid "a0d3359b-ee66-58b3-a732-4f7578dd6716")
-	)
-	(wire
-		(pts
-			(xy 353.06 165.1)
-			(xy 363.22 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a480f727-262e-5880-825f-84cc88a44c2a")
 	)
 	(wire
 		(pts
@@ -4384,17 +4317,6 @@
 	)
 	(wire
 		(pts
-			(xy 350.52 161.29)
-			(xy 350.52 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7207734-6f6c-5e08-b8d6-3d20c34ce0ac")
-	)
-	(wire
-		(pts
 			(xy 325.12 90.17)
 			(xy 345.44 90.17)
 		)
@@ -4436,17 +4358,6 @@
 			(type default)
 		)
 		(uuid "e4366501-6796-5f12-98c2-8a8c1334d4a9")
-	)
-	(wire
-		(pts
-			(xy 353.06 158.75)
-			(xy 353.06 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e59474ca-693b-54b8-8b3f-b28da31d80cb")
 	)
 	(wire
 		(pts
@@ -4557,17 +4468,6 @@
 			(type default)
 		)
 		(uuid "f9f96be0-5978-5128-9a39-d40fab64a3ab")
-	)
-	(wire
-		(pts
-			(xy 353.06 147.32)
-			(xy 382.27 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb088d0b-64a8-5ec7-8fbd-8ce2aac3d425")
 	)
 	(wire
 		(pts
@@ -4823,28 +4723,6 @@
 		(uuid "53a7d2f7-b357-5095-85d4-f82322d0c0ef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 284.48 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-	)
-	(global_label "LED_DATA_5V"
-		(shape input)
-		(at 350.52 161.29 90)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left)
-		)
-		(uuid "65cc3fcb-f2ea-59a5-8dd7-e04f3a915e95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 350.52 161.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7247,7 +7125,7 @@
 				)
 			)
 		)
-		(property "Value" "0R"
+		(property "Value" "499R"
 			(at 369.57 167.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7289,7 +7167,7 @@
 				)
 			)
 		)
-		(property "MPN" "0R"
+		(property "MPN" "0402WGF4990TCE"
 			(at 365.76 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7300,7 +7178,7 @@
 				)
 			)
 		)
-		(property "AssemblyNote" "RGB data series link; 0R per DevKitC-1 v1.4 R17"
+		(property "AssemblyNote" "LCSC C4125; 0402 499R 1% RGB data series damping/current-limit resistor (3.3 V GPIO8 direct drive to 5 V WS2812B-2020-V6)."
 			(at 365.76 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -8114,106 +7992,6 @@
 			(project "esp32-c6-pico"
 				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
 					(reference "#PWR2021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Pico_Design:Device__R_Small")
-		(at 353.06 156.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9939d7f4-0f14-507e-aae0-523a04fc4ec8")
-		(property "Reference" "R19"
-			(at 357.505 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 357.505 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 353.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 353.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 353.06 156.21 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "10k"
-			(at 353.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "AssemblyNote" "10 kOhm RGB data pull-up on protected +5V."
-			(at 353.06 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6cede02-8d6a-5930-955f-159c5946f4b8")
-		)
-		(pin "2"
-			(uuid "763f09b6-48d2-5e9e-a31c-5d6d0847bdd6")
-		)
-		(instances
-			(project "esp32-c6-pico"
-				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
-					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -9396,7 +9174,7 @@
 	)
 	(symbol
 		(lib_id "Pico_Design:power__+3V3")
-		(at 353.06 147.32 0)
+		(at 382.27 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9406,7 +9184,7 @@
 		(dnp no)
 		(uuid "dd7b3f36-c69a-5cea-a044-738152b8ddf9")
 		(property "Reference" "#PWR2023"
-			(at 353.06 147.32 0)
+			(at 382.27 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9417,7 +9195,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 353.06 143.51 0)
+			(at 382.27 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9427,7 +9205,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 353.06 147.32 0)
+			(at 382.27 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9438,7 +9216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 147.32 0)
+			(at 382.27 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9448,7 +9226,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 353.06 147.32 0)
+			(at 382.27 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10495,447 +10273,21 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 314.96 165.1)
+			(xy 363.22 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31496165-3632-5165-a808-8f0000000001")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
-	(symbol
-		(lib_id "Pico_Design:SN74LV1T34")
-		(at 332.74 165.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae554319-45a2-578e-a897-8b27857f4f8e")
-		(property "Reference" "U5"
-			(at 337.82 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "SN74LV1T34"
-			(at 337.82 176.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 332.74 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
-			(at 332.74 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Description" "Non-inverting push-pull logic-level translator, TI DCK/SC70-5"
-			(at 332.74 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SN74LV1T34DCKR"
-			(at 332.74 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "AssemblyNote" "GPIO8 to protected 5 V RGB data; pin 1 NC, pin 2 A, pin 3 GND, pin 4 Y, pin 5 VCC."
-			(at 332.74 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "333fb3dd-9dfc-5eed-a1eb-6d155e18cf29")
-		)
-		(pin "2"
-			(uuid "8773975f-7803-5cd7-9f31-8340a52f4ae7")
-		)
-		(pin "3"
-			(uuid "52273e73-3942-58db-adce-a453d49ad295")
-		)
-		(pin "4"
-			(uuid "4a6a58f8-9701-5521-aa51-92382582dbee")
-		)
-		(pin "5"
-			(uuid "6d3d39e2-9cd0-5bbf-b0b9-c6fe1d6d823d")
-		)
-		(instances
-			(project "esp32-c6-pico"
-				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
-					(reference "U5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Pico_Design:Device__C_Small")
-		(at 341.63 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1a269bb-fff0-5167-87c4-ff7dcc5a2411")
-		(property "Reference" "C26"
-			(at 346.075 152.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 346.075 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 341.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf"
-			(at 341.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "Description" "Local logic-supply bypass"
-			(at 341.63 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL05B104KO5NNNC"
-			(at 341.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(property "AssemblyNote" "LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."
-			(at 341.63 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.9 0.9)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "65cb3eaf-c04f-56a0-9294-937909167c2e")
-		)
-		(pin "2"
-			(uuid "d00e0e39-7079-5f78-b0f5-14185f6d84a3")
-		)
-		(instances
-			(project "esp32-c6-pico"
-				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
-					(reference "C26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Pico_Design:power__GND")
-		(at 341.63 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4257a4d1-1659-5594-ad62-934713dffcd3")
-		(property "Reference" "#PWR2050"
-			(at 341.63 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 341.63 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 341.63 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 341.63 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 341.63 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-c6-pico"
-				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
-					(reference "#PWR2050")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Pico_Design:power__GND")
-		(at 327.66 177.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "82812e25-c2a7-5b88-981b-47609a2c08d9")
-		(property "Reference" "#PWR2051"
-			(at 327.66 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 327.66 181.61 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 327.66 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 327.66 177.8 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "esp32-c6-pico"
-				(path "/d29d372c-7a4c-447f-ba6c-21fb60482be4"
-					(reference "#PWR2051")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(no_connect
-		(at 330.2 175.26)
-		(uuid "0fac3ec1-483a-5a7e-8e8c-cb9716513879")
-	)
-	(junction
-		(at 341.63 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fa1628e8-1c61-5e9b-a615-a781a7ac4d7e")
-	)
-	(junction
-		(at 353.06 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6bb20d33-4d76-53e1-a60a-fca02f4287e5")
-	)
-	(wire
-		(pts
-			(xy 327.66 154.94)
-			(xy 327.66 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b71507c-babc-5f21-88ec-3a4ff026d29d")
-	)
-	(wire
-		(pts
-			(xy 327.66 147.32)
-			(xy 341.63 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0d9bbb05-abee-535f-95be-894782cacd35")
-	)
-	(wire
-		(pts
-			(xy 341.63 147.32)
-			(xy 353.06 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0cfdd31-4d85-501d-a264-b1e7a0d819c4")
-	)
-	(wire
-		(pts
-			(xy 341.63 147.32)
-			(xy 341.63 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d66d698-8b65-58b0-b93f-feb8ad5674f8")
-	)
-	(wire
-		(pts
-			(xy 341.63 156.21)
-			(xy 341.63 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "74a75319-ed00-5d5e-aa16-2cd783a7dade")
-	)
-	(wire
-		(pts
-			(xy 327.66 175.26)
-			(xy 327.66 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1aa64474-c4d2-5c1c-b2fd-8054a6b7f6fe")
-	)
 )

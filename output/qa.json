@@ -42,25 +42,19 @@
       "detail": null
     },
     {
-      "check": "GPIO8 drives the WS2812B through a powered and bypassed TI push-pull translator",
+      "check": "GPIO8 drives WS2812B directly via R15=499R (U5/C26/R19 removed) and +3V3 drives red power LED D7 via R20=1k",
       "passed": true,
       "detail": {
-        "U5_input": "GPIO8",
-        "pull_up": "+5V",
-        "data_node": [
-          [
-            "R15",
-            "1"
-          ],
-          [
-            "R19",
-            "2"
-          ],
-          [
-            "U5",
-            "4"
-          ]
-        ]
+        "R15_in": "GPIO8",
+        "R15_out": "LED_DIN",
+        "D7_pins": {
+          "1": "GND",
+          "2": "PWR_LED_A"
+        },
+        "R20_pins": {
+          "1": "+3V3",
+          "2": "PWR_LED_A"
+        }
       }
     },
     {
@@ -84,7 +78,7 @@
       "detail": []
     },
     {
-      "check": "Both RF capacitors remain 0201; all 27 non-RF resistors/capacitors are 0402",
+      "check": "Both RF capacitors remain 0201; all 26 non-RF resistors/capacitors are 0402",
       "passed": true,
       "detail": []
     },
@@ -213,18 +207,8 @@
             "connected": true
           },
           {
-            "from_pin": "U5.2",
-            "to_pin": "U1.14",
-            "connected": true
-          },
-          {
-            "from_pin": "R19.2",
-            "to_pin": "U5.4",
-            "connected": true
-          },
-          {
             "from_pin": "R15.1",
-            "to_pin": "U5.4",
+            "to_pin": "U1.14",
             "connected": true
           },
           {
@@ -233,12 +217,7 @@
             "connected": true
           },
           {
-            "from_pin": "U5.5",
-            "to_pin": "C26.1",
-            "connected": true
-          },
-          {
-            "from_pin": "U5.5",
+            "from_pin": "C25.1",
             "to_pin": "D2.4",
             "connected": true
           },
@@ -282,7 +261,7 @@
       "detail": []
     },
     {
-      "check": "Every signal track and arc is exactly 0.15 mm",
+      "check": "Every signal track is 0.15 mm and RF 50-ohm tracks are 0.30 mm",
       "passed": true,
       "detail": []
     },
@@ -635,8 +614,8 @@
       "passed": true,
       "detail": {
         "Y1.2": 0.818352,
-        "Y1.4": 0.740608,
-        "C4.2": 0.825,
+        "Y1.4": 0.962133,
+        "C4.2": 0.733485,
         "C5.2": 0.738241
       }
     },
@@ -733,14 +712,19 @@
       }
     },
     {
-      "check": "Left-hand antenna faces the matching network with its feed on the right and a front path through C2",
+      "check": "Left-hand antenna faces a zero-stub inline Pi-network (U1.1->C3->L1->C2->AE1.1) with dedicated shunt GND vias",
       "passed": true,
       "detail": {
-        "main_copper_mm": 4.4867,
-        "mcu_to_inductor_mm": 1.3441,
-        "inductor_to_antenna_mm": 3.1426,
-        "inductor_to_C3_mm": 0.8657,
-        "inductor_to_C2_mm": 0.9527
+        "main_copper_mm": 4.9839,
+        "mcu_to_inductor_mm": 2.1402,
+        "inductor_to_antenna_mm": 2.8437,
+        "mcu_to_C3_mm": 1.3402,
+        "inductor_to_C3_mm": 0.8,
+        "inductor_to_C2_mm": 0.795,
+        "C2_to_antenna_mm": 2.0487,
+        "C3_gnd_via_mm": 0.51,
+        "C2_gnd_via_mm": 0.5554,
+        "distinct_shunt_gnd_vias": true
       }
     },
     {
@@ -801,10 +785,10 @@
     }
   ],
   "all_passed": false,
-  "footprints": 45,
-  "populated": 45,
-  "tracks": 409,
-  "vias": 77,
+  "footprints": 44,
+  "populated": 44,
+  "tracks": 372,
+  "vias": 75,
   "via_in_pad_entries": 9,
   "dimensions_mm": [
     18.0,
@@ -825,11 +809,16 @@
     "RF_status": "Geometric starting point; not tuned or proven RF-equivalent to the reference"
   },
   "rf_feed": {
-    "main_copper_mm": 4.4867,
-    "mcu_to_inductor_mm": 1.3441,
-    "inductor_to_antenna_mm": 3.1426,
-    "inductor_to_C3_mm": 0.8657,
-    "inductor_to_C2_mm": 0.9527
+    "main_copper_mm": 4.9839,
+    "mcu_to_inductor_mm": 2.1402,
+    "inductor_to_antenna_mm": 2.8437,
+    "mcu_to_C3_mm": 1.3402,
+    "inductor_to_C3_mm": 0.8,
+    "inductor_to_C2_mm": 0.795,
+    "C2_to_antenna_mm": 2.0487,
+    "C3_gnd_via_mm": 0.51,
+    "C2_gnd_via_mm": 0.5554,
+    "distinct_shunt_gnd_vias": true
   },
   "crystal_isolation": {
     "antenna_body_bounds_mm": [
@@ -854,13 +843,13 @@
     ],
     "nearest_ground_via_distances_mm": {
       "Y1.2": 0.818352,
-      "Y1.4": 0.740608,
-      "C4.2": 0.825,
+      "Y1.4": 0.962133,
+      "C4.2": 0.733485,
       "C5.2": 0.738241
     },
     "l2_uncovered_reference_mm2": 0.0,
     "l2_uncovered_crystal_mm2": 0.0,
-    "clock_copper_total_mm": 12.373964,
+    "clock_copper_total_mm": 11.80386,
     "body_clearance_target_mm": 8.5,
     "target_note": "The 8.5 mm antenna separation target is a project choice, not a manufacturer guarantee"
   },
@@ -897,9 +886,8 @@
     "Y1": "F.Cu",
     "C4": "F.Cu",
     "C5": "F.Cu",
-    "U5": "F.Cu",
-    "C26": "F.Cu",
-    "R19": "F.Cu",
+    "D7": "F.Cu",
+    "R20": "F.Cu",
     "R15": "F.Cu"
   },
   "rf_supply_filter": {
@@ -1087,21 +1075,20 @@
     "ground": "Existing widths retained; excluded from the exact-width rules",
     "widths_by_net": {
       "+3V3": {
-        "0.2": 15,
+        "0.2": 13,
         "0.25": 2,
-        "0.3": 12,
-        "0.35": 16,
+        "0.3": 13,
+        "0.35": 17,
         "0.4": 4
       },
       "+5V": {
-        "0.2": 6,
-        "0.25": 3,
-        "0.28": 1,
-        "0.3": 17,
-        "0.35": 11
+        "0.2": 4,
+        "0.25": 2,
+        "0.3": 11,
+        "0.35": 10
       },
       "ANT_FEED": {
-        "0.15": 4
+        "0.3": 3
       },
       "CC1": {
         "0.15": 4
@@ -1110,14 +1097,16 @@
         "0.15": 4
       },
       "CHIP_EN": {
-        "0.15": 16
+        "0.15": 15
       },
       "GND": {
-        "0.15": 6,
-        "0.2": 15
+        "0.15": 5,
+        "0.2": 11,
+        "0.25": 3,
+        "0.3": 2
       },
       "GPIO0": {
-        "0.15": 9
+        "0.15": 10
       },
       "GPIO1": {
         "0.15": 4
@@ -1129,7 +1118,7 @@
         "0.15": 10
       },
       "GPIO18": {
-        "0.15": 5
+        "0.15": 7
       },
       "GPIO19": {
         "0.15": 6
@@ -1144,10 +1133,10 @@
         "0.15": 10
       },
       "GPIO22": {
-        "0.15": 9
+        "0.15": 8
       },
       "GPIO23": {
-        "0.15": 5
+        "0.15": 4
       },
       "GPIO3": {
         "0.15": 4
@@ -1165,25 +1154,25 @@
         "0.15": 6
       },
       "GPIO8": {
-        "0.15": 17
+        "0.15": 21
       },
       "GPIO9_BOOT": {
-        "0.15": 23
-      },
-      "LED_DATA_5V": {
         "0.15": 23
       },
       "LED_DIN": {
         "0.15": 7
       },
+      "PWR_LED_A": {
+        "0.15": 2
+      },
       "RF_CHIP": {
-        "0.15": 3
+        "0.3": 2
       },
       "U0RXD": {
-        "0.15": 7
+        "0.15": 6
       },
       "U0TXD": {
-        "0.15": 5
+        "0.15": 6
       },
       "U0TXD_MCU": {
         "0.15": 4
@@ -1198,15 +1187,15 @@
         "0.2": 9
       },
       "VBUS_USB": {
-        "0.2": 7,
-        "0.35": 8,
+        "0.2": 4,
+        "0.35": 7,
         "0.4": 3
       },
       "XTAL_LOAD_P": {
-        "0.15": 3
+        "0.15": 2
       },
       "XTAL_N": {
-        "0.15": 8
+        "0.15": 6
       },
       "XTAL_P": {
         "0.15": 3
@@ -1227,70 +1216,67 @@
     "C23",
     "C24",
     "C25",
-    "C26",
     "C8",
     "C9",
     "R10",
     "R11",
-    "R19",
+    "R20",
     "R7",
     "R8",
     "R9"
   ],
   "power_passive_footprints": {
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C10": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
     "R7": "Resistor_SMD:R_0402_1005Metric",
     "C24": "Capacitor_SMD:C_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "C12": "Capacitor_SMD:C_0402_1005Metric",
-    "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
     "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
+    "C12": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "R20": "Resistor_SMD:R_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
     "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric"
+    "C19": "Capacitor_SMD:C_0402_1005Metric"
   },
   "resistor_capacitor_footprints": {
-    "C20": "Capacitor_SMD:C_0402_1005Metric",
-    "R7": "Resistor_SMD:R_0402_1005Metric",
-    "R14": "Resistor_SMD:R_0402_1005Metric",
-    "C24": "Capacitor_SMD:C_0402_1005Metric",
-    "C3": "Capacitor_SMD:C_0201_0603Metric",
+    "C11": "Capacitor_SMD:C_0402_1005Metric",
+    "R9": "Resistor_SMD:R_0402_1005Metric",
+    "C14": "Capacitor_SMD:C_0402_1005Metric",
+    "R18": "Resistor_SMD:R_0402_1005Metric",
+    "R11": "Resistor_SMD:R_0402_1005Metric",
     "C10": "Capacitor_SMD:C_0402_1005Metric",
-    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "R7": "Resistor_SMD:R_0402_1005Metric",
     "C12": "Capacitor_SMD:C_0402_1005Metric",
     "C5": "Capacitor_SMD:C_0402_1005Metric",
-    "C25": "Capacitor_SMD:C_0402_1005Metric",
-    "C23": "Capacitor_SMD:C_0402_1005Metric",
-    "C9": "Capacitor_SMD:C_0402_1005Metric",
-    "R9": "Resistor_SMD:R_0402_1005Metric",
-    "C19": "Capacitor_SMD:C_0402_1005Metric",
-    "R18": "Resistor_SMD:R_0402_1005Metric",
-    "C21": "Capacitor_SMD:C_0402_1005Metric",
-    "C22": "Capacitor_SMD:C_0402_1005Metric",
-    "C14": "Capacitor_SMD:C_0402_1005Metric",
-    "C2": "Capacitor_SMD:C_0201_0603Metric",
-    "C26": "Capacitor_SMD:C_0402_1005Metric",
-    "R10": "Resistor_SMD:R_0402_1005Metric",
-    "R8": "Resistor_SMD:R_0402_1005Metric",
-    "R19": "Resistor_SMD:R_0402_1005Metric",
-    "C13": "Capacitor_SMD:C_0402_1005Metric",
-    "C4": "Capacitor_SMD:C_0402_1005Metric",
-    "R15": "Resistor_SMD:R_0402_1005Metric",
-    "R11": "Resistor_SMD:R_0402_1005Metric",
     "C8": "Capacitor_SMD:C_0402_1005Metric",
-    "C11": "Capacitor_SMD:C_0402_1005Metric"
+    "C19": "Capacitor_SMD:C_0402_1005Metric",
+    "R15": "Resistor_SMD:R_0402_1005Metric",
+    "R10": "Resistor_SMD:R_0402_1005Metric",
+    "C15": "Capacitor_SMD:C_0402_1005Metric",
+    "C23": "Capacitor_SMD:C_0402_1005Metric",
+    "C2": "Capacitor_SMD:C_0201_0603Metric",
+    "C22": "Capacitor_SMD:C_0402_1005Metric",
+    "C25": "Capacitor_SMD:C_0402_1005Metric",
+    "R8": "Resistor_SMD:R_0402_1005Metric",
+    "C24": "Capacitor_SMD:C_0402_1005Metric",
+    "C9": "Capacitor_SMD:C_0402_1005Metric",
+    "C13": "Capacitor_SMD:C_0402_1005Metric",
+    "C3": "Capacitor_SMD:C_0201_0603Metric",
+    "C4": "Capacitor_SMD:C_0402_1005Metric",
+    "C20": "Capacitor_SMD:C_0402_1005Metric",
+    "C21": "Capacitor_SMD:C_0402_1005Metric",
+    "R20": "Resistor_SMD:R_0402_1005Metric",
+    "R14": "Resistor_SMD:R_0402_1005Metric"
   },
   "schematic_wiring": {
     "all_passed": true,
@@ -1391,18 +1377,8 @@
         "connected": true
       },
       {
-        "from_pin": "U5.2",
-        "to_pin": "U1.14",
-        "connected": true
-      },
-      {
-        "from_pin": "R19.2",
-        "to_pin": "U5.4",
-        "connected": true
-      },
-      {
         "from_pin": "R15.1",
-        "to_pin": "U5.4",
+        "to_pin": "U1.14",
         "connected": true
       },
       {
@@ -1411,12 +1387,7 @@
         "connected": true
       },
       {
-        "from_pin": "U5.5",
-        "to_pin": "C26.1",
-        "connected": true
-      },
-      {
-        "from_pin": "U5.5",
+        "from_pin": "C25.1",
         "to_pin": "D2.4",
         "connected": true
       },
@@ -1453,15 +1424,15 @@
     ],
     "method": "Visible wires only; labels and power-symbol aliases are not electrical edges"
   },
-  "board_sha256": "2c8e9b2f35aaf0822c47af759fe14f55bc180bc3000db1a3988b30279b362a3a",
-  "project_sha256": "e0d14abbdb50f8f27b6a821d760f8532edeab9015812e62b169889341a846921",
-  "custom_rules_sha256": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+  "board_sha256": "4185448628d27b71a81d0ac2d11b247f1581e2f1f7e6e8ff469d32ec95380441",
+  "project_sha256": "054da8dcd5bdec72c444c89dc54c295de1a8d8149d8eea4ca3323a57d97ce623",
+  "custom_rules_sha256": "cb3ab3d4d3524b03c40261b4aae3c5378d47a8221736a777ab1477b4c1b15f7a",
   "nonthermal_hole_to_mask_minimum_mm": 0.1,
   "retained_filled_capped_vias": 0,
   "tented_thermal_vias": 9,
   "thermal_hole_to_mask_minimum_mm": 6.156823,
-  "erc_kicad_version": "10.0.4",
-  "drc_kicad_version": "10.0.4",
+  "erc_kicad_version": "10.0.8",
+  "drc_kicad_version": "10.0.8",
   "limitations": [
     "Axial end copper and 18 x 3.3 mm antenna clearance deviate from the manufacturer reference. RF performance is unmeasured.",
     "RF matching values and antenna efficiency require hardware tuning",

@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "347405d8b82af489c7db94fa395e65cabb48b9bb1ea570d7c2de73fe7c7f57fa",
+    "esp32-c6-pico.kicad_pro": "054da8dcd5bdec72c444c89dc54c295de1a8d8149d8eea4ca3323a57d97ce623",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "d52ea65889cdaeba203e84d59bcc536c494b008832572551fe01039f290be23b",
+    "power-io.kicad_sch": "4a9189ceffaaba817947f4c561733a25b5cc1309af85d8b22f9fef8087d3baed",
+    "design-spec.json": "f05692ae9efcbee9aab12869caaeecd635135f09aaacd9cde25796defcc6a66a",
+    "output/bom.csv": "7c79464fa21ed7778a87d9411766edee71c7364b038cba4181bdcc713403c081",
+    "output/netlist.xml": "c2227b96b46814008e1d42e2b5d42b713c681ff33b164b0d8bedebb04bc4e979",
+    "output/placement.csv": "c3927275c5f5d72f84d41fd5e66fee2a608a4353f1ec68e6c011a34c41a5d00d",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "7cb365140d74c21f229409ee3048ff8eed2da7d1a84a4ff9dd112d6df8b130b7",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "b998cfcabf001986bf6d01d657ef81b5f6f85d74ad04f54291c984cdded80271"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261211_via_routing_polish.zip",
+    "zip_sha256": "0166d7b09d6dfa3cb1a4e887d3689fd39166975b929accd0f14ee3795e33d0b6",
+    "board_sha256": "87e7c0645187bce050f8e5c0a0944a2cec6c140d51d7d3cb9658457ad82ab418"
+  },
+  "zip_sha256": "b2a5b3be6d65c0f7891d6acb0d2b01083428b03992b4153e0060ac61f40d4bed",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "6a3e0834a19dfd9bc1d4295817a2c324030a8e82ab0fcb7465a022591ab98145",
+    "output/esp32-c6-pico-B_Cu.gbl": "6230f7bc45c6dfbb61da1fd0bbfd7a1b9b69ac071f78178909b21e6c99ce9154",
+    "output/esp32-c6-pico-B_Mask.gbs": "e2a9d6bc7104b4ac4a02019e83c636545850b9193e69bb88d2df1f277f1e62ff",
+    "output/esp32-c6-pico-B_Paste.gbp": "dff2ddf580f6250b0dfce8779a840ea076076e245f6c2f42dfcae4a6117aaa19",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "d87b4f83866d174663308024c2254e894901f16a3d593287d6767f77e371787d",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "00754cb8f45149c18408b96efbcd5af1d5002423e83199ae42f035bc12dab4bb",
+    "output/esp32-c6-pico-F_Cu.gtl": "f78edfaa9ab62cc8e74e2703b696b2d2f96e773dc771b4054a47b624945b9128",
+    "output/esp32-c6-pico-F_Mask.gts": "5404f1a6b548ad4a31eef0b18c78ccb23a17dea3cf99e8ed98e53e5367563c7c",
+    "output/esp32-c6-pico-F_Paste.gtp": "7cec89fd781be6d90cfdc2659c93e5b8267b80f2e87d22d42ed7a2e8623eebab",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "7966ce0a1a8ee95dfb00639e677f0e3868ad5c952e6b9cd16f7880ba728ac372",
+    "output/esp32-c6-pico-In1_Cu.g1": "0d7a5e0cb9eaec60f5b38a748f40285d544e1a048cc1ebecb030e2fba78cacdb",
+    "output/esp32-c6-pico-In2_Cu.g2": "600864ce27188e41ec6804bb5996852394884529504fc35f6ef98c79f75d843d",
+    "output/esp32-c6-pico-NPTH.drl": "05e0077ea589bd630e72b991e1be90e01fb95de470fa1b8ff9523c4f6f6e4f80",
+    "output/esp32-c6-pico-PTH.drl": "2f95d39fbe49c0a5ee658abe842c696e5e533507353ee871077f2a71d3adee53",
+    "output/esp32-c6-pico-job.gbrjob": "4058406384b7c3d7321b36808721e3e81647f561eb5c76ea5ca09a2841cff988"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 68,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 98,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 68,
+      "esp32-c6-pico-In1_Cu.g1": 68,
+      "esp32-c6-pico-In2_Cu.g2": 68,
+      "esp32-c6-pico-B_Cu.gbl": 68
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9,
+    "back_edge_npth_parity_verified": true
+  },
+  "summary_of_changes": {
+    "rf_c15_c14_xtal_alignment": "Aligned C15 (111.62, 114.08) with C14 (112.64, 114.08) for a straight horizontal F.Cu +3V3 rail and unified top passive row; tucked L1 (109.15, 113.80), C2 (110.30, 113.225, clearing ANT_NO_CU=112.80), and C3 (110.30, 114.02) reducing RF main copper from 4.487 to 4.454 mm; shifted G01 (111.02, 113.62) and S02 (110.88, 114.78) so In2.Cu GPIO0 runs at Y=114.20 outside ANT_REFERENCE with 0.305 mm symmetric clearance; rotated C4 vertically at (115.86, 114.55) directly above Y1.1, moved G02 to (115.20, 113.75) clearing back silkscreen '0' by +0.544 mm (C4.2 ground return 0.733 mm), tucked R18 to (114.25, 115.02), and straightened XTAL_N at 45 deg across the freed G04 region reducing crystal total copper from 12.374 to 11.804 mm (396 tracks, 68 vias)."
+  }
+}

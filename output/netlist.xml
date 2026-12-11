@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>D:\Colin\projects\pcbs\esp32-c6-pico\esp32-c6-pico\esp32-c6-pico.kicad_sch</source>
-    <date>2026-12-10T18:03:55</date>
-    <tool>Eeschema 10.0.4</tool>
+    <source>/home/genius/projects/hardware/esp32c6-pico/esp32-c6-pico.kicad_sch</source>
+    <date>2026-12-11T11:14:28</date>
+    <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>ESP32-C6FH4 Pico - prototype Rev B</title>
@@ -521,36 +521,6 @@
         </unit>
       </units>
     </comp>
-    <comp ref="C26">
-      <value>100nF</value>
-      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
-      <datasheet>https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</datasheet>
-      <description>Local logic-supply bypass</description>
-      <fields>
-        <field name="MPN">CL05B104KO5NNNC</field>
-        <field name="AssemblyNote">LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).</field>
-        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
-        <field name="Datasheet">https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM155R71C104KA88-01A.pdf</field>
-        <field name="Description">Local logic-supply bypass</field>
-      </fields>
-      <libsource lib="Pico_Design" part="Device__C_Small" description="Unpolarized capacitor, small symbol"/>
-      <property name="MPN" value="CL05B104KO5NNNC"/>
-      <property name="AssemblyNote" value="LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap)."/>
-      <property name="Sheetname" value="根目录"/>
-      <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
-      <property name="ki_keywords" value="capacitor cap"/>
-      <property name="ki_fp_filters" value="C_*"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>e1a269bb-fff0-5167-87c4-ff7dcc5a2411</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="D2">
       <value>WS2812B-2020</value>
       <footprint>LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm</footprint>
@@ -751,18 +721,18 @@
       </units>
     </comp>
     <comp ref="R15">
-      <value>0R</value>
+      <value>499R</value>
       <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
       <fields>
-        <field name="MPN">0R</field>
-        <field name="AssemblyNote">RGB data series link; 0R per DevKitC-1 v1.4 R17</field>
+        <field name="MPN">0402WGF4990TCE</field>
+        <field name="AssemblyNote">LCSC C4125; 0402 499R 1% RGB data series damping/current-limit resistor (3.3 V GPIO8 direct drive to 5 V WS2812B-2020-V6).</field>
         <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="Pico_Design" part="Device__R_Small" description="Resistor, small symbol"/>
-      <property name="MPN" value="0R"/>
-      <property name="AssemblyNote" value="RGB data series link; 0R per DevKitC-1 v1.4 R17"/>
+      <property name="MPN" value="0402WGF4990TCE"/>
+      <property name="AssemblyNote" value="LCSC C4125; 0402 499R 1% RGB data series damping/current-limit resistor (3.3 V GPIO8 direct drive to 5 V WS2812B-2020-V6)."/>
       <property name="Sheetname" value="根目录"/>
       <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
       <property name="ki_keywords" value="R resistor"/>
@@ -797,34 +767,6 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>f0cb3350-2c2f-5ce3-99ca-b77f21e1be56</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R19">
-      <value>10k</value>
-      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
-      <fields>
-        <field name="MPN">10k</field>
-        <field name="AssemblyNote">10 kOhm RGB data pull-up on protected +5V.</field>
-        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="Pico_Design" part="Device__R_Small" description="Resistor, small symbol"/>
-      <property name="MPN" value="10k"/>
-      <property name="AssemblyNote" value="10 kOhm RGB data pull-up on protected +5V."/>
-      <property name="Sheetname" value="根目录"/>
-      <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
-      <property name="ki_keywords" value="R resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>9939d7f4-0f14-507e-aae0-523a04fc4ec8</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -944,39 +886,6 @@
             <pin num="26"/>
             <pin num="27"/>
             <pin num="28"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="U5">
-      <value>SN74LV1T34</value>
-      <footprint>Package_TO_SOT_SMD:SOT-353_SC-70-5</footprint>
-      <datasheet>https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf</datasheet>
-      <description>Non-inverting push-pull logic-level translator, TI DCK/SC70-5</description>
-      <fields>
-        <field name="MPN">SN74LV1T34DCKR</field>
-        <field name="AssemblyNote">GPIO8 to protected 5 V RGB data; pin 1 NC, pin 2 A, pin 3 GND, pin 4 Y, pin 5 VCC.</field>
-        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
-        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf</field>
-        <field name="Description">Non-inverting push-pull logic-level translator, TI DCK/SC70-5</field>
-      </fields>
-      <libsource lib="Pico_Design" part="SN74LV1T34" description="Non-inverting push-pull logic-level translator, TI DCK/SC70-5"/>
-      <property name="MPN" value="SN74LV1T34DCKR"/>
-      <property name="AssemblyNote" value="GPIO8 to protected 5 V RGB data; pin 1 NC, pin 2 A, pin 3 GND, pin 4 Y, pin 5 VCC."/>
-      <property name="Sheetname" value="根目录"/>
-      <property name="Sheetfile" value="esp32-c6-pico.kicad_sch"/>
-      <property name="ki_keywords" value="Single Gate Buff LVC CMOS"/>
-      <property name="ki_fp_filters" value="SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"/>
-      <sheetpath names="/" tstamps="/"/>
-      <tstamps>ae554319-45a2-578e-a897-8b27857f4f8e</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="2"/>
-            <pin num="5"/>
-            <pin num="3"/>
-            <pin num="1"/>
-            <pin num="4"/>
           </pins>
         </unit>
       </units>
@@ -1189,6 +1098,35 @@
         </unit>
       </units>
     </comp>
+    <comp ref="D7">
+      <value>LED_RED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <description>0603 red power indicator LED</description>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="AssemblyNote">LCSC C2286; 0603 red LED (Vf ~1.95 V), +3V3 power indicator.</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">0603 red power indicator LED</field>
+      </fields>
+      <libsource lib="Pico_Design" part="Device__LED_Small" description="Light emitting diode, small symbol"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="AssemblyNote" value="LCSC C2286; 0603 red LED (Vf ~1.95 V), +3V3 power indicator."/>
+      <property name="Sheetname" value="Power, USB and interfaces"/>
+      <property name="Sheetfile" value="power-io.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode light-emitting-diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/Power, USB and interfaces/" tstamps="/13033aea-e4f8-548e-9e40-21ec019685cb/"/>
+      <tstamps>7b4e9c12-3d58-5a64-b891-4f2a6c7d0d07</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
     <comp ref="J1">
       <value>TYPE-C-31-M-12</value>
       <footprint>Pico:USB_C_HRO_TYPE-C-31-M-12</footprint>
@@ -1213,14 +1151,14 @@
         <unit name="A">
           <pins>
             <pin num="SH"/>
-            <pin num="A1"/>
-            <pin num="A12"/>
             <pin num="B1"/>
             <pin num="B12"/>
-            <pin num="A4"/>
+            <pin num="A1"/>
+            <pin num="A12"/>
             <pin num="A9"/>
             <pin num="B4"/>
             <pin num="B9"/>
+            <pin num="A4"/>
             <pin num="A5"/>
             <pin num="B5"/>
             <pin num="A7"/>
@@ -1356,6 +1294,34 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/Power, USB and interfaces/" tstamps="/13033aea-e4f8-548e-9e40-21ec019685cb/"/>
       <tstamps>3200b8bc-f450-5836-90ad-8129b5dd712a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="AssemblyNote">LCSC C11702; 0402 1.0 kOhm 1% current-limiting resistor for +3V3 red power LED (~1.35 mA).</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Pico_Design" part="Device__R_Small" description="Resistor, small symbol"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="AssemblyNote" value="LCSC C11702; 0402 1.0 kOhm 1% current-limiting resistor for +3V3 red power LED (~1.35 mA)."/>
+      <property name="Sheetname" value="Power, USB and interfaces"/>
+      <property name="Sheetfile" value="power-io.kicad_sch"/>
+      <property name="ki_keywords" value="R resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Power, USB and interfaces/" tstamps="/13033aea-e4f8-548e-9e40-21ec019685cb/"/>
+      <tstamps>2f6d1b84-7e3a-5c91-a210-8e4c51b20a20</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1517,6 +1483,26 @@
         <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Pico_Design" part="Device__LED_Small">
+      <description>Light emitting diode, small symbol</description>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Light emitting diode, small symbol</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Pico_Design" part="Device__L_Small">
       <description>Inductor, small symbol</description>
       <footprints>
@@ -1635,30 +1621,6 @@
         <pin num="5" name="VOUT" type="power_out"/>
       </pins>
     </libpart>
-    <libpart lib="Pico_Design" part="SN74LV1T34">
-      <description>Non-inverting push-pull logic-level translator, TI DCK/SC70-5</description>
-      <docs>https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf</docs>
-      <footprints>
-        <fp>SOT?23*</fp>
-        <fp>Texas?R-PDSO-G5?DCK*</fp>
-        <fp>Texas?R-PDSO-N5?DRL*</fp>
-        <fp>Texas?X2SON*0.8x0.8mm*P0.48mm*</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">U</field>
-        <field name="Value">SN74LV1T34</field>
-        <field name="Footprint">Package_TO_SOT_SMD:SOT-353_SC-70-5</field>
-        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf</field>
-        <field name="Description">Non-inverting push-pull logic-level translator, TI DCK/SC70-5</field>
-      </fields>
-      <pins>
-        <pin num="1" name="NC" type="free"/>
-        <pin num="2" name="" type="input"/>
-        <pin num="3" name="GND" type="power_in"/>
-        <pin num="4" name="" type="output"/>
-        <pin num="5" name="VCC" type="power_in"/>
-      </pins>
-    </libpart>
     <libpart lib="Pico_Design" part="Switch__SW_Push">
       <description>Push button switch, generic, two pins</description>
       <fields>
@@ -1760,6 +1722,7 @@
       <node ref="C9" pin="1" pintype="passive"/>
       <node ref="J2" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
       <node ref="L2" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
       <node ref="R7" pin="1" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
       <node ref="R9" pin="1" pintype="passive"/>
@@ -1772,14 +1735,11 @@
     <net code="2" name="+5V" class="Power">
       <node ref="C22" pin="1" pintype="passive"/>
       <node ref="C25" pin="1" pintype="passive"/>
-      <node ref="C26" pin="1" pintype="passive"/>
       <node ref="D2" pin="4" pinfunction="VDD_4" pintype="power_in"/>
       <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="J3" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
-      <node ref="R19" pin="1" pintype="passive"/>
       <node ref="U2" pin="1" pinfunction="VIN_1" pintype="power_in"/>
       <node ref="U2" pin="3" pinfunction="EN_3" pintype="input"/>
-      <node ref="U5" pin="5" pinfunction="VCC_5" pintype="power_in"/>
     </net>
     <net code="3" name="ANT_FEED" class="Default">
       <node ref="AE1" pin="1" pinfunction="FEED_1" pintype="passive"/>
@@ -1815,7 +1775,6 @@
       <node ref="C23" pin="2" pintype="passive"/>
       <node ref="C24" pin="2" pintype="passive"/>
       <node ref="C25" pin="2" pintype="passive"/>
-      <node ref="C26" pin="2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="C4" pin="2" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
@@ -1824,6 +1783,7 @@
       <node ref="D2" pin="2" pinfunction="VSS_2" pintype="power_in"/>
       <node ref="D3" pin="1" pinfunction="A1_1" pintype="passive"/>
       <node ref="D4" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
       <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
       <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
@@ -1837,7 +1797,6 @@
       <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="U1" pin="33" pinfunction="GND_33" pintype="power_in"/>
       <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
-      <node ref="U5" pin="3" pinfunction="GND_3" pintype="power_in"/>
       <node ref="Y1" pin="2" pinfunction="G_2" pintype="passive"/>
       <node ref="Y1" pin="4" pinfunction="G_4" pintype="passive"/>
     </net>
@@ -1875,9 +1834,9 @@
     </net>
     <net code="16" name="GPIO8" class="Default">
       <node ref="J2" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
       <node ref="R9" pin="2" pintype="passive"/>
       <node ref="U1" pin="14" pinfunction="GPIO8_14" pintype="bidirectional"/>
-      <node ref="U5" pin="2" pintype="input"/>
     </net>
     <net code="17" name="GPIO9_BOOT" class="Default">
       <node ref="J2" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
@@ -1917,14 +1876,13 @@
       <node ref="J3" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
       <node ref="U1" pin="28" pinfunction="GPIO23/SDIO_DATA3_28" pintype="bidirectional"/>
     </net>
-    <net code="26" name="LED_DATA_5V" class="Default">
-      <node ref="R15" pin="1" pintype="passive"/>
-      <node ref="R19" pin="2" pintype="passive"/>
-      <node ref="U5" pin="4" pintype="output"/>
-    </net>
-    <net code="27" name="LED_DIN" class="Default">
+    <net code="26" name="LED_DIN" class="Default">
       <node ref="D2" pin="3" pinfunction="DIN_3" pintype="input"/>
       <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="27" name="PWR_LED_A" class="Default">
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
     </net>
     <net code="28" name="RF_CHIP" class="Default">
       <node ref="C3" pin="1" pintype="passive"/>
@@ -2003,9 +1961,6 @@
     </net>
     <net code="43" name="unconnected-(U2-NC-Pad4)" class="Default">
       <node ref="U2" pin="4" pinfunction="NC_4" pintype="no_connect"/>
-    </net>
-    <net code="44" name="unconnected-(U5-NC-Pad1)" class="Default">
-      <node ref="U5" pin="1" pinfunction="NC_1" pintype="free+no_connect"/>
     </net>
   </nets>
 </export>

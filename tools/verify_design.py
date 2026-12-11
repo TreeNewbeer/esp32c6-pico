@@ -79,25 +79,26 @@ check('QFN32 header alternatives use GPIO8 and GPIO14; GPIO10/11 are absent',
       and expected.get(('J2','9'))==expected.get(('U1','15'))=='GPIO9_BOOT'
       and expected.get(('J2','10'))==expected.get(('U1','18'))=='GPIO14'
       and not {'GPIO10','GPIO11'}.intersection(expected.values()))
-check('GPIO8 drives the WS2812B through a powered and bypassed TI push-pull translator',
-      'D6' not in fps and 'D6' not in components and 'U5' in fps and 'C26' in fps
-      and fps['U5'].GetFPID().GetUniStringLibId()=='Package_TO_SOT_SMD:SOT-353_SC-70-5'
-      and fps['U5'].GetValue()=='SN74LV1T34' and not fps['U5'].IsDNP()
-      and fps['C26'].GetValue()=='100nF' and not fps['C26'].IsDNP()
-      and expected.get(('U5','1'),'').startswith('unconnected-')
-      and expected.get(('U5','3'))==expected.get(('C26','2'))=='GND'
-      and components.get('R19') is not None and components['R19'].findtext('value')=='10k'
+check('GPIO8 drives WS2812B directly via R15=499R (U5/C26/R19 removed) and +3V3 drives red power LED D7 via R20=1k',
+      'D6' not in fps and 'D6' not in components
+      and all(r not in fps and r not in components for r in ('U5', 'C26', 'R19'))
+      and 'LED_DATA_5V' not in expected.values() and 'GPIO21_LED' not in expected.values()
       and components.get('R9') is not None and components['R9'].findtext('value')=='3.3k'
-      and components.get('R15') is not None and components['R15'].findtext('value')=='0R'
+      and components.get('R15') is not None and components['R15'].findtext('value')=='499R'
       and expected.get(('R9','1'))=='+3V3'
-      and expected.get(('U5','2'))==expected.get(('U1','14'))==expected.get(('R9','2'))==expected.get(('J2','8'))=='GPIO8'
-      and 'GPIO21_LED' not in expected.values()
-      and expected.get(('U5','4'))==expected.get(('R19','2'))==expected.get(('R15','1'))=='LED_DATA_5V'
-      and all(expected.get(pin)=='+5V' for pin in [('U5','5'),('C26','1'),('R19','1'),('D2','4'),('C25','1')])
+      and expected.get(('R15','1'))==expected.get(('U1','14'))==expected.get(('R9','2'))==expected.get(('J2','8'))=='GPIO8'
+      and all(expected.get(pin)=='+5V' for pin in [('D2','4'),('C25','1')])
       and expected.get(('R15','2'))==expected.get(('D2','3'))=='LED_DIN'
-      and sum(net=='LED_DATA_5V' for net in expected.values())==3,
-      {'U5_input':expected.get(('U5','2')),'pull_up':expected.get(('R19','1')),
-       'data_node':sorted(k for k,v in expected.items() if v=='LED_DATA_5V')})
+      and 'D7' in fps and 'R20' in fps and not fps['D7'].IsDNP() and not fps['R20'].IsDNP()
+      and fps['D7'].GetFPID().GetUniStringLibId()=='LED_SMD:LED_0603_1608Metric'
+      and fps['D7'].GetValue()=='LED_RED'
+      and components.get('R20') is not None and components['R20'].findtext('value')=='1k'
+      and expected.get(('R20','1'))=='+3V3'
+      and expected.get(('R20','2'))==expected.get(('D7','2'))=='PWR_LED_A'
+      and expected.get(('D7','1'))=='GND',
+      {'R15_in':expected.get(('R15','1')),'R15_out':expected.get(('R15','2')),
+       'D7_pins':{p:expected.get(('D7',p)) for p in ('1','2')},
+       'R20_pins':{p:expected.get(('R20',p)) for p in ('1','2')}})
 check('USB supply bypasses the removed fuse through the SOD-323 blocking diode',
       fps['D5'].GetFPID().GetUniStringLibId()=='Diode_SMD:D_SOD-323'
       and fps['D5'].GetValue() in ('BAT760-7', '1N5819WS')
@@ -136,8 +137,8 @@ power_passive_footprints={ref:passive_footprints[ref] for ref in power_passives}
 package_errors=[[ref,fps[ref].GetFPID().GetUniStringLibId(),expected_fp]
                 for ref,expected_fp in sorted(passive_footprints.items())
                 if fps[ref].GetFPID().GetUniStringLibId()!=expected_fp]
-check('Both RF capacitors remain 0201; all 27 non-RF resistors/capacitors are 0402',
-      len(rc_passives)==29 and rf_passives<=rc_passives and not package_errors,package_errors)
+check('Both RF capacitors remain 0201; all 26 non-RF resistors/capacitors are 0402',
+      len(rc_passives)==28 and rf_passives<=rc_passives and not package_errors,package_errors)
 analog_caps={'C11':('100nF','V3A'),'C14':('1uF','+3V3'),'C15':('10nF','+3V3')}
 check('QFN32 analog decoupling and local reservoir capacitors match the selected values and rails',
       all(fps[r].GetValue()==value and expected.get((r,'1'))==rail and expected.get((r,'2'))=='GND'
@@ -159,6 +160,7 @@ spec={c['ref']:c for c in json.loads((BOARD_FILE.parent/'design-spec.json').read
 path_errors=[[ref,f.GetPath().AsString(),spec[ref]['path']] for ref,f in fps.items() if f.GetPath().AsString()!=spec[ref]['path']]
 check('PCB symbol paths match the reorganized schematic sheets',not path_errors,path_errors)
 
+RF_50_NETS={'RF_CHIP','ANT_FEED'}
 widths_by_net=collections.defaultdict(collections.Counter)
 signal_width_errors=[];power_width_errors=[];class_errors=[]
 for track in b.GetTracks():
@@ -170,12 +172,16 @@ for track in b.GetTracks():
         if not (0.20 - 0.000001 <= width <= 0.40 + 0.000001):
             power_width_errors.append(
                 dict(net=name,width_mm=width,position_mm=point(track.GetStart()),uuid=track.m_Uuid.AsString()))
+    elif name in RF_50_NETS:
+        if not math.isclose(width, 0.30, abs_tol=.000001):
+            signal_width_errors.append(
+                dict(net=name,width_mm=width,position_mm=point(track.GetStart()),uuid=track.m_Uuid.AsString()))
     elif not math.isclose(width, 0.15, abs_tol=.000001):
         signal_width_errors.append(
             dict(net=name,width_mm=width,position_mm=point(track.GetStart()),uuid=track.m_Uuid.AsString()))
     expected_class='Power' if name in POWER_NETS else 'Default'
     if track.GetNetClassName()!=expected_class:class_errors.append([name,track.GetNetClassName(),expected_class])
-check('Every signal track and arc is exactly 0.15 mm',not signal_width_errors,signal_width_errors)
+check('Every signal track is 0.15 mm and RF 50-ohm tracks are 0.30 mm',not signal_width_errors,signal_width_errors)
 check('Every non-GND power track and arc is 0.20–0.40 mm',not power_width_errors,power_width_errors)
 check('Actual signal and power net-class assignments match the width policy',not class_errors,class_errors)
 netclasses={c['name']:c for c in project['net_settings']['classes']}
@@ -546,18 +552,32 @@ rf_pins=[('U1','1'),('L1','1'),('L1','2'),('AE1','1')]
 rf_points=[point(fps[ref].FindPadByNumber(pin).GetPosition()) for ref,pin in rf_pins]
 rf_sections=[shortest(rf_pins[i],rf_pins[i+1]) for i in (0,2)]
 rf_shunts=[shortest(('L1','1'),('C3','1')),shortest(('L1','2'),('C2','1'))]
+mcu_to_c3=shortest(('U1','1'),('C3','1'))
+antenna_landing=shortest(('C2','1'),('AE1','1'))
+gnd_vias_list=[v for v in vias if v.GetNetname()=='GND']
+c3_gnd_pt=point(fps['C3'].FindPadByNumber('2').GetPosition())
+c2_gnd_pt=point(fps['C2'].FindPadByNumber('2').GetPosition())
+c3_nearest_via=min(gnd_vias_list,key=lambda v:math.dist(c3_gnd_pt,point(v.GetPosition())))
+c2_nearest_via=min(gnd_vias_list,key=lambda v:math.dist(c2_gnd_pt,point(v.GetPosition())))
+c3_gnd_dist=round(math.dist(c3_gnd_pt,point(c3_nearest_via.GetPosition())),4)
+c2_gnd_dist=round(math.dist(c2_gnd_pt,point(c2_nearest_via.GetPosition())),4)
 rf_feed=dict(main_copper_mm=round(sum(rf_sections),4) if None not in rf_sections else None,
              mcu_to_inductor_mm=rf_sections[0],inductor_to_antenna_mm=rf_sections[1],
-             inductor_to_C3_mm=rf_shunts[0],inductor_to_C2_mm=rf_shunts[1])
-antenna_landing=shortest(('C2','1'),('AE1','1'))
-check('Left-hand antenna faces the matching network with its feed on the right and a front path through C2',
+             mcu_to_C3_mm=mcu_to_c3,inductor_to_C3_mm=rf_shunts[0],
+             inductor_to_C2_mm=rf_shunts[1],C2_to_antenna_mm=antenna_landing,
+             C3_gnd_via_mm=c3_gnd_dist,C2_gnd_via_mm=c2_gnd_dist,
+             distinct_shunt_gnd_vias=c3_nearest_via.m_Uuid!=c2_nearest_via.m_Uuid)
+check('Left-hand antenna faces a zero-stub inline Pi-network (U1.1->C3->L1->C2->AE1.1) with dedicated shunt GND vias',
       math.isclose(fps['U1'].GetOrientationDegrees(),-45,abs_tol=.001)
       and math.isclose(fps['AE1'].GetOrientationDegrees(),-90,abs_tol=.001)
       and ant_body[2]<xtal_body[0] and rf_points[3][0]>point(fps['AE1'].GetPosition())[0]
-      and body_gap>=5.2 and None not in rf_sections and None not in rf_shunts and antenna_landing is not None
+      and body_gap>=5.2 and None not in rf_sections and None not in rf_shunts
+      and mcu_to_c3 is not None and antenna_landing is not None
       and math.isclose(rf_sections[0],math.dist(rf_points[0],rf_points[1]),abs_tol=.001)
+      and math.isclose(rf_sections[0],mcu_to_c3+rf_shunts[0],abs_tol=.002)
       and math.isclose(rf_sections[1],rf_shunts[1]+antenna_landing,abs_tol=.002)
-      and sum(rf_sections)<=4.5,rf_feed)
+      and c3_gnd_dist<=0.60 and c2_gnd_dist<=0.60 and c3_nearest_via.m_Uuid!=c2_nearest_via.m_Uuid
+      and sum(rf_sections)<=5.05,rf_feed)
 usb={side:{'D+_mm':shortest(('U1','17'),('J1',side+'6')),
            'D-_mm':shortest(('U1','16'),('J1',side+'7'))} for side in ['A','B']}
 for values in usb.values():
@@ -593,7 +613,7 @@ result=dict(checks=checks,all_passed=all(x['passed']for x in checks),footprints=
             antenna_clearance_mm=antenna_clearance,antenna_orientation_degrees=fps['AE1'].GetOrientationDegrees(),
             antenna_end_copper=end_copper,rf_feed=rf_feed,
             crystal_isolation=crystal_isolation,silkscreen_logos=silkscreen_logos,
-            component_sides={r:pcb.LayerName(fps[r].GetLayer()) for r in ['U1','L2','D4','SW1','SW2','J2','J3','Y1','C4','C5','U5','C26','R19','R15'] if r in fps},
+            component_sides={r:pcb.LayerName(fps[r].GetLayer()) for r in ['U1','L2','D4','SW1','SW2','J2','J3','Y1','C4','C5','D7','R20','R15'] if r in fps},
             rf_supply_filter=rf_supply_filter,
             header_geometry=header_geometry,header_column_spacing_mm=round(header_column_spacing,6),
             header_edge_clearances_mm=header_edge_clearances,

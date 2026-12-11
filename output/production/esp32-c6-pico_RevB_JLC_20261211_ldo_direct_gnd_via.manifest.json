@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "4185448628d27b71a81d0ac2d11b247f1581e2f1f7e6e8ff469d32ec95380441",
+    "esp32-c6-pico.kicad_pro": "054da8dcd5bdec72c444c89dc54c295de1a8d8149d8eea4ca3323a57d97ce623",
+    "esp32-c6-pico.kicad_dru": "cb3ab3d4d3524b03c40261b4aae3c5378d47a8221736a777ab1477b4c1b15f7a",
+    "esp32-c6-pico.kicad_sch": "8830f09d5f1634894856de913f6194e1696a986a084d4ca9aa098a8da7b85995",
+    "power-io.kicad_sch": "896828a0d19087f74d47d8333c5fcf539d1d150b2e3ea74fcdaf7dd78d03dcae",
+    "libs/Pico_Design.kicad_sym": "b3e9396953f6e57c956f96bd0ccd01de7993651d259d73017119946a31b27dfe",
+    "design-spec.json": "6e5070a411bf34d44b6ad83a3d35add29cca7e7a117343c49faaba58a0ffc23f",
+    "output/bom.csv": "936726d51c9e0d8272d544c515b205ea9aa16bd662712f1a336702176d2a118c",
+    "output/netlist.xml": "e674733715afc509907ec4f26c4ceef3f533e20645fa3ba2bc606243bfb2dea6",
+    "output/placement.csv": "759374a24ee360b99a9d1a4f3e1af3242a92f8bb1e397555a67ac8645554517d",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "41a6fffb2e2c0cf9c3872b164ae8786cf66c9db1071a27eb1c6aaf71ae14b97f",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "86f1697a74cbca65d81a1296769423c2f768802666a420756633f47e6fac9618",
+    "tools/verify_schematic_wiring.py": "fe67c9b65814c232c09bf7ed028b7f10c50e1bbd626b6fca54fbdc67b84a644f"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261211_cap_xtal_ic_gnd_vias.zip",
+    "zip_sha256": "b3d6cf0abe8fac72706161310a3b58b961612377061955af49ecc6bd92600a54",
+    "board_sha256": "a7b08e70741386188a072c1bb4bb3fc30ecc668fbebd130691995abb5ef1a7b3"
+  },
+  "zip_sha256": "099993cc2496207782f018caf010a481991e02a0bf797fad90291dbad8e2d78f",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "5c67f0e68cc6fba40c0a7b94f3d0a810f742d442ba2b47685720d3197ce8c129",
+    "output/esp32-c6-pico-B_Cu.gbl": "c49762b593cfebd555e56879fa7ce888591d24b57e34a57edb29b92fa18b3a76",
+    "output/esp32-c6-pico-B_Mask.gbs": "b8268554bb6596a9c80227596a12f2a6b667e84ca84e7513b4d703fedf76e992",
+    "output/esp32-c6-pico-B_Paste.gbp": "72bcd48fb50b137b71ebde8ec760d4809f7e850425c13c0e61501ce354836efa",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "68c4de2eb410be35645a601af596e5f7b421031d7b0392b33126159079e0c37f",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "6ca8eb21ada856df0a1dc86c9a39961113351b695e2c9263a7a7c67a27b9485b",
+    "output/esp32-c6-pico-F_Cu.gtl": "99161c1ac9d670c18940b4a70e098cbca79b8522722dade039203e1d41e822d1",
+    "output/esp32-c6-pico-F_Mask.gts": "bc2ee2a7939d2c72ffa70618f7f561b869e590bfebaa81d5831d316863d24aa6",
+    "output/esp32-c6-pico-F_Paste.gtp": "642923aa866ae6b3b6751477e01733312a0911823e679d8db83eb3ecf530b757",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "f0c41f67f58f6ac4f9a218c1e640e2a24a1517dcbdd11b01fdde1abde05030c2",
+    "output/esp32-c6-pico-In1_Cu.g1": "5ef9173f278cb084dfdea4453a8e05f7379fac2b6a337080bcc06b0a0ef1406d",
+    "output/esp32-c6-pico-In2_Cu.g2": "3fbd0209c5c51520c7ea85703f61fc3d27c85111ef97b138ee7cb681b863e49a",
+    "output/esp32-c6-pico-NPTH.drl": "d90987f5755a4e416f6927021f4c5218e61a0e50f129a1880c10a17420319c07",
+    "output/esp32-c6-pico-PTH.drl": "e7db28af6525b96464d89cde3b6e6a3dd45b5f184a7d5bc19e6f00c88af0de2e",
+    "output/esp32-c6-pico-job.gbrjob": "2f60dce42e9d2bb89679e280a02f8151644d7cd25d7be0d479f82ca21dcc83b1"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 75,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 105,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 75,
+      "esp32-c6-pico-In1_Cu.g1": 75,
+      "esp32-c6-pico-In2_Cu.g2": 75,
+      "esp32-c6-pico-B_Cu.gbl": 75
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9,
+    "eight_non_copper_and_npth_files_parity_verified": true
+  },
+  "summary_of_changes": {
+    "u2_ldo_direct_belly_gnd_via": "Opened the U-shaped F.Cu +5V moat under U2 (AP2112K-3.3 LDO) by rerouting U2.3 (EN, <1 uA) through a new +5V via EN_V (113.850, 126.550) and a 0.20 mm 90/135-deg In2.Cu segment to the existing +5V via (112.600, 129.100) (>=0.625 mm from B.Cu +3V3, clear of SW2/U2 F.SilkS and back '18' by +0.893 mm). Placed dedicated low-inductance/thermal GND via G_U2 (112.400, 128.250) directly under U2's belly connected straight out of U2.2 via a 0.30 mm solid F.Cu GND bridge — cutting U2.2's real copper return path from ~4.8 mm east detour down to 0.525 mm (pad edge to via center, >=0.325 mm to all non-GND copper and +2.344 mm from back 'TX'). F.Cu GND area increased +0.74 mm2 (244.13 -> 244.87 mm2); In1.Cu stays 1 unbroken island (363.32 mm2); all 8 non-copper/NPTH files verified 100% line-for-line identical to previous release (44 footprints, 372 tracks, 75 vias / 34 GND, 105 total holes/slots, DRC 0/0/0, QA 52/63)."
+  }
+}

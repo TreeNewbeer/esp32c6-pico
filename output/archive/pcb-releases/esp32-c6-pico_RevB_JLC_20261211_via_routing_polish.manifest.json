@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "87e7c0645187bce050f8e5c0a0944a2cec6c140d51d7d3cb9658457ad82ab418",
+    "esp32-c6-pico.kicad_pro": "054da8dcd5bdec72c444c89dc54c295de1a8d8149d8eea4ca3323a57d97ce623",
+    "esp32-c6-pico.kicad_dru": "32ea956e151cd28dddee899d9d11d10634efafa68e3b7dec4469480d8d614552",
+    "esp32-c6-pico.kicad_sch": "d52ea65889cdaeba203e84d59bcc536c494b008832572551fe01039f290be23b",
+    "power-io.kicad_sch": "4a9189ceffaaba817947f4c561733a25b5cc1309af85d8b22f9fef8087d3baed",
+    "design-spec.json": "f05692ae9efcbee9aab12869caaeecd635135f09aaacd9cde25796defcc6a66a",
+    "output/bom.csv": "7c79464fa21ed7778a87d9411766edee71c7364b038cba4181bdcc713403c081",
+    "output/netlist.xml": "c2227b96b46814008e1d42e2b5d42b713c681ff33b164b0d8bedebb04bc4e979",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "7cb365140d74c21f229409ee3048ff8eed2da7d1a84a4ff9dd112d6df8b130b7",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "b998cfcabf001986bf6d01d657ef81b5f6f85d74ad04f54291c984cdded80271"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261211_gemini_logo.zip",
+    "zip_sha256": "fa7f1ed0ebda0bccbb659ded2bc03f7ef6d9495bc46a4e294da9b963b6f99555",
+    "board_sha256": "2c8e9b2f35aaf0822c47af759fe14f55bc180bc3000db1a3988b30279b362a3a"
+  },
+  "zip_sha256": "0166d7b09d6dfa3cb1a4e887d3689fd39166975b929accd0f14ee3795e33d0b6",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "6a3e0834a19dfd9bc1d4295817a2c324030a8e82ab0fcb7465a022591ab98145",
+    "output/esp32-c6-pico-B_Cu.gbl": "c35f18546fe7ff7e2191c2fef80488dd4ac3c05ff8f8ee30bce93adc9ae4160b",
+    "output/esp32-c6-pico-B_Mask.gbs": "68a682f34c9540824262f10f918d8339dd58047dab7d183f1d88505f485b4ad5",
+    "output/esp32-c6-pico-B_Paste.gbp": "d0811fbb1c0847778ce91243d0032ee36a65da48ed12fa19eb08a08ad52185f1",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "c41619d4d7218c7878bc423d11766ad4f1c8cecc2fd08cf68c3edb7087363667",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "2b60a72fe54adc385f7223768a7fd94fe34ee609d7e71127ea65708591f27759",
+    "output/esp32-c6-pico-F_Cu.gtl": "bc1fd971bf711f8f98d6a66ebfa9704a47c1debed0315e05d82baf05d2a9ffd4",
+    "output/esp32-c6-pico-F_Mask.gts": "a618ed01930dd002af9a544357a7c49f352a13d205b64fd0652daca5650719a5",
+    "output/esp32-c6-pico-F_Paste.gtp": "c57b5aba3cbba44ac69a434caa9567b85401437edae5fe2210d37819c5936d82",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "2d635026fcfc5406fd8b8c2752e8f75716fb66687abd85884cbafb857e1b1d41",
+    "output/esp32-c6-pico-In1_Cu.g1": "2f895260b47b24d9d217963be83d39f5433b568fadb7b98adc05b448ee865213",
+    "output/esp32-c6-pico-In2_Cu.g2": "14fe8875bc172347936ee95bfc53a4b0cecf6c01a49325ed43556a744d8bf1d5",
+    "output/esp32-c6-pico-NPTH.drl": "59e09ef8845799aa8ff731ab6e63fdb9290412127fc98bd84a2a637863a65981",
+    "output/esp32-c6-pico-PTH.drl": "552119277bf8063d066c1b70774ec66671911bfc89299d901f42e4f2af3520d8",
+    "output/esp32-c6-pico-job.gbrjob": "2785960e2c94e762e0b703bfcf0d07b789569b3722f532f21914c6d6f363bc49"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 68,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 98,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 68,
+      "esp32-c6-pico-In1_Cu.g1": 68,
+      "esp32-c6-pico-In2_Cu.g2": 68,
+      "esp32-c6-pico-B_Cu.gbl": 68
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9,
+    "non_copper_layer_parity_verified": true
+  },
+  "summary_of_changes": {
+    "via_and_routing_polish": "Removed 9 redundant/obstructive GND vias (G04/G07/G08/G14/G17/G19/G20/G21/G24; 77->68 vias, GND 33->24), manually nudged 8 vias (G11/G13/G23/S35/S37/S09/S41/S21) with >=0.25 mm silkscreen clearance, straightened 13 signal/power corridors to exact 45/90 deg, widened F.Cu +5V U2 bridge (0.28->0.35 mm) and B.Cu +5V trunk (uniform 0.30-0.35 mm), and lifted minimum hetero-power clearance across the entire board to >=0.400 mm and minimum GND-via-to-trace clearance to >=0.200 mm. All 8 non-copper production files (F/B Mask, F/B Paste, F/B Silkscreen, Edge.Cuts, NPTH) are line-for-line identical to the previous release."
+  }
+}

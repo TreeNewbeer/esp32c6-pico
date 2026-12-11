@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "source_sha256": {
+    "esp32-c6-pico.kicad_pcb": "c9f2347a77d15bf6a248682049b5f5766c274463723d7c8f0ed7a0912d036c22",
+    "esp32-c6-pico.kicad_pro": "054da8dcd5bdec72c444c89dc54c295de1a8d8149d8eea4ca3323a57d97ce623",
+    "esp32-c6-pico.kicad_dru": "cb3ab3d4d3524b03c40261b4aae3c5378d47a8221736a777ab1477b4c1b15f7a",
+    "esp32-c6-pico.kicad_sch": "8830f09d5f1634894856de913f6194e1696a986a084d4ca9aa098a8da7b85995",
+    "power-io.kicad_sch": "896828a0d19087f74d47d8333c5fcf539d1d150b2e3ea74fcdaf7dd78d03dcae",
+    "libs/Pico_Design.kicad_sym": "b3e9396953f6e57c956f96bd0ccd01de7993651d259d73017119946a31b27dfe",
+    "design-spec.json": "6e5070a411bf34d44b6ad83a3d35add29cca7e7a117343c49faaba58a0ffc23f",
+    "output/bom.csv": "936726d51c9e0d8272d544c515b205ea9aa16bd662712f1a336702176d2a118c",
+    "output/netlist.xml": "e674733715afc509907ec4f26c4ceef3f533e20645fa3ba2bc606243bfb2dea6",
+    "output/placement.csv": "759374a24ee360b99a9d1a4f3e1af3242a92f8bb1e397555a67ac8645554517d",
+    "output/esp32-c6-pico_RevB_采购BOM.xlsx": "41a6fffb2e2c0cf9c3872b164ae8786cf66c9db1071a27eb1c6aaf71ae14b97f",
+    "libs/Pico.pretty/QFN32_ESP32_C6FH4.kicad_mod": "83f0844da2d657900ee00ecdf7ab9bb79d286abc1996925b24d9b710d04ed1d1",
+    "libs/Pico.pretty/PinHeader_1x12_P2.00mm_Compact.kicad_mod": "5bf606e574365a7699164380cc3d089ab0c6d378ed2abfb29988be647ed9397b",
+    "libs/Pico.pretty/USB_C_HRO_TYPE-C-31-M-12.kicad_mod": "b8173f4fbb7ff680d0bd37c088f3aa3ce571fb24f0e37d4b6d03a2fed96395f8",
+    "tools/verify_design.py": "86f1697a74cbca65d81a1296769423c2f768802666a420756633f47e6fac9618",
+    "tools/verify_schematic_wiring.py": "fe67c9b65814c232c09bf7ed028b7f10c50e1bbd626b6fca54fbdc67b84a644f"
+  },
+  "previous_release": {
+    "archive": "esp32-c6-pico_RevB_JLC_20261211_rf_gnd_vias.zip",
+    "zip_sha256": "2ad712e27ab6c34127256b7dda5ae9613fc6b5a7e76bfcbc7d9035397ace82f1",
+    "board_sha256": "7b438d007ef760bc6253cd033aaa94febcda859213c278cc53140adb2a93abca"
+  },
+  "zip_sha256": "81d436baddb26e4b6e534b759682f565b6f74695983ef442cd194b261086aeea",
+  "zip_entries": {
+    "FABRICATION_NOTES.txt": "efd767f4a02c915c5e3220b3c6b5639fd0589472187d4f45dd76e32c8ef962be",
+    "output/esp32-c6-pico-B_Cu.gbl": "b6c66e61ccfbc570a6d236b8d20bc3f18220208d5674dfcb796b47294a9a78ec",
+    "output/esp32-c6-pico-B_Mask.gbs": "49c4f038aa5961461c653231013fa9c6f943cbb59cef89bbbdaf2b86a663f214",
+    "output/esp32-c6-pico-B_Paste.gbp": "6ffe46215097d9b314c702ee70a8c48f633adfa2edf5a6230b59c8a9ec072dfe",
+    "output/esp32-c6-pico-B_Silkscreen.gbo": "eed4e77ac6225ad38ec15b1353a489b6578462ef72d5c4ad39d67a3761c388ee",
+    "output/esp32-c6-pico-Edge_Cuts.gm1": "7ae7240f7e1432af2a009a91554f5b34c016e68f0b4e90383834391c06bbe82d",
+    "output/esp32-c6-pico-F_Cu.gtl": "e68fa467472abb31237a56de71f6f2e7c66a16a2db8be7f218727559d4044a3b",
+    "output/esp32-c6-pico-F_Mask.gts": "8c78fc0570fdfcf7d75f26eb65e35dd3473196145ccc1e30ffd896e67e6f350a",
+    "output/esp32-c6-pico-F_Paste.gtp": "634926b602918640b36662f950d0b9e267fd581db12b0be7ea9134f6ebefd0c5",
+    "output/esp32-c6-pico-F_Silkscreen.gto": "c8178dd0502a7ad4169ead2a912f042154ab1fdfcaa8bbc81469aea31c29f2f9",
+    "output/esp32-c6-pico-In1_Cu.g1": "41dd884f1c8011f9158c92df651b98a6d891ca28c8a8d146108e864e22284f53",
+    "output/esp32-c6-pico-In2_Cu.g2": "acde27837b7fb820d5b3f2ef2f0f8ebf253959f90399f058519923acb64ef682",
+    "output/esp32-c6-pico-NPTH.drl": "ca6bfc12f5b7b11c2b41157a532dfe5dffc4ebd4c4b7fd68bcd9a60216e961ce",
+    "output/esp32-c6-pico-PTH.drl": "584bf04cf4ac37323b8593d5021f9eb1f3047cd9ea5feecb81eebd8910fc6a40",
+    "output/esp32-c6-pico-job.gbrjob": "d60e12b02417333bb2f2433b83d7d09746acd23fe94665497e1090c7f1bf0df4"
+  },
+  "readback_verification": {
+    "pth_holes": {
+      "0.3": 66,
+      "0.8": 24
+    },
+    "pth_slots": {
+      "0.6": 4
+    },
+    "npth_holes": {
+      "0.65": 2
+    },
+    "total_holes_and_slots": 96,
+    "copper_0p40mm_via_flashes": {
+      "esp32-c6-pico-F_Cu.gtl": 66,
+      "esp32-c6-pico-In1_Cu.g1": 66,
+      "esp32-c6-pico-In2_Cu.g2": 66,
+      "esp32-c6-pico-B_Cu.gbl": 66
+    },
+    "u1_fmask_solid_area_mm2": 12.96,
+    "u1_bmask_thermal_via_openings": 0,
+    "u1_fpaste_window_count": 9,
+    "twelve_non_fsilks_files_parity_verified": true
+  },
+  "summary_of_changes": {
+    "boot_silkscreen_centered": "Shifted front silkscreen legend 'BOOT' upward by 0.770 mm (after R19 removal freed the upper-right corridor) to ink center (116.320, 124.550) — symmetrically centered on SW2 (Y=124.550) matching 'RST' beside SW1 (Y=124.529), with 0.340/0.355 mm horizontal clearances to SW2/J3 pads and 1.165/0.815 mm vertical clearances to C25/C23 pads. All 12 other Gerber/drill files (4 copper layers, masks, pastes, B.SilkS, Edge.Cuts, PTH/NPTH) verified 100% line-for-line identical to previous release (DRC 0/0/0, QA 52/63)."
+  }
+}

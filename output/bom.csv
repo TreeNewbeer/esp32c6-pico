@@ -19,11 +19,11 @@ C22,10uF,CL05A106MP5NUNC,Capacitor_SMD:C_0402_1005Metric,YES,LCSC C315248; Samsu
 C23,10uF,CL05A106MP5NUNC,Capacitor_SMD:C_0402_1005Metric,YES,LCSC C315248; Samsung 0402 10 uF 10 V X5R (unified 10 uF rail cap).
 C24,100nF,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,YES,LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).
 C25,1uF,CL05A105KA5NQNC,Capacitor_SMD:C_0402_1005Metric,YES,LCSC C52923; Samsung 0402 1 uF 25 V X5R (unified 1 uF bypass cap).
-C26,100nF,CL05B104KO5NNNC,Capacitor_SMD:C_0402_1005Metric,YES,LCSC C1525; Samsung 0402 100 nF 16 V X7R (unified 100 nF decoupling cap).
 D2,WS2812B-2020,WS2812B-2020-V6,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm,YES,LCSC C52917434; Worldsemi 2020 4-pin RGB LED (replaces discontinued C965555).
 D3,ESD9B5.0ST5G,ESD9B5.0ST5G,Diode_SMD:D_SOD-923,YES,LCSC C111566 (or domestic SOD-923 5 V bidirectional TVS); USB VBUS ESD protection.
 D4,USBLC6-2SC6,USBLC6-2SC6,Package_TO_SOT_SMD:SOT-23-6,YES,LCSC C2827654 (TECH PUBLIC) or C2687116 (UMW); SOT-23-6 USB 2.0 ESD array.
 D5,1N5819WS,1N5819WS,Diode_SMD:D_SOD-323,YES,LCSC C191023; SOD-323 40 V 1 A Schottky diode; blocks USB VBUS backfeed.
+D7,LED_RED,KT-0603R,LED_SMD:LED_0603_1608Metric,YES,"LCSC C2286; 0603 red LED (Vf ~1.95 V), +3V3 power indicator."
 J1,TYPE-C-31-M-12,TYPE-C-31-M-12,Pico:USB_C_HRO_TYPE-C-31-M-12,YES,"LCSC C165948; HRO 16P USB 2.0 Type-C receptacle, 0.65 mm NPTH pegs with 0.395 mm ground-pad clearance."
 J2,J2 GPIO / 2.00mm,1x12 P2.00 vertical header,Pico:PinHeader_1x12_P2.00mm_Compact,YES,
 J3,J3 GPIO / 2.00mm,1x12 P2.00 vertical header,Pico:PinHeader_1x12_P2.00mm_Compact,YES,
@@ -35,12 +35,11 @@ R9,3.3k,3.3k,Resistor_SMD:R_0402_1005Metric,YES,GPIO8 strapping pull-up; 3.3k to
 R10,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,1%; one Rd per CC pin
 R11,5.1k,5.1k,Resistor_SMD:R_0402_1005Metric,YES,"1%; USB-C sink, no PD"
 R14,499R,499R,Resistor_SMD:R_0402_1005Metric,YES,UART0 harmonic damping at U1
-R15,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,RGB data series link; 0R per DevKitC-1 v1.4 R17
+R15,499R,0402WGF4990TCE,Resistor_SMD:R_0402_1005Metric,YES,LCSC C4125; 0402 499R 1% RGB data series damping/current-limit resistor (3.3 V GPIO8 direct drive to 5 V WS2812B-2020-V6).
 R18,0R,0R,Resistor_SMD:R_0402_1005Metric,YES,Crystal series link; 0R per ESP32-C6-WROOM-1/1U v1.4 figs 8-1/8-2 (R4); former L4
-R19,10k,10k,Resistor_SMD:R_0402_1005Metric,YES,10 kOhm RGB data pull-up on protected +5V.
+R20,1k,0402WGF1001TCE,Resistor_SMD:R_0402_1005Metric,YES,LCSC C11702; 0402 1.0 kOhm 1% current-limiting resistor for +3V3 red power LED (~1.35 mA).
 SW1,RESET,YTS1T0163ABJ00,Button_Switch_SMD:SW_SPST_PTS810,YES,LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)
 SW2,BOOT,YTS1T0163ABJ00,Button_Switch_SMD:SW_SPST_PTS810,YES,LCSC C3001423; 4.2x3.2x2.5mm black oval tactile switch (PTS810/SKRP/TS-1089S compatible)
 U1,ESP32-C6FH4,ESP32-C6FH4,Pico:QFN32_ESP32_C6FH4,YES,"QFN32 5x5 mm, 0.5 mm pitch, 3.6x3.6 mm EPAD; integrated 4 MB flash; GPIO10/11 not bonded out"
 U2,AP2112K-3.3,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,YES,600 mA peak rating; continuous load limited by SOT25 dissipation
-U5,SN74LV1T34,SN74LV1T34DCKR,Package_TO_SOT_SMD:SOT-353_SC-70-5,YES,"GPIO8 to protected 5 V RGB data; pin 1 NC, pin 2 A, pin 3 GND, pin 4 Y, pin 5 VCC."
 Y1,40MHz / CL=8pF,K2B400000810,Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm,YES,"LCSC C2835990; KYX 40 MHz 2016-4P crystal, CL 8 pF, +-10 ppm, ESR <=60 ohm."
